@@ -1,0 +1,702 @@
+{
+  "case_id": "PMC10106591_01",
+  "split": "test",
+  "status": "revisado",
+  "annotator": "Claude (LLM)",
+  "reviewer": "",
+  "text": "A 44-year-old female patient presented to the emergency room (ER) of our hospital with complaints of \"intermittent chest pain and chest tightness for two weeks, worsening for the past 2 h.\" She reported that the chest pain that started 2 weeks before she attended the ER involved intermittent retrosternal pain occurring at midnight at rest, accompanied by tightness in her throat without shortness of breath, palpitations, or diaphoresis. The symptoms lasted for a few minutes and were relieved spontaneously. Her symptoms were recurring and became increasingly more frequent. Her medical history included hypertension for 7 years and noncompliance with antihypertensives (irbesartan, 150 mg/day). She also reported abnormal glucose tolerance for the past year. She denied taking any other medicines. Physical examination upon admission revealed that vitals were all within normal limits: blood pressure 105/51 mmHg (1 mm Hg = 0.133 kPa), heart rate (HR) 56 beats/min, respiratory rate 20 /min, and oxygen saturation level at 99% (room air). Cardiac and pulmonary examination revealed normal heart sounds without murmur and clear lungs to auscultation. The abdomen was soft and nontender to palpation, without rebound tenderness. There was no appreciable bilateral lower extremity edema. The electrocardiogram (ECG) performed at rest showed normal sinus rhythm with no significant ST-T changes (Figure 1A); echocardiography completed in the ER showed a mildly thickened ventricular septum and left ventricular posterior wall, mild tricuspid regurgitation, and slightly reduced left ventricular ejection fraction (LVEF 50%, normal range: 55%-75%) (Figures 1B,C). ER laboratory tests indicated normal troponin I of 0.016 ng/mL (normal range, 0-0.04 ng/mL), creatine kinase MB isoenzyme of 0.7 ng/mL (normal range, 0-5.0 ng/mL), and myoglobin of 14.1 ng/mL (normal range, 0-70.0 ng/mL) levels. Since acute coronary syndrome (ACS) cannot be excluded, a loading dose of aspirin (300 mg) + clopidogrel (300 mg) was prescribed and coronary angiography (CAG) was suggested but was refused by the patient and her family members. The patient was then admitted to the cardiac care unit (CCU) for suspicion of ACS. Twelve minutes after hospitalization, her chest pain recurred, and monitoring ECG revealed ST-segment elevation in lead II and complete AV-B with HR at 41 beats/min accompanied by hypotension (BP at 96/51 mmHg) (Figures 2A,B). According to the characteristics of the patient's chest pain, ECG (near normal when chest pain was relieved), and biomarker (normal troponin I) obtained in ER, the diagnosis of CAS was highly suspected. With a possible diagnosis of CAS, 5 mg of diltiazem was administered intravenously with prompt relief of chest pain, and complete AV-B was converted back to sinus rhythm (HR at 59 beats/min) (Figure 2C). The patient was on 50 mg of diltiazem hydrochloride intravenously (at 5 mL/h) for maintenance. She received CAG the second day after a repeated suggestion by the physician, which revealed normal left main branch, 20%-30% stenosis at the opening and middle segment of the left anterior descending artery (LAD), 30% stenosis at the first diagonal branch (D1), 30% stenosis at the beginning of the circumflex branch (LCX), and 20% stenosis at the middle of the right coronary artery (RCA) (Figures 2D,E,F, Supplementary Videos S1-S3). Routine lab work during hospitalization revealed that white blood cell count, lipids, liver function, renal function, glycosylated hemoglobin, electrolytes, thyroid function, coagulation function, erythrocyte sedimentation rate, D-dimers, cytokines, and urinalysis were all within normal limits. Based on the patient's symptoms, ECG, and CA findings, a diagnosis of CAS was made. Repeated troponin (0.031 ng/mL) and ECG were normal (Figure 3). The patient was then prescribed diltiazem sustained-release capsules (90 mg, twice per day), an antiplatelet medication (aspirin, 100 mg per day), and lipid-regulating medication (atorvastatin, 20 mg per day). With other in-patient treatments and improving myocardial ischemia, the patient no longer had chest pain or discomfort during hospitalization. The patient was followed up on an outpatient basis without recurrence of chest pain or other reported symptoms. At her last follow-up appointment, she had remained symptom-free for the past 3 months and was in good clinical condition. The timeline of this case report is provided in Table 1.",
+  "entities": [
+    {
+      "id": "T1",
+      "type": "PATIENT",
+      "text": "44-year-old female patient",
+      "occ": 1
+    },
+    {
+      "id": "T2",
+      "type": "SYMPTOM",
+      "text": "intermittent chest pain",
+      "occ": 1
+    },
+    {
+      "id": "T3",
+      "type": "SYMPTOM",
+      "text": "chest tightness",
+      "occ": 1
+    },
+    {
+      "id": "T4",
+      "type": "SYMPTOM",
+      "text": "intermittent retrosternal pain",
+      "occ": 1
+    },
+    {
+      "id": "T5",
+      "type": "SYMPTOM",
+      "text": "tightness in her throat",
+      "occ": 1
+    },
+    {
+      "id": "T6",
+      "type": "DIAGNOSIS",
+      "text": "hypertension",
+      "occ": 1
+    },
+    {
+      "id": "T7",
+      "type": "MEDICATION",
+      "text": "antihypertensives",
+      "occ": 1
+    },
+    {
+      "id": "T8",
+      "type": "MEDICATION",
+      "text": "irbesartan",
+      "occ": 1
+    },
+    {
+      "id": "T9",
+      "type": "VALUE",
+      "text": "150 mg/day",
+      "occ": 1,
+      "value": "150",
+      "unit": "mg/day"
+    },
+    {
+      "id": "T10",
+      "type": "DIAGNOSIS",
+      "text": "abnormal glucose tolerance",
+      "occ": 1
+    },
+    {
+      "id": "T11",
+      "type": "PROCEDURE",
+      "text": "Physical examination upon admission",
+      "occ": 1
+    },
+    {
+      "id": "T12",
+      "type": "PROCEDURE",
+      "text": "blood pressure",
+      "occ": 1
+    },
+    {
+      "id": "T13",
+      "type": "VALUE",
+      "text": "105/51 mmHg",
+      "occ": 1,
+      "value": "105/51",
+      "unit": "mmHg"
+    },
+    {
+      "id": "T14",
+      "type": "PROCEDURE",
+      "text": "heart rate (HR)",
+      "occ": 1
+    },
+    {
+      "id": "T15",
+      "type": "VALUE",
+      "text": "56 beats/min",
+      "occ": 1,
+      "value": "56",
+      "unit": "beats/min"
+    },
+    {
+      "id": "T16",
+      "type": "PROCEDURE",
+      "text": "respiratory rate",
+      "occ": 1
+    },
+    {
+      "id": "T17",
+      "type": "VALUE",
+      "text": "20 /min",
+      "occ": 1,
+      "value": "20",
+      "unit": "/min"
+    },
+    {
+      "id": "T18",
+      "type": "PROCEDURE",
+      "text": "oxygen saturation level",
+      "occ": 1
+    },
+    {
+      "id": "T19",
+      "type": "VALUE",
+      "text": "99%",
+      "occ": 1,
+      "value": "99",
+      "unit": "%"
+    },
+    {
+      "id": "T20",
+      "type": "PROCEDURE",
+      "text": "electrocardiogram (ECG)",
+      "occ": 1
+    },
+    {
+      "id": "T21",
+      "type": "PROCEDURE",
+      "text": "echocardiography",
+      "occ": 1
+    },
+    {
+      "id": "T22",
+      "type": "FINDING",
+      "text": "mildly thickened ventricular septum and left ventricular posterior wall",
+      "occ": 1
+    },
+    {
+      "id": "T23",
+      "type": "FINDING",
+      "text": "mild tricuspid regurgitation",
+      "occ": 1
+    },
+    {
+      "id": "T24",
+      "type": "FINDING",
+      "text": "slightly reduced left ventricular ejection fraction",
+      "occ": 1
+    },
+    {
+      "id": "T25",
+      "type": "VALUE",
+      "text": "50%",
+      "occ": 1,
+      "value": "50",
+      "unit": "%"
+    },
+    {
+      "id": "T26",
+      "type": "PROCEDURE",
+      "text": "troponin I",
+      "occ": 1
+    },
+    {
+      "id": "T27",
+      "type": "VALUE",
+      "text": "0.016 ng/mL",
+      "occ": 1,
+      "value": "0.016",
+      "unit": "ng/mL"
+    },
+    {
+      "id": "T28",
+      "type": "PROCEDURE",
+      "text": "creatine kinase MB isoenzyme",
+      "occ": 1
+    },
+    {
+      "id": "T29",
+      "type": "VALUE",
+      "text": "0.7 ng/mL",
+      "occ": 1,
+      "value": "0.7",
+      "unit": "ng/mL"
+    },
+    {
+      "id": "T30",
+      "type": "PROCEDURE",
+      "text": "myoglobin",
+      "occ": 1
+    },
+    {
+      "id": "T31",
+      "type": "VALUE",
+      "text": "14.1 ng/mL",
+      "occ": 1,
+      "value": "14.1",
+      "unit": "ng/mL"
+    },
+    {
+      "id": "T32",
+      "type": "DIAGNOSIS",
+      "text": "acute coronary syndrome (ACS)",
+      "occ": 1
+    },
+    {
+      "id": "T33",
+      "type": "MEDICATION",
+      "text": "aspirin",
+      "occ": 1
+    },
+    {
+      "id": "T34",
+      "type": "VALUE",
+      "text": "300 mg",
+      "occ": 1,
+      "value": "300",
+      "unit": "mg"
+    },
+    {
+      "id": "T35",
+      "type": "MEDICATION",
+      "text": "clopidogrel",
+      "occ": 1
+    },
+    {
+      "id": "T36",
+      "type": "VALUE",
+      "text": "300 mg",
+      "occ": 2,
+      "value": "300",
+      "unit": "mg"
+    },
+    {
+      "id": "T37",
+      "type": "PROCEDURE",
+      "text": "monitoring ECG",
+      "occ": 1
+    },
+    {
+      "id": "T38",
+      "type": "FINDING",
+      "text": "ST-segment elevation in lead II",
+      "occ": 1
+    },
+    {
+      "id": "T39",
+      "type": "FINDING",
+      "text": "complete AV-B",
+      "occ": 1
+    },
+    {
+      "id": "T40",
+      "type": "FINDING",
+      "text": "hypotension",
+      "occ": 1
+    },
+    {
+      "id": "T41",
+      "type": "VALUE",
+      "text": "96/51 mmHg",
+      "occ": 1,
+      "value": "96/51",
+      "unit": "mmHg"
+    },
+    {
+      "id": "T42",
+      "type": "DIAGNOSIS",
+      "text": "CAS",
+      "occ": 1
+    },
+    {
+      "id": "T43",
+      "type": "MEDICATION",
+      "text": "diltiazem",
+      "occ": 1
+    },
+    {
+      "id": "T44",
+      "type": "VALUE",
+      "text": "5 mg",
+      "occ": 1,
+      "value": "5",
+      "unit": "mg"
+    },
+    {
+      "id": "T45",
+      "type": "MEDICATION",
+      "text": "diltiazem hydrochloride",
+      "occ": 1
+    },
+    {
+      "id": "T46",
+      "type": "VALUE",
+      "text": "50 mg",
+      "occ": 2,
+      "value": "50",
+      "unit": "mg"
+    },
+    {
+      "id": "T47",
+      "type": "PROCEDURE",
+      "text": "CAG",
+      "occ": 2
+    },
+    {
+      "id": "T48",
+      "type": "FINDING",
+      "text": "20%-30% stenosis at the opening and middle segment of the left anterior descending artery (LAD)",
+      "occ": 1
+    },
+    {
+      "id": "T49",
+      "type": "FINDING",
+      "text": "30% stenosis at the first diagonal branch (D1)",
+      "occ": 1
+    },
+    {
+      "id": "T50",
+      "type": "FINDING",
+      "text": "30% stenosis at the beginning of the circumflex branch (LCX)",
+      "occ": 1
+    },
+    {
+      "id": "T51",
+      "type": "FINDING",
+      "text": "20% stenosis at the middle of the right coronary artery (RCA)",
+      "occ": 1
+    },
+    {
+      "id": "T52",
+      "type": "PROCEDURE",
+      "text": "Routine lab work",
+      "occ": 1
+    },
+    {
+      "id": "T53",
+      "type": "DIAGNOSIS",
+      "text": "CAS",
+      "occ": 3
+    },
+    {
+      "id": "T54",
+      "type": "PROCEDURE",
+      "text": "troponin",
+      "occ": 3
+    },
+    {
+      "id": "T55",
+      "type": "VALUE",
+      "text": "0.031 ng/mL",
+      "occ": 1,
+      "value": "0.031",
+      "unit": "ng/mL"
+    },
+    {
+      "id": "T56",
+      "type": "MEDICATION",
+      "text": "diltiazem sustained-release capsules",
+      "occ": 1
+    },
+    {
+      "id": "T57",
+      "type": "VALUE",
+      "text": "90 mg, twice per day",
+      "occ": 1,
+      "value": "90",
+      "unit": "mg",
+      "frequency": "twice per day"
+    },
+    {
+      "id": "T58",
+      "type": "MEDICATION",
+      "text": "aspirin",
+      "occ": 2
+    },
+    {
+      "id": "T59",
+      "type": "VALUE",
+      "text": "100 mg per day",
+      "occ": 1,
+      "value": "100",
+      "unit": "mg",
+      "frequency": "per day"
+    },
+    {
+      "id": "T60",
+      "type": "MEDICATION",
+      "text": "atorvastatin",
+      "occ": 1
+    },
+    {
+      "id": "T61",
+      "type": "VALUE",
+      "text": "20 mg per day",
+      "occ": 1,
+      "value": "20",
+      "unit": "mg",
+      "frequency": "per day"
+    }
+  ],
+  "relations": [
+    {
+      "source": "T1",
+      "target": "T2",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T3",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T5",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T6",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T6",
+      "target": "T7",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T6",
+      "target": "T8",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T8",
+      "target": "T9",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T10",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T11",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T12",
+      "target": "T13",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T14",
+      "target": "T15",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T16",
+      "target": "T17",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T18",
+      "target": "T19",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T20",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T21",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T21",
+      "target": "T22",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T21",
+      "target": "T23",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T21",
+      "target": "T24",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T24",
+      "target": "T25",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T26",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T26",
+      "target": "T27",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T28",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T28",
+      "target": "T29",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T30",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T30",
+      "target": "T31",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T32",
+      "target": "T33",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T32",
+      "target": "T35",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T33",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T35",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T33",
+      "target": "T34",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T35",
+      "target": "T36",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T37",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T37",
+      "target": "T38",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T37",
+      "target": "T39",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T40",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T40",
+      "target": "T41",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T42",
+      "target": "T43",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T43",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T43",
+      "target": "T44",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T45",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T45",
+      "target": "T46",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T47",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T47",
+      "target": "T48",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T47",
+      "target": "T49",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T47",
+      "target": "T50",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T47",
+      "target": "T51",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T52",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T53",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T54",
+      "target": "T55",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T56",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T56",
+      "target": "T57",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T53",
+      "target": "T56",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T58",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T58",
+      "target": "T59",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T60",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T60",
+      "target": "T61",
+      "type": "HAS_VALUE"
+    }
+  ]
+}

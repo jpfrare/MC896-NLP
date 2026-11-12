@@ -1,0 +1,287 @@
+{
+  "case_id": "PMC3557982_01",
+  "split": "test",
+  "status": "revisado",
+  "annotator": "Claude (LLM)",
+  "reviewer": "",
+  "text": "Results for PCR of nasopharyngeal and tracheal aspiration samples were negative for influenza. Results were also negative for urinary antigen detection for pneumococcus and Legionella spp., hantavirus IgM, and tracheal and blood cultures. Gram staining of the respiratory specimen was notable for its abundance of leukocytes and absence of bacteria. Respiratory viral cultures revealed a cytopathic effect after 6 days of incubation, and adenovirus was confirmed by indirect immunofluorescence (Light Diagnostics Respiratory Panel I Viral Screening and Identification IFA; Millipore, Billerica, MA, USA). \nGiven the severity of this case, the virus isolate from the patient was sent to the National Microbiology Laboratory in Winnipeg, Manitoba, Canada, to determine its serotype by partial hexon gene sequencing, as described; the infecting strain was found to be HAdV-14. Postmortem examination of the patient revealed dark purple, heavy lungs with marked consolidation and patchy hemorrhagic foci; the right lung weighed 1,593 g and the left 1,268 g (reference range 350-450 g). Examination by microscopy showed diffuse alveolar damage, fibrinohemorrhagic changes, areas of necrosis, and cellular debris (Figure 1). Immunohistochemistry (Anti-Adenovirus Antibody, clone 20/11 | MAB8052; Millipore) for adenovirus showed few epithelial cells which had cytoplasmic granular and nuclear positivity.\nOnce HAdV-14 had been isolated, we conducted a retrospective study of all adenovirus-positive viral cultures performed at the Provincial Laboratory for Viral Illnesses, Centre hospitalier universitaire Dr-Georges-L.-Dumont (Moncton, New Brunswick, Canada), to search for other HAdV-14 cases that might have occurred during March 21, 2011-August 31, 2011. All 14 single-patient, adenovirus-positive isolates found during the survey were submitted for partial hexon gene sequencing; HAdV-14 was found in 2 of the isolates. Of the 12 non-HAdV-14 isolates, 1 was HAdV serotype 1, 8 were HAdV serotype 2, and 3 were HAdV serotype 3. The clinical data for the 2 HAdV-14 cases was limited. The first was a case of upper respiratory tract infection and acute bilateral otitis media in a 1-year-old boy who was hospitalized in July 2011. The second was a case of severe pneumonia in a 45-year-old man who was hospitalized in August 2011. Both patients survived.\nThe 3 cases of HAdV-14 infection were severe, requiring hospitalization of the patients. Pneumonia developed in 2 of the patients, 1 of whom died. The cases occurred within a brief 43-day period, and the young boy and man lived within a 35-km radius of the female patient who died. The clinical outcome for these cases is consistent with previously reported clinical data on HAdV-14 infection and the apparently enhanced virulence of this strain.\nWe performed nucleotide sequencing of the E1A, fiber, and hexon genes of the HAdV-14 isolates from Canada and compared the sequences with those for published adenovirus subspecies B2 (type 11, 14, 34, and 35) (Figure 2). We found no differences in the nucleic acid sequences of the 3 isolates from Canada, which were also identical to HAdV-14p1 strains from the United States and Ireland. The fiber gene sequence of the isolates from Canada contained the 6-nt deletion identified in HAdV-14p1 strain from the United States and Ireland. Phylogenetic analysis of the E1A, fiber, and hexon genes revealed that isolates from Canada, the United States, and Ireland clustered together. Restriction enzyme analysis was not performed on the 3 isolates from Canada; however, phylogenetic analysis and the presence of the 6-nt deletion suggested that these isolates corresponded to the genomic variant HAdV-14p1.",
+  "entities": [
+    {
+      "id": "T1",
+      "type": "PROCEDURE",
+      "text": "PCR of nasopharyngeal and tracheal aspiration samples",
+      "occ": 1
+    },
+    {
+      "id": "T2",
+      "type": "PROCEDURE",
+      "text": "urinary antigen detection",
+      "occ": 1
+    },
+    {
+      "id": "T3",
+      "type": "PROCEDURE",
+      "text": "tracheal and blood cultures",
+      "occ": 1
+    },
+    {
+      "id": "T4",
+      "type": "PROCEDURE",
+      "text": "Gram staining of the respiratory specimen",
+      "occ": 1
+    },
+    {
+      "id": "T5",
+      "type": "FINDING",
+      "text": "abundance of leukocytes",
+      "occ": 1
+    },
+    {
+      "id": "T6",
+      "type": "PROCEDURE",
+      "text": "Respiratory viral cultures",
+      "occ": 1
+    },
+    {
+      "id": "T7",
+      "type": "FINDING",
+      "text": "cytopathic effect",
+      "occ": 1
+    },
+    {
+      "id": "T8",
+      "type": "PROCEDURE",
+      "text": "indirect immunofluorescence",
+      "occ": 1
+    },
+    {
+      "id": "T9",
+      "type": "DIAGNOSIS",
+      "text": "adenovirus",
+      "occ": 1
+    },
+    {
+      "id": "T10",
+      "type": "PATIENT",
+      "text": "patient",
+      "occ": 1
+    },
+    {
+      "id": "T11",
+      "type": "PROCEDURE",
+      "text": "partial hexon gene sequencing",
+      "occ": 1
+    },
+    {
+      "id": "T12",
+      "type": "DIAGNOSIS",
+      "text": "HAdV-14",
+      "occ": 1
+    },
+    {
+      "id": "T13",
+      "type": "PROCEDURE",
+      "text": "Postmortem examination",
+      "occ": 1
+    },
+    {
+      "id": "T14",
+      "type": "FINDING",
+      "text": "dark purple, heavy lungs",
+      "occ": 1
+    },
+    {
+      "id": "T15",
+      "type": "FINDING",
+      "text": "marked consolidation",
+      "occ": 1
+    },
+    {
+      "id": "T16",
+      "type": "FINDING",
+      "text": "patchy hemorrhagic foci",
+      "occ": 1
+    },
+    {
+      "id": "T17",
+      "type": "FINDING",
+      "text": "right lung",
+      "occ": 1
+    },
+    {
+      "id": "T18",
+      "type": "VALUE",
+      "text": "1,593 g",
+      "occ": 1,
+      "value": "1593",
+      "unit": "g"
+    },
+    {
+      "id": "T19",
+      "type": "VALUE",
+      "text": "1,268 g",
+      "occ": 1,
+      "value": "1268",
+      "unit": "g"
+    },
+    {
+      "id": "T20",
+      "type": "PROCEDURE",
+      "text": "microscopy",
+      "occ": 1
+    },
+    {
+      "id": "T21",
+      "type": "FINDING",
+      "text": "diffuse alveolar damage",
+      "occ": 1
+    },
+    {
+      "id": "T22",
+      "type": "FINDING",
+      "text": "fibrinohemorrhagic changes",
+      "occ": 1
+    },
+    {
+      "id": "T23",
+      "type": "FINDING",
+      "text": "areas of necrosis",
+      "occ": 1
+    },
+    {
+      "id": "T24",
+      "type": "FINDING",
+      "text": "cellular debris",
+      "occ": 1
+    },
+    {
+      "id": "T25",
+      "type": "PROCEDURE",
+      "text": "Immunohistochemistry",
+      "occ": 1
+    },
+    {
+      "id": "T26",
+      "type": "FINDING",
+      "text": "cytoplasmic granular and nuclear positivity",
+      "occ": 1
+    }
+  ],
+  "relations": [
+    {
+      "source": "T10",
+      "target": "T1",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T10",
+      "target": "T2",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T10",
+      "target": "T3",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T10",
+      "target": "T4",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T4",
+      "target": "T5",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T10",
+      "target": "T6",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T6",
+      "target": "T7",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T10",
+      "target": "T8",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T8",
+      "target": "T9",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T11",
+      "target": "T12",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T10",
+      "target": "T12",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T10",
+      "target": "T13",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T13",
+      "target": "T14",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T13",
+      "target": "T15",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T13",
+      "target": "T16",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T17",
+      "target": "T18",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T10",
+      "target": "T20",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T20",
+      "target": "T21",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T20",
+      "target": "T22",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T20",
+      "target": "T23",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T20",
+      "target": "T24",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T10",
+      "target": "T25",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T25",
+      "target": "T26",
+      "type": "SUPPORTS"
+    }
+  ]
+}

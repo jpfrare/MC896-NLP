@@ -1,0 +1,527 @@
+{
+  "case_id": "PMC11722600_02",
+  "split": "test",
+  "status": "revisado",
+  "annotator": "Claude (LLM)",
+  "reviewer": "",
+  "text": "A 44-year-old female with a history of endometriosis on hormonal treatment, previous surgeries including two cesarean sections and a laparoscopic exploration with resection of pelvic endometriotic foci two years prior, presented with abdominal pain for 72 h, initially in the epigastrium and later localized in RIF, associated with oral intolerance. No fever or urinary symptoms. No dysmenorrhea or chronic cyclical abdominal pain.\nPhysical examination showed abdominal pain in RIF, with localized tenderness and positive McBurney's sign. Rebound tenderness was positive in the RIF showing a positive Blumberg sign; obturator sign was negative.\nLaboratory tests indicated leukocytosis with 17,200/mm3 white blood cells (NR 3800-10,000/mm3), CRP at 85 mg/L (NR <5 mg/dL). A presumptive diagnosis of acute appendicitis was made, and an abdominal and pelvic CT revealed an enlarged cecal appendix measuring 17 mm in diameter with marked inflammatory process around the cecum and terminal ileum, suggestive of an appendiceal phlegmon.\nWith a diagnosis of advanced appendicitis, non-operative treatment with intravenous antibiotics was initially indicated. The evolution was irregular, with fever, increased abdominal pain, tachycardia, and rising acute phase reactants, leading to exploratory laparoscopy which revealed inflammatory process in RIF adhered to the anterior and lateral parietal peritoneum involving the cecum, terminal ileum, and greater omentum. A 75 cc abscess of purulent fluid was drained. No further surgery was performed due to the firmness of the inflammatory process. Two Jackson Pratt (JP) drains were placed in the pelvis and right paracolic space. Bacteriological study of the collection showed no germ growth. The patient improved and was discharged after 7 days of admisison; before this a control CT was performed to ensure complete drainage of the periappendiceal collection, as this case presented an atypical scenario for our team.\nAt 6 months, a follow-up CT (Image 5A, Image 5B) showed an enlarged cecal appendix with a coprolite inside, without acute inflammatory process or collections. Although the patient was asymptomatic, a scheduled laparoscopic appendectomy was suggested due to the persistent enlargement of the appendix, coprolite, and the young age of the patient with a risk of future inflammatory episodes. Laparoscopic appendectomy was performed, revealing a cecal appendix with a significant inflammatory component. The base of the appendix had a diameter of approximately 2.5 cm, requiring the use of a 45 mm blue cutting linear stapler. She was discharged on the third postoperative day without complications.\nHistopathological examination showed a cecal appendix with a coprolite inside its lumen and chronic inflammatory process, with endometrial glands lined by cylindrical cells without atypia in the muscular and serosal layers, lined by normal columnar epithelial cells, a classic histological feature of endometriosis; these were surrounded by fusocellular stromal cells with a spindle shape that resembles the endometrial stroma found in the uterine lining with foci of recent bleeding, that indicates hemorrhage associated with endometrial activity in ectopic location; no malignant lesions were found (Image 6A, Image 6B, Image 7).\nThe patient is currently asymptomatic and under periodic gynecological follow-up.",
+  "entities": [
+    {
+      "id": "T1",
+      "type": "PATIENT",
+      "text": "44-year-old female",
+      "occ": 1
+    },
+    {
+      "id": "T2",
+      "type": "DIAGNOSIS",
+      "text": "endometriosis",
+      "occ": 1
+    },
+    {
+      "id": "T3",
+      "type": "MEDICATION",
+      "text": "hormonal treatment",
+      "occ": 1
+    },
+    {
+      "id": "T4",
+      "type": "PROCEDURE",
+      "text": "cesarean sections",
+      "occ": 1
+    },
+    {
+      "id": "T5",
+      "type": "PROCEDURE",
+      "text": "laparoscopic exploration with resection of pelvic endometriotic foci",
+      "occ": 1
+    },
+    {
+      "id": "T6",
+      "type": "SYMPTOM",
+      "text": "abdominal pain",
+      "occ": 1
+    },
+    {
+      "id": "T7",
+      "type": "SYMPTOM",
+      "text": "oral intolerance",
+      "occ": 1
+    },
+    {
+      "id": "T8",
+      "type": "PROCEDURE",
+      "text": "Physical examination",
+      "occ": 1
+    },
+    {
+      "id": "T9",
+      "type": "FINDING",
+      "text": "localized tenderness",
+      "occ": 1
+    },
+    {
+      "id": "T10",
+      "type": "FINDING",
+      "text": "positive McBurney's sign",
+      "occ": 1
+    },
+    {
+      "id": "T11",
+      "type": "FINDING",
+      "text": "Rebound tenderness",
+      "occ": 1
+    },
+    {
+      "id": "T12",
+      "type": "FINDING",
+      "text": "positive Blumberg sign",
+      "occ": 1
+    },
+    {
+      "id": "T13",
+      "type": "PROCEDURE",
+      "text": "Laboratory tests",
+      "occ": 1
+    },
+    {
+      "id": "T14",
+      "type": "FINDING",
+      "text": "leukocytosis",
+      "occ": 1
+    },
+    {
+      "id": "T15",
+      "type": "PROCEDURE",
+      "text": "white blood cells",
+      "occ": 1
+    },
+    {
+      "id": "T16",
+      "type": "VALUE",
+      "text": "17,200/mm3",
+      "occ": 1,
+      "value": "17200",
+      "unit": "/mm3"
+    },
+    {
+      "id": "T17",
+      "type": "PROCEDURE",
+      "text": "CRP",
+      "occ": 1
+    },
+    {
+      "id": "T18",
+      "type": "VALUE",
+      "text": "85 mg/L",
+      "occ": 1,
+      "value": "85",
+      "unit": "mg/L"
+    },
+    {
+      "id": "T19",
+      "type": "DIAGNOSIS",
+      "text": "acute appendicitis",
+      "occ": 1
+    },
+    {
+      "id": "T20",
+      "type": "PROCEDURE",
+      "text": "abdominal and pelvic CT",
+      "occ": 1
+    },
+    {
+      "id": "T21",
+      "type": "FINDING",
+      "text": "enlarged cecal appendix",
+      "occ": 1
+    },
+    {
+      "id": "T22",
+      "type": "VALUE",
+      "text": "17 mm",
+      "occ": 1,
+      "value": "17",
+      "unit": "mm"
+    },
+    {
+      "id": "T23",
+      "type": "FINDING",
+      "text": "marked inflammatory process around the cecum and terminal ileum",
+      "occ": 1
+    },
+    {
+      "id": "T24",
+      "type": "DIAGNOSIS",
+      "text": "appendiceal phlegmon",
+      "occ": 1
+    },
+    {
+      "id": "T25",
+      "type": "DIAGNOSIS",
+      "text": "advanced appendicitis",
+      "occ": 1
+    },
+    {
+      "id": "T26",
+      "type": "MEDICATION",
+      "text": "intravenous antibiotics",
+      "occ": 1
+    },
+    {
+      "id": "T27",
+      "type": "SYMPTOM",
+      "text": "fever",
+      "occ": 2
+    },
+    {
+      "id": "T28",
+      "type": "SYMPTOM",
+      "text": "increased abdominal pain",
+      "occ": 1
+    },
+    {
+      "id": "T29",
+      "type": "FINDING",
+      "text": "tachycardia",
+      "occ": 1
+    },
+    {
+      "id": "T30",
+      "type": "FINDING",
+      "text": "rising acute phase reactants",
+      "occ": 1
+    },
+    {
+      "id": "T31",
+      "type": "PROCEDURE",
+      "text": "exploratory laparoscopy",
+      "occ": 1
+    },
+    {
+      "id": "T32",
+      "type": "FINDING",
+      "text": "inflammatory process in RIF",
+      "occ": 1
+    },
+    {
+      "id": "T33",
+      "type": "FINDING",
+      "text": "abscess of purulent fluid",
+      "occ": 1
+    },
+    {
+      "id": "T34",
+      "type": "VALUE",
+      "text": "75 cc",
+      "occ": 1,
+      "value": "75",
+      "unit": "cc"
+    },
+    {
+      "id": "T35",
+      "type": "PROCEDURE",
+      "text": "Jackson Pratt (JP) drains",
+      "occ": 1
+    },
+    {
+      "id": "T36",
+      "type": "PROCEDURE",
+      "text": "Bacteriological study of the collection",
+      "occ": 1
+    },
+    {
+      "id": "T37",
+      "type": "PROCEDURE",
+      "text": "control CT",
+      "occ": 1
+    },
+    {
+      "id": "T38",
+      "type": "PROCEDURE",
+      "text": "follow-up CT",
+      "occ": 1
+    },
+    {
+      "id": "T39",
+      "type": "FINDING",
+      "text": "enlarged cecal appendix",
+      "occ": 2
+    },
+    {
+      "id": "T40",
+      "type": "FINDING",
+      "text": "coprolite",
+      "occ": 1
+    },
+    {
+      "id": "T41",
+      "type": "PROCEDURE",
+      "text": "Laparoscopic appendectomy",
+      "occ": 1
+    },
+    {
+      "id": "T42",
+      "type": "FINDING",
+      "text": "significant inflammatory component",
+      "occ": 1
+    },
+    {
+      "id": "T43",
+      "type": "PROCEDURE",
+      "text": "Histopathological examination",
+      "occ": 1
+    },
+    {
+      "id": "T44",
+      "type": "FINDING",
+      "text": "chronic inflammatory process",
+      "occ": 1
+    },
+    {
+      "id": "T45",
+      "type": "FINDING",
+      "text": "endometrial glands lined by cylindrical cells without atypia",
+      "occ": 1
+    },
+    {
+      "id": "T46",
+      "type": "DIAGNOSIS",
+      "text": "endometriosis",
+      "occ": 2
+    },
+    {
+      "id": "T47",
+      "type": "FINDING",
+      "text": "foci of recent bleeding",
+      "occ": 1
+    }
+  ],
+  "relations": [
+    {
+      "source": "T1",
+      "target": "T2",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T2",
+      "target": "T3",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T3",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T5",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T6",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T7",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T8",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T8",
+      "target": "T9",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T8",
+      "target": "T10",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T8",
+      "target": "T11",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T8",
+      "target": "T12",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T13",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T13",
+      "target": "T14",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T15",
+      "target": "T16",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T17",
+      "target": "T18",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T19",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T20",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T20",
+      "target": "T21",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T21",
+      "target": "T22",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T20",
+      "target": "T23",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T23",
+      "target": "T24",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T25",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T25",
+      "target": "T26",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T26",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T27",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T28",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T29",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T31",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T31",
+      "target": "T32",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T33",
+      "target": "T34",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T35",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T36",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T37",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T38",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T38",
+      "target": "T39",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T38",
+      "target": "T40",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T41",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T41",
+      "target": "T42",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T25",
+      "target": "T41",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T43",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T43",
+      "target": "T44",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T43",
+      "target": "T45",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T45",
+      "target": "T46",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T43",
+      "target": "T47",
+      "type": "SUPPORTS"
+    }
+  ]
+}

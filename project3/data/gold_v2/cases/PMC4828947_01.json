@@ -1,0 +1,384 @@
+{
+  "case_id": "PMC4828947_01",
+  "split": "test",
+  "status": "revisado",
+  "annotator": "Claude (LLM)",
+  "reviewer": "",
+  "text": "A 61-year-old man presented with chronic drug-resistant seizures since the age of four. After video-electroencephalogram (EEG) analysis, he was found to have complex partial seizures arising from the left temporal lobe. The seizures started with an unforced, nonversive head turning to the left, followed by a dystonic posturing of the right hand. Impairment of consciousness and apprehension together with dysphasia occurred. Postictally, the dysphasia continued and frequently there was nose wiping with the left hand. When he was considered a candidate for surgery, the patient had 1-2 seizures per month with a duration of 1 min. The seizures were treated with oxcarbazepine 1200 mg/day and valproic acid 1500 mg/day. The medical history was negative for epilepsy-associated risk factors such as febrile seizures, meningitis, and head trauma. The family history was negative with regard to epilepsy. Neurological examination demonstrated no abnormalities. A 3-Tesla magnetic resonance imaging (MRI) scan showed a cortical lesion in the medial and superior temporal gyrus of the anterior left temporal lobe, which appeared partially cystic and partially solid.\nThe solid part and the cyst wall enhanced after gadolinium administration. Signs of calcification or hemosiderin products were seen in the cyst wall [Figures 1 and 2]. Ictal and interictal EEG showed an epileptiform focus in the left temporal lobe, congruent with the clinical semiology and the lesion on MRI. The surgical treatment consisted of an awake craniotomy (Penfield procedure) with a maximal left-sided temporal lobectomy plus amygdalohippocampectomy and gross-total lesionectomy. The histological diagnosis was a mixed ganglioglioma-DNET, WHO Grade I. One part of the lesion [Figure 3] had a nodular myxoid, mucinous aspect with axonal bundles surrounded by oligodendrocyte-like cells. Between these bundles, an eosinophil matrix with neurons was found. The lesion stained positive with synaptophysin and S100, but was negative for glial fibrillary acidic protein (GFAP). A Ki-67-staining showed no elevated proliferative activity. This part of the lesion matched the diagnosis of a DNET, WHO Grade I. The other part of the lesion [Figure 4] had a clear neuronal and glial component and showed large and polymorph ganglion cells in a fibrillary matrix with glial cells and perivascular lymphocytic infiltrates. The neuronal part stained positive with synaptophysin and some ganglion cells were CD34 positive. Glial cells stained positive with GFAP, and Ki-67-staining was negative. Hence, this part of the lesion was compatible with a ganglioglioma.\nIn the first two postoperative weeks, the patient had mixed speech disturbances most probably due to manipulation-induced edema. Three weeks after operation, these disturbances had disappeared completely. Until now (60 months after operation), the patient is seizure-free.",
+  "entities": [
+    {
+      "id": "T1",
+      "type": "PATIENT",
+      "text": "61-year-old man",
+      "occ": 1
+    },
+    {
+      "id": "T2",
+      "type": "SYMPTOM",
+      "text": "chronic drug-resistant seizures",
+      "occ": 1
+    },
+    {
+      "id": "T3",
+      "type": "PROCEDURE",
+      "text": "video-electroencephalogram (EEG)",
+      "occ": 1
+    },
+    {
+      "id": "T4",
+      "type": "DIAGNOSIS",
+      "text": "complex partial seizures",
+      "occ": 1
+    },
+    {
+      "id": "T5",
+      "type": "SYMPTOM",
+      "text": "nonversive head turning to the left",
+      "occ": 1
+    },
+    {
+      "id": "T6",
+      "type": "SYMPTOM",
+      "text": "dystonic posturing of the right hand",
+      "occ": 1
+    },
+    {
+      "id": "T7",
+      "type": "SYMPTOM",
+      "text": "Impairment of consciousness",
+      "occ": 1
+    },
+    {
+      "id": "T8",
+      "type": "SYMPTOM",
+      "text": "apprehension",
+      "occ": 1
+    },
+    {
+      "id": "T9",
+      "type": "SYMPTOM",
+      "text": "dysphasia",
+      "occ": 1
+    },
+    {
+      "id": "T10",
+      "type": "SYMPTOM",
+      "text": "nose wiping",
+      "occ": 1
+    },
+    {
+      "id": "T11",
+      "type": "MEDICATION",
+      "text": "oxcarbazepine",
+      "occ": 1
+    },
+    {
+      "id": "T12",
+      "type": "VALUE",
+      "text": "1200 mg/day",
+      "occ": 1,
+      "value": "1200",
+      "unit": "mg/day"
+    },
+    {
+      "id": "T13",
+      "type": "MEDICATION",
+      "text": "valproic acid",
+      "occ": 1
+    },
+    {
+      "id": "T14",
+      "type": "VALUE",
+      "text": "1500 mg/day",
+      "occ": 1,
+      "value": "1500",
+      "unit": "mg/day"
+    },
+    {
+      "id": "T15",
+      "type": "PROCEDURE",
+      "text": "Neurological examination",
+      "occ": 1
+    },
+    {
+      "id": "T16",
+      "type": "PROCEDURE",
+      "text": "3-Tesla magnetic resonance imaging (MRI) scan",
+      "occ": 1
+    },
+    {
+      "id": "T17",
+      "type": "FINDING",
+      "text": "cortical lesion",
+      "occ": 1
+    },
+    {
+      "id": "T18",
+      "type": "FINDING",
+      "text": "Signs of calcification or hemosiderin products",
+      "occ": 1
+    },
+    {
+      "id": "T19",
+      "type": "PROCEDURE",
+      "text": "Ictal and interictal EEG",
+      "occ": 1
+    },
+    {
+      "id": "T20",
+      "type": "FINDING",
+      "text": "epileptiform focus in the left temporal lobe",
+      "occ": 1
+    },
+    {
+      "id": "T21",
+      "type": "PROCEDURE",
+      "text": "awake craniotomy (Penfield procedure)",
+      "occ": 1
+    },
+    {
+      "id": "T22",
+      "type": "PROCEDURE",
+      "text": "maximal left-sided temporal lobectomy",
+      "occ": 1
+    },
+    {
+      "id": "T23",
+      "type": "PROCEDURE",
+      "text": "amygdalohippocampectomy",
+      "occ": 1
+    },
+    {
+      "id": "T24",
+      "type": "PROCEDURE",
+      "text": "gross-total lesionectomy",
+      "occ": 1
+    },
+    {
+      "id": "T25",
+      "type": "DIAGNOSIS",
+      "text": "mixed ganglioglioma-DNET",
+      "occ": 1
+    },
+    {
+      "id": "T26",
+      "type": "FINDING",
+      "text": "nodular myxoid, mucinous aspect",
+      "occ": 1
+    },
+    {
+      "id": "T27",
+      "type": "PROCEDURE",
+      "text": "Ki-67-staining",
+      "occ": 1
+    },
+    {
+      "id": "T28",
+      "type": "FINDING",
+      "text": "no elevated proliferative activity",
+      "occ": 1
+    },
+    {
+      "id": "T29",
+      "type": "DIAGNOSIS",
+      "text": "DNET",
+      "occ": 2
+    },
+    {
+      "id": "T30",
+      "type": "FINDING",
+      "text": "large and polymorph ganglion cells",
+      "occ": 1
+    },
+    {
+      "id": "T31",
+      "type": "DIAGNOSIS",
+      "text": "ganglioglioma",
+      "occ": 2
+    },
+    {
+      "id": "T32",
+      "type": "SYMPTOM",
+      "text": "mixed speech disturbances",
+      "occ": 1
+    },
+    {
+      "id": "T33",
+      "type": "FINDING",
+      "text": "manipulation-induced edema",
+      "occ": 1
+    }
+  ],
+  "relations": [
+    {
+      "source": "T1",
+      "target": "T2",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T3",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T3",
+      "target": "T4",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T5",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T6",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T7",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T8",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T9",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T10",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T4",
+      "target": "T11",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T4",
+      "target": "T13",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T11",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T13",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T11",
+      "target": "T12",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T13",
+      "target": "T14",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T15",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T16",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T16",
+      "target": "T17",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T16",
+      "target": "T18",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T19",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T19",
+      "target": "T20",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T21",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T22",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T23",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T24",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T4",
+      "target": "T22",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T4",
+      "target": "T24",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T25",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T26",
+      "target": "T29",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T27",
+      "target": "T28",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T30",
+      "target": "T31",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T32",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T33",
+      "type": "HAS_SYMPTOM"
+    }
+  ]
+}

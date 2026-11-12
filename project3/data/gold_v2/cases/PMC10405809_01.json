@@ -1,0 +1,508 @@
+{
+  "case_id": "PMC10405809_01",
+  "split": "test",
+  "status": "revisado",
+  "annotator": "Claude (LLM)",
+  "reviewer": "",
+  "text": "A 55-year-old female presented with progressive dysphagia to solids and lost 10 kg weight over two years. She had heartburn and epigastric burning pain during the past 5 years, for which she took over-the-counter acid-suppressive medications. She denied a history of ingesting a caustic substance, radiotherapy, atopy, and other comorbid illnesses. None of her family members had any gastrointestinal disease. She was neither an alcoholic nor a smoker. On examination, she was pale and ill-nourished. She did not have significant lymph node enlargement. Examination of the abdomen, cardiovascular and respiratory systems was unremarkable. Blood investigations showed hemoglobin 8.8 gm/dL, total leukocyte count 6.4 x 109/L, platelet counts 510 x 109/L, and serum ferritin 8.1 microg/L. Peripheral smear showed microcytic and hypochromic red blood cells. Barium swallow showed a 3 cm x 2 cm sized diverticulum from the right lateral wall of the cervical esophagus and a short segment narrowing in the distal esophagus with upstream dilation (Fig. 1). We initially suspected gastroesophageal reflux disease (GERD) with peptic stricture of the esophagus; however, we wanted to rule out underlying malignancy because of profound weight loss and anemia. Hence a computed tomography (CT) scan of the neck and thorax was done, which confirmed KJD and showed a homogenous circumferential wall thickening in the lower esophagus with no significant periesophageal lymph nodes (Fig. 2).\nEsophagogastroduodenoscopy revealed KJD at 20 cm from incisors and a tight stricture at the lower esophagus beyond which the endoscope was not negotiable (Fig. 3). The stricture was dilated with a controlled radial expansion (CRE) balloon up to 12 mm (Fig. 3). Biopsies from the stricture site were negative for malignancy. We considered peptic stricture and malignancy of the distal esophagus in the differential diagnosis. Though profound weight loss and anemia raised suspicion of malignancy, the long duration of symptoms, benign CT scan characteristics, and biopsy from the stricture site confirmed peptic stricture in this case. The upper esophageal diverticulum in barium swallow and endoscopy prompted us to consider ZD, KJD, and LD. However, the CT scan confirmed the origin of the diverticulum from the anterolateral wall of the esophagus below the cricopharyngeus muscle. Hence, a final diagnosis of KJD and peptic stricture was made. The patient underwent three CRE balloon dilatation sessions from 12 to 15 mm at 4-weeks intervals. Post dilatation, she was started on capsule omeprazole 20 mg twice daily along with hematinics. After 6 months, she gained 7 kg weight, could take feeds normally, and her repeat hemoglobin was 10.9 gm/dL. She is currently doing well during follow-up.",
+  "entities": [
+    {
+      "id": "T1",
+      "type": "PATIENT",
+      "text": "55-year-old female",
+      "occ": 1
+    },
+    {
+      "id": "T2",
+      "type": "SYMPTOM",
+      "text": "progressive dysphagia to solids",
+      "occ": 1
+    },
+    {
+      "id": "T3",
+      "type": "SYMPTOM",
+      "text": "lost 10 kg weight",
+      "occ": 1
+    },
+    {
+      "id": "T4",
+      "type": "VALUE",
+      "text": "10 kg",
+      "occ": 1,
+      "value": "10",
+      "unit": "kg"
+    },
+    {
+      "id": "T5",
+      "type": "SYMPTOM",
+      "text": "heartburn",
+      "occ": 1
+    },
+    {
+      "id": "T6",
+      "type": "SYMPTOM",
+      "text": "epigastric burning pain",
+      "occ": 1
+    },
+    {
+      "id": "T7",
+      "type": "MEDICATION",
+      "text": "over-the-counter acid-suppressive medications",
+      "occ": 1
+    },
+    {
+      "id": "T8",
+      "type": "PROCEDURE",
+      "text": "examination",
+      "occ": 1
+    },
+    {
+      "id": "T9",
+      "type": "FINDING",
+      "text": "pale",
+      "occ": 1
+    },
+    {
+      "id": "T10",
+      "type": "FINDING",
+      "text": "ill-nourished",
+      "occ": 1
+    },
+    {
+      "id": "T11",
+      "type": "PROCEDURE",
+      "text": "Blood investigations",
+      "occ": 1
+    },
+    {
+      "id": "T12",
+      "type": "PROCEDURE",
+      "text": "hemoglobin",
+      "occ": 1
+    },
+    {
+      "id": "T13",
+      "type": "VALUE",
+      "text": "8.8 gm/dL",
+      "occ": 1,
+      "value": "8.8",
+      "unit": "gm/dL"
+    },
+    {
+      "id": "T14",
+      "type": "PROCEDURE",
+      "text": "total leukocyte count",
+      "occ": 1
+    },
+    {
+      "id": "T15",
+      "type": "VALUE",
+      "text": "6.4 x 109/L",
+      "occ": 1,
+      "value": "6.4 x 10^9",
+      "unit": "/L"
+    },
+    {
+      "id": "T16",
+      "type": "PROCEDURE",
+      "text": "platelet counts",
+      "occ": 1
+    },
+    {
+      "id": "T17",
+      "type": "VALUE",
+      "text": "510 x 109/L",
+      "occ": 1,
+      "value": "510 x 10^9",
+      "unit": "/L"
+    },
+    {
+      "id": "T18",
+      "type": "PROCEDURE",
+      "text": "serum ferritin",
+      "occ": 1
+    },
+    {
+      "id": "T19",
+      "type": "VALUE",
+      "text": "8.1 microg/L",
+      "occ": 1,
+      "value": "8.1",
+      "unit": "microg/L"
+    },
+    {
+      "id": "T20",
+      "type": "PROCEDURE",
+      "text": "Peripheral smear",
+      "occ": 1
+    },
+    {
+      "id": "T21",
+      "type": "FINDING",
+      "text": "microcytic and hypochromic red blood cells",
+      "occ": 1
+    },
+    {
+      "id": "T22",
+      "type": "PROCEDURE",
+      "text": "Barium swallow",
+      "occ": 1
+    },
+    {
+      "id": "T23",
+      "type": "VALUE",
+      "text": "3 cm x 2 cm",
+      "occ": 1,
+      "value": "3 x 2",
+      "unit": "cm"
+    },
+    {
+      "id": "T24",
+      "type": "FINDING",
+      "text": "diverticulum",
+      "occ": 1
+    },
+    {
+      "id": "T25",
+      "type": "FINDING",
+      "text": "short segment narrowing in the distal esophagus",
+      "occ": 1
+    },
+    {
+      "id": "T26",
+      "type": "DIAGNOSIS",
+      "text": "gastroesophageal reflux disease (GERD)",
+      "occ": 1
+    },
+    {
+      "id": "T27",
+      "type": "DIAGNOSIS",
+      "text": "peptic stricture of the esophagus",
+      "occ": 1
+    },
+    {
+      "id": "T28",
+      "type": "DIAGNOSIS",
+      "text": "anemia",
+      "occ": 1
+    },
+    {
+      "id": "T29",
+      "type": "PROCEDURE",
+      "text": "computed tomography (CT) scan of the neck and thorax",
+      "occ": 1
+    },
+    {
+      "id": "T30",
+      "type": "DIAGNOSIS",
+      "text": "KJD",
+      "occ": 1
+    },
+    {
+      "id": "T31",
+      "type": "FINDING",
+      "text": "homogenous circumferential wall thickening in the lower esophagus",
+      "occ": 1
+    },
+    {
+      "id": "T32",
+      "type": "PROCEDURE",
+      "text": "Esophagogastroduodenoscopy",
+      "occ": 1
+    },
+    {
+      "id": "T33",
+      "type": "DIAGNOSIS",
+      "text": "KJD",
+      "occ": 2
+    },
+    {
+      "id": "T34",
+      "type": "FINDING",
+      "text": "tight stricture at the lower esophagus",
+      "occ": 1
+    },
+    {
+      "id": "T35",
+      "type": "PROCEDURE",
+      "text": "controlled radial expansion (CRE) balloon",
+      "occ": 1
+    },
+    {
+      "id": "T36",
+      "type": "VALUE",
+      "text": "12 mm",
+      "occ": 1,
+      "value": "12",
+      "unit": "mm"
+    },
+    {
+      "id": "T37",
+      "type": "PROCEDURE",
+      "text": "Biopsies from the stricture site",
+      "occ": 1
+    },
+    {
+      "id": "T38",
+      "type": "PROCEDURE",
+      "text": "biopsy from the stricture site",
+      "occ": 1
+    },
+    {
+      "id": "T39",
+      "type": "DIAGNOSIS",
+      "text": "peptic stricture",
+      "occ": 3
+    },
+    {
+      "id": "T40",
+      "type": "DIAGNOSIS",
+      "text": "KJD",
+      "occ": 4
+    },
+    {
+      "id": "T41",
+      "type": "DIAGNOSIS",
+      "text": "peptic stricture",
+      "occ": 4
+    },
+    {
+      "id": "T42",
+      "type": "PROCEDURE",
+      "text": "CRE balloon dilatation sessions",
+      "occ": 1
+    },
+    {
+      "id": "T43",
+      "type": "MEDICATION",
+      "text": "omeprazole",
+      "occ": 1
+    },
+    {
+      "id": "T44",
+      "type": "VALUE",
+      "text": "20 mg twice daily",
+      "occ": 1,
+      "value": "20",
+      "unit": "mg",
+      "frequency": "twice daily"
+    },
+    {
+      "id": "T45",
+      "type": "MEDICATION",
+      "text": "hematinics",
+      "occ": 1
+    },
+    {
+      "id": "T46",
+      "type": "PROCEDURE",
+      "text": "hemoglobin",
+      "occ": 2
+    },
+    {
+      "id": "T47",
+      "type": "VALUE",
+      "text": "10.9 gm/dL",
+      "occ": 1,
+      "value": "10.9",
+      "unit": "gm/dL"
+    }
+  ],
+  "relations": [
+    {
+      "source": "T1",
+      "target": "T2",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T3",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T3",
+      "target": "T4",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T5",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T6",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T7",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T8",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T8",
+      "target": "T9",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T8",
+      "target": "T10",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T11",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T12",
+      "target": "T13",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T14",
+      "target": "T15",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T16",
+      "target": "T17",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T18",
+      "target": "T19",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T20",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T20",
+      "target": "T21",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T22",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T22",
+      "target": "T24",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T24",
+      "target": "T23",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T22",
+      "target": "T25",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T28",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T29",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T29",
+      "target": "T30",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T29",
+      "target": "T31",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T32",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T32",
+      "target": "T33",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T32",
+      "target": "T34",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T35",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T35",
+      "target": "T36",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T37",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T38",
+      "target": "T39",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T40",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T41",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T42",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T41",
+      "target": "T42",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T43",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T43",
+      "target": "T44",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T45",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T46",
+      "target": "T47",
+      "type": "HAS_VALUE"
+    }
+  ]
+}

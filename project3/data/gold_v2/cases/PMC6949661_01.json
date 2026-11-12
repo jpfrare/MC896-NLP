@@ -1,0 +1,570 @@
+{
+  "case_id": "PMC6949661_01",
+  "split": "test",
+  "status": "revisado",
+  "annotator": "Claude (LLM)",
+  "reviewer": "",
+  "text": "A 23-year-old male was brought to the emergency of Hamad General Hospital in Doha, after being found on the floor dizzy and confused, with urinary incontinence although no one witnessed convulsions. The patient denied any fever, headache, chest pain, shortness of breath and palpitations, or cardiac diseases.\nOn examination, his pulse was 75 beats per minute, blood pressure 125/78, JVP was not raised, S1 and S2 were normal, and no added sounds on the chest examination. The patient was thought to have had a syncopal attack. His complete blood count and biochemical test were within the normal range. Computed tomography (CT) scan of the head was unremarkable and ECG showed left ventricular hypertrophy and early repolarization. Echocardiography, apart from moderate septal hypertrophy, was otherwise unremarkable.\nFurther history revealed that the patient had an episode of a large amount of melena before the syncopal attack, associated with nausea and two episodes of vomiting, but denied history of alcohol consumption, analgesic intake, and history of liver disease. In the course of time, the patient developed tachycardia of 122 bpm but blood pressure remained normal. His abdomen was soft, lax, nontender, and not distended. No masses were appreciated and bowel sounds were normal. Digital Rectal Examination (DRE) showed melanotic stool. Laboratory results showed a drop in hemoglobin from 13.2 to 8.4 and a high urea of 7.4. He was kept on intravenous fluids and proton pump inhibitors and transfused 2 units of packed red blood cells, and his hemoglobin level was monitored.\nEsophagogastroduodenoscopy (EGD) showed normal examination up to the third part of the duodenum with no active bleeding or altered blood. Colonoscopy was normal, whereas enteroscopy showed a jejunal diverticulum about 50 cms from the pylorus with fresh bleeding (Figure 1). Patient remained hemodynamically stable with no further drop in hemoglobin or another episode of melena. CT angiography was done in an attempt to identify a source of bleeding and for a trial of coil embolization, but it did not reveal vascular blush into the small bowel but an incidental finding of horseshoe kidney.\nThe patient underwent diagnostic laparoscopy that did not show any abnormality in the jejunal loops externally. Endoscopy was carried out to localize the jejunal lesion, but it was difficult to pass the scope beyond the duodenojejunal (DJ) junction. Midline laparotomy was performed to guide the enteroscope to the upper jejunum. A small lesion was seen on the serosal surface of the jejunum 30 cm from the DJ junction which endoscopically appeared as a suspicious diverticulum with whitish mucosal plaques. There was no active bleeding or clots. The enteroscope was then pushed further up to 130 cm in the bowel but no pathology was observed. Wedge resection of the suspicious jejunal lesion was carried out. The patient made smooth recovery from the surgery and did not develop further episodes of bleeding. He was last seen in the clinic after 2 years of surgery without any symptoms.\nHistology showed a small jejunal diverticulum with gastric heterotopic tissue. The specimen consists of a false diverticulum of the small bowel (jejunum) showing a focal, cystically dilated gland within the muscularis propria which, on deeper sections, showed gastric-type mucosal tissue. Focal crypt rupture was noted with mild reaction. The mucosa was unremarkable, and the specimen was negative for dysplasia and malignancy (Figures 2 and 3)",
+  "entities": [
+    {
+      "id": "T1",
+      "type": "PATIENT",
+      "text": "23-year-old male",
+      "occ": 1
+    },
+    {
+      "id": "T2",
+      "type": "SYMPTOM",
+      "text": "dizzy",
+      "occ": 1
+    },
+    {
+      "id": "T3",
+      "type": "SYMPTOM",
+      "text": "confused",
+      "occ": 1
+    },
+    {
+      "id": "T4",
+      "type": "SYMPTOM",
+      "text": "urinary incontinence",
+      "occ": 1
+    },
+    {
+      "id": "T5",
+      "type": "PROCEDURE",
+      "text": "examination",
+      "occ": 1
+    },
+    {
+      "id": "T6",
+      "type": "PROCEDURE",
+      "text": "pulse",
+      "occ": 1
+    },
+    {
+      "id": "T7",
+      "type": "VALUE",
+      "text": "75 beats per minute",
+      "occ": 1,
+      "value": "75",
+      "unit": "beats per minute"
+    },
+    {
+      "id": "T8",
+      "type": "PROCEDURE",
+      "text": "blood pressure",
+      "occ": 1
+    },
+    {
+      "id": "T9",
+      "type": "VALUE",
+      "text": "125/78",
+      "occ": 1,
+      "value": "125/78"
+    },
+    {
+      "id": "T10",
+      "type": "DIAGNOSIS",
+      "text": "syncopal attack",
+      "occ": 1
+    },
+    {
+      "id": "T11",
+      "type": "PROCEDURE",
+      "text": "complete blood count",
+      "occ": 1
+    },
+    {
+      "id": "T12",
+      "type": "PROCEDURE",
+      "text": "biochemical test",
+      "occ": 1
+    },
+    {
+      "id": "T13",
+      "type": "PROCEDURE",
+      "text": "Computed tomography (CT) scan of the head",
+      "occ": 1
+    },
+    {
+      "id": "T14",
+      "type": "PROCEDURE",
+      "text": "ECG",
+      "occ": 1
+    },
+    {
+      "id": "T15",
+      "type": "FINDING",
+      "text": "left ventricular hypertrophy",
+      "occ": 1
+    },
+    {
+      "id": "T16",
+      "type": "FINDING",
+      "text": "early repolarization",
+      "occ": 1
+    },
+    {
+      "id": "T17",
+      "type": "PROCEDURE",
+      "text": "Echocardiography",
+      "occ": 1
+    },
+    {
+      "id": "T18",
+      "type": "FINDING",
+      "text": "moderate septal hypertrophy",
+      "occ": 1
+    },
+    {
+      "id": "T19",
+      "type": "SYMPTOM",
+      "text": "melena",
+      "occ": 1
+    },
+    {
+      "id": "T20",
+      "type": "SYMPTOM",
+      "text": "nausea",
+      "occ": 1
+    },
+    {
+      "id": "T21",
+      "type": "SYMPTOM",
+      "text": "vomiting",
+      "occ": 1
+    },
+    {
+      "id": "T22",
+      "type": "FINDING",
+      "text": "tachycardia",
+      "occ": 1
+    },
+    {
+      "id": "T23",
+      "type": "VALUE",
+      "text": "122 bpm",
+      "occ": 1,
+      "value": "122",
+      "unit": "bpm"
+    },
+    {
+      "id": "T24",
+      "type": "PROCEDURE",
+      "text": "Digital Rectal Examination (DRE)",
+      "occ": 1
+    },
+    {
+      "id": "T25",
+      "type": "FINDING",
+      "text": "melanotic stool",
+      "occ": 1
+    },
+    {
+      "id": "T26",
+      "type": "PROCEDURE",
+      "text": "Laboratory results",
+      "occ": 1
+    },
+    {
+      "id": "T27",
+      "type": "FINDING",
+      "text": "drop in hemoglobin",
+      "occ": 1
+    },
+    {
+      "id": "T28",
+      "type": "FINDING",
+      "text": "high urea",
+      "occ": 1
+    },
+    {
+      "id": "T29",
+      "type": "MEDICATION",
+      "text": "intravenous fluids",
+      "occ": 1
+    },
+    {
+      "id": "T30",
+      "type": "MEDICATION",
+      "text": "proton pump inhibitors",
+      "occ": 1
+    },
+    {
+      "id": "T31",
+      "type": "PROCEDURE",
+      "text": "packed red blood cells",
+      "occ": 1
+    },
+    {
+      "id": "T32",
+      "type": "VALUE",
+      "text": "2 units",
+      "occ": 1,
+      "value": "2",
+      "unit": "units"
+    },
+    {
+      "id": "T33",
+      "type": "PROCEDURE",
+      "text": "Esophagogastroduodenoscopy (EGD)",
+      "occ": 1
+    },
+    {
+      "id": "T34",
+      "type": "PROCEDURE",
+      "text": "Colonoscopy",
+      "occ": 1
+    },
+    {
+      "id": "T35",
+      "type": "PROCEDURE",
+      "text": "enteroscopy",
+      "occ": 1
+    },
+    {
+      "id": "T36",
+      "type": "FINDING",
+      "text": "jejunal diverticulum",
+      "occ": 1
+    },
+    {
+      "id": "T37",
+      "type": "FINDING",
+      "text": "fresh bleeding",
+      "occ": 1
+    },
+    {
+      "id": "T38",
+      "type": "PROCEDURE",
+      "text": "CT angiography",
+      "occ": 1
+    },
+    {
+      "id": "T39",
+      "type": "FINDING",
+      "text": "horseshoe kidney",
+      "occ": 1
+    },
+    {
+      "id": "T40",
+      "type": "PROCEDURE",
+      "text": "diagnostic laparoscopy",
+      "occ": 1
+    },
+    {
+      "id": "T41",
+      "type": "PROCEDURE",
+      "text": "Endoscopy",
+      "occ": 1
+    },
+    {
+      "id": "T42",
+      "type": "PROCEDURE",
+      "text": "Midline laparotomy",
+      "occ": 1
+    },
+    {
+      "id": "T43",
+      "type": "FINDING",
+      "text": "small lesion",
+      "occ": 1
+    },
+    {
+      "id": "T44",
+      "type": "FINDING",
+      "text": "suspicious diverticulum with whitish mucosal plaques",
+      "occ": 1
+    },
+    {
+      "id": "T45",
+      "type": "PROCEDURE",
+      "text": "Wedge resection of the suspicious jejunal lesion",
+      "occ": 1
+    },
+    {
+      "id": "T46",
+      "type": "PROCEDURE",
+      "text": "Histology",
+      "occ": 1
+    },
+    {
+      "id": "T47",
+      "type": "DIAGNOSIS",
+      "text": "small jejunal diverticulum with gastric heterotopic tissue",
+      "occ": 1
+    },
+    {
+      "id": "T48",
+      "type": "FINDING",
+      "text": "false diverticulum of the small bowel (jejunum)",
+      "occ": 1
+    },
+    {
+      "id": "T49",
+      "type": "FINDING",
+      "text": "cystically dilated gland",
+      "occ": 1
+    },
+    {
+      "id": "T50",
+      "type": "FINDING",
+      "text": "gastric-type mucosal tissue",
+      "occ": 1
+    },
+    {
+      "id": "T51",
+      "type": "FINDING",
+      "text": "Focal crypt rupture",
+      "occ": 1
+    }
+  ],
+  "relations": [
+    {
+      "source": "T1",
+      "target": "T2",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T3",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T5",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T6",
+      "target": "T7",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T8",
+      "target": "T9",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T10",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T11",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T12",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T13",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T14",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T14",
+      "target": "T15",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T14",
+      "target": "T16",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T17",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T17",
+      "target": "T18",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T19",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T20",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T21",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T22",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T22",
+      "target": "T23",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T24",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T24",
+      "target": "T25",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T26",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T26",
+      "target": "T27",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T26",
+      "target": "T28",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T29",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T30",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T31",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T31",
+      "target": "T32",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T33",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T34",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T35",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T35",
+      "target": "T36",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T35",
+      "target": "T37",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T38",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T38",
+      "target": "T39",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T40",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T41",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T42",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T42",
+      "target": "T43",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T45",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T1",
+      "target": "T46",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T46",
+      "target": "T47",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T47",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T47",
+      "target": "T45",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T46",
+      "target": "T48",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T46",
+      "target": "T49",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T46",
+      "target": "T50",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T46",
+      "target": "T51",
+      "type": "SUPPORTS"
+    }
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "case_id": "PMC11131390_01",
+  "split": "test",
+  "status": "revisado",
+  "annotator": "Claude (LLM)",
+  "reviewer": "",
+  "text": "A retired male patient - 64 years of age and a heavy smoker - presented in May 2015 with a complaint of weight loss despite good appetite. He was ordered thyroid function tests revealing mild overt hyperthyroidism: TSH = 0.01 microIU/L (Normal 0.27-4.2 microIU/L), free T4 = 3.7 ng/dL (Normal 0.93-1.7 ng/dL), and free T3 = 10.9 (Normal 2.0-4.4 pg/mL). He had no goiter and no evidence of thyroid eye disease. Serological investigations were consistent with a diagnosis of GD: TRAbs = 16.3 IU/L (Normal <1.75 IU/L), TPO antibodies = 268 (Normal <34 IU/mL), and thyroglobulin (Tg) antibodies = 1731 (Normal <115 IU/mL). The patient was counseled about the nature of GD, about the benefits of quitting smoking, and he was offered medical treatment in the form of carbimazole (CBZ) 20 mg/day, given that methimazole is not available in Egypt. The dose of CBZ was then titrated against his laboratory results, to achieve low normal free T4 and free T3, and he maintained euthyroid on a dose of 5 mg/day for a period of 15 months (February 2016-May 2017). In July 2017, CBZ was discontinued after having a TSH result of 22 microIU/L while being on a dose of 2.5 mg/day for 2 months. Celebrating the discontinuation of treatment after more than 2 years of treatment, the patient decided to quit smoking and comply with the repeated advice of quitting smoking that was offered to the patient in almost every follow-up visit. The first follow-up off CBZ in August 2017, the patient was euthyroid with TSH = 3.3 microIU/L, free T4 = 1.17 ng/dL, and TRAbs was 3.3 IU/L. In November 2017, 4 months after stopping CBZ, the patient presented with 4 kg weight gain (67-71 kg) and severe biochemical hypothyroidism, TSH = 73.5 microIU/L and free T4 = 0.35 ng/dL, which was repeatedly confirmed, TSH = 48.9 microIU/L and free T4 = 0.66 ng/dL (Figure 1). Considering the patient age (66 years) and body weight (71 kg), the patient was started on replacement therapy in the form of levothyroxine 75 microg/day (calculated as 1.1 microg/kg/day), and the dose was later titrated to achieve a target TSH of 0.3-3 microIU/L, which was finally achieved using 100 microg/day, and this target was maintained for 45 months (July 2019-April 2023). TRAbs were measured in November 2021, and it was negative at <0.8 IU/L. The coincidence of quitting smoking in July 2017 and the spontaneous development of overt hypothyroidism in November 2017, only 4 months later, urged us to search for a possible link between quitting smoking and new onset hypothyroidism in patients with treated GD.",
+  "entities": [
+    {
+      "id": "T1",
+      "type": "PATIENT",
+      "text": "retired male patient",
+      "occ": 1
+    },
+    {
+      "id": "T2",
+      "type": "SYMPTOM",
+      "text": "weight loss",
+      "occ": 1
+    },
+    {
+      "id": "T3",
+      "type": "PROCEDURE",
+      "text": "thyroid function tests",
+      "occ": 1
+    },
+    {
+      "id": "T4",
+      "type": "DIAGNOSIS",
+      "text": "mild overt hyperthyroidism",
+      "occ": 1
+    },
+    {
+      "id": "T5",
+      "type": "PROCEDURE",
+      "text": "TSH",
+      "occ": 1
+    },
+    {
+      "id": "T6",
+      "type": "VALUE",
+      "text": "0.01 microIU/L",
+      "occ": 1,
+      "value": "0.01",
+      "unit": "microIU/L"
+    },
+    {
+      "id": "T7",
+      "type": "PROCEDURE",
+      "text": "free T4",
+      "occ": 1
+    },
+    {
+      "id": "T8",
+      "type": "VALUE",
+      "text": "3.7 ng/dL",
+      "occ": 1,
+      "value": "3.7",
+      "unit": "ng/dL"
+    },
+    {
+      "id": "T9",
+      "type": "PROCEDURE",
+      "text": "free T3",
+      "occ": 1
+    },
+    {
+      "id": "T10",
+      "type": "PROCEDURE",
+      "text": "Serological investigations",
+      "occ": 1
+    },
+    {
+      "id": "T11",
+      "type": "DIAGNOSIS",
+      "text": "GD",
+      "occ": 1
+    },
+    {
+      "id": "T12",
+      "type": "PROCEDURE",
+      "text": "TRAbs",
+      "occ": 1
+    },
+    {
+      "id": "T13",
+      "type": "VALUE",
+      "text": "16.3 IU/L",
+      "occ": 1,
+      "value": "16.3",
+      "unit": "IU/L"
+    },
+    {
+      "id": "T14",
+      "type": "PROCEDURE",
+      "text": "TPO antibodies",
+      "occ": 1
+    },
+    {
+      "id": "T15",
+      "type": "PROCEDURE",
+      "text": "thyroglobulin (Tg) antibodies",
+      "occ": 1
+    },
+    {
+      "id": "T16",
+      "type": "MEDICATION",
+      "text": "carbimazole (CBZ)",
+      "occ": 1
+    },
+    {
+      "id": "T17",
+      "type": "VALUE",
+      "text": "20 mg/day",
+      "occ": 1,
+      "value": "20",
+      "unit": "mg/day"
+    },
+    {
+      "id": "T18",
+      "type": "MEDICATION",
+      "text": "CBZ",
+      "occ": 2
+    },
+    {
+      "id": "T19",
+      "type": "VALUE",
+      "text": "5 mg/day",
+      "occ": 1,
+      "value": "5",
+      "unit": "mg/day"
+    },
+    {
+      "id": "T20",
+      "type": "PROCEDURE",
+      "text": "TSH",
+      "occ": 2
+    },
+    {
+      "id": "T21",
+      "type": "VALUE",
+      "text": "22 microIU/L",
+      "occ": 1,
+      "value": "22",
+      "unit": "microIU/L"
+    },
+    {
+      "id": "T22",
+      "type": "MEDICATION",
+      "text": "CBZ",
+      "occ": 3
+    },
+    {
+      "id": "T23",
+      "type": "VALUE",
+      "text": "2.5 mg/day",
+      "occ": 1,
+      "value": "2.5",
+      "unit": "mg/day"
+    },
+    {
+      "id": "T24",
+      "type": "PROCEDURE",
+      "text": "TSH",
+      "occ": 3
+    },
+    {
+      "id": "T25",
+      "type": "VALUE",
+      "text": "3.3 microIU/L",
+      "occ": 1,
+      "value": "3.3",
+      "unit": "microIU/L"
+    },
+    {
+      "id": "T26",
+      "type": "PROCEDURE",
+      "text": "free T4",
+      "occ": 3
+    },
+    {
+      "id": "T27",
+      "type": "VALUE",
+      "text": "1.17 ng/dL",
+      "occ": 1,
+      "value": "1.17",
+      "unit": "ng/dL"
+    },
+    {
+      "id": "T28",
+      "type": "PROCEDURE",
+      "text": "TRAbs",
+      "occ": 2
+    },
+    {
+      "id": "T29",
+      "type": "VALUE",
+      "text": "3.3 IU/L",
+      "occ": 1,
+      "value": "3.3",
+      "unit": "IU/L"
+    },
+    {
+      "id": "T30",
+      "type": "SYMPTOM",
+      "text": "weight gain",
+      "occ": 1
+    },
+    {
+      "id": "T31",
+      "type": "VALUE",
+      "text": "4 kg",
+      "occ": 1,
+      "value": "4",
+      "unit": "kg"
+    },
+    {
+      "id": "T32",
+      "type": "DIAGNOSIS",
+      "text": "severe biochemical hypothyroidism",
+      "occ": 1
+    },
+    {
+      "id": "T33",
+      "type": "PROCEDURE",
+      "text": "TSH",
+      "occ": 4
+    },
+    {
+      "id": "T34",
+      "type": "VALUE",
+      "text": "73.5 microIU/L",
+      "occ": 1,
+      "value": "73.5",
+      "unit": "microIU/L"
+    },
+    {
+      "id": "T35",
+      "type": "PROCEDURE",
+      "text": "free T4",
+      "occ": 4
+    },
+    {
+      "id": "T36",
+      "type": "VALUE",
+      "text": "0.35 ng/dL",
+      "occ": 1,
+      "value": "0.35",
+      "unit": "ng/dL"
+    },
+    {
+      "id": "T37",
+      "type": "PROCEDURE",
+      "text": "TSH",
+      "occ": 5
+    },
+    {
+      "id": "T38",
+      "type": "VALUE",
+      "text": "48.9 microIU/L",
+      "occ": 1,
+      "value": "48.9",
+      "unit": "microIU/L"
+    },
+    {
+      "id": "T39",
+      "type": "PROCEDURE",
+      "text": "free T4",
+      "occ": 5
+    },
+    {
+      "id": "T40",
+      "type": "VALUE",
+      "text": "0.66 ng/dL",
+      "occ": 1,
+      "value": "0.66",
+      "unit": "ng/dL"
+    },
+    {
+      "id": "T41",
+      "type": "MEDICATION",
+      "text": "levothyroxine",
+      "occ": 1
+    },
+    {
+      "id": "T42",
+      "type": "VALUE",
+      "text": "75 microg/day",
+      "occ": 1,
+      "value": "75",
+      "unit": "microg/day"
+    },
+    {
+      "id": "T43",
+      "type": "VALUE",
+      "text": "100 microg/day",
+      "occ": 1,
+      "value": "100",
+      "unit": "microg/day"
+    },
+    {
+      "id": "T44",
+      "type": "PROCEDURE",
+      "text": "TRAbs",
+      "occ": 3
+    },
+    {
+      "id": "T45",
+      "type": "VALUE",
+      "text": "<0.8 IU/L",
+      "occ": 1,
+      "value": "<0.8",
+      "unit": "IU/L"
+    }
+  ],
+  "relations": [
+    {
+      "source": "T1",
+      "target": "T2",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T1",
+      "target": "T3",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T3",
+      "target": "T4",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T4",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T5",
+      "target": "T6",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T7",
+      "target": "T8",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T5",
+      "target": "T4",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T7",
+      "target": "T4",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T9",
+      "target": "T4",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T10",
+      "type": "UNDERWENT_PROCEDURE"
+    },
+    {
+      "source": "T10",
+      "target": "T11",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T1",
+      "target": "T11",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T12",
+      "target": "T13",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T12",
+      "target": "T11",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T14",
+      "target": "T11",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T15",
+      "target": "T11",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T16",
+      "target": "T17",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T11",
+      "target": "T16",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T16",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T18",
+      "target": "T19",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T20",
+      "target": "T21",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T22",
+      "target": "T23",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T24",
+      "target": "T25",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T26",
+      "target": "T27",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T28",
+      "target": "T29",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T30",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T30",
+      "target": "T31",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T1",
+      "target": "T32",
+      "type": "HAS_SYMPTOM"
+    },
+    {
+      "source": "T33",
+      "target": "T34",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T35",
+      "target": "T36",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T33",
+      "target": "T32",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T35",
+      "target": "T32",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T37",
+      "target": "T38",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T39",
+      "target": "T40",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T37",
+      "target": "T32",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T39",
+      "target": "T32",
+      "type": "SUPPORTS"
+    },
+    {
+      "source": "T41",
+      "target": "T42",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T41",
+      "target": "T43",
+      "type": "HAS_VALUE"
+    },
+    {
+      "source": "T32",
+      "target": "T41",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T1",
+      "target": "T41",
+      "type": "TREATED_BY"
+    },
+    {
+      "source": "T44",
+      "target": "T45",
+      "type": "HAS_VALUE"
+    }
+  ]
+}
