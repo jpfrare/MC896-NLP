@@ -1,0 +1,8 @@
+.venv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/external/maccrobat/
+data/processed/*
+!data/processed/.gitkeep
+assets/images/evaluation/

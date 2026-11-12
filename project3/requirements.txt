@@ -1,0 +1,13 @@
+# --- base (Python 3.12)
+pandas>=2.2
+numpy<2
+scikit-learn>=1.4
+matplotlib>=3.8
+tabulate>=0.9
+
+# --- baseline do P2
+spacy==3.7.*
+click
+en_core_sci_sm @ https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_sm-0.5.4.tar.gz
+
+# --- pipelines do P3
