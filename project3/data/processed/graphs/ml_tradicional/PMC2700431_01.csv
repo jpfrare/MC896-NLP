@@ -1,0 +1,13 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC2700431_01,fracture,fracture,PROCEDURE,transaction,transaction,PROCEDURE,TREATED_BY,3 and 4 cervical vertebra complete
+PMC2700431_01,transaction,transaction,PROCEDURE,fracture,fracture,PROCEDURE,TREATED_BY,of spinal cord quadriplegic);
+PMC2700431_01,fracture,fracture,PROCEDURE,6 ribs,6 ribs,PROCEDURE,TREATED_BY,"4, 5,"
+PMC2700431_01,6 ribs,6 ribs,PROCEDURE,bilateral pneumothorax,bilateral pneumothorax,FINDING,SUPPORTS,on the right side; and
+PMC2700431_01,bilateral pneumothorax,bilateral pneumothorax,FINDING,liver,liver,PROCEDURE,TREATED_BY,(bilateral chest rupture spleen and
+PMC2700431_01,the seriousness,the seriousness,FINDING,the elective surgical tracheostomy,the elective surgical tracheostomy,PROCEDURE,TREATED_BY,"of injuries and recovery time,"
+PMC2700431_01,long recovery time,long recovery time,FINDING,the elective surgical tracheostomy,the elective surgical tracheostomy,PROCEDURE,TREATED_BY,","
+PMC2700431_01,long recovery time,long recovery time,FINDING,room,room,PROCEDURE,TREATED_BY,", the elective done in operating"
+PMC2700431_01,the elective surgical tracheostomy,the elective surgical tracheostomy,PROCEDURE,room,room,PROCEDURE,TREATED_BY,was done in operating
+PMC2700431_01,supportive care,supportive care,PROCEDURE,the feeding,the feeding,FINDING,SUPPORTS,was given and
+PMC2700431_01,bronchoscopy,Bronchoscopy,PROCEDURE,the fistula,the fistula,FINDING,SUPPORTS,revealed
+PMC2700431_01,bronchoscopy,Bronchoscopy,PROCEDURE,the passage,the passage,FINDING,SUPPORTS,revealed the fistula and demonstrated

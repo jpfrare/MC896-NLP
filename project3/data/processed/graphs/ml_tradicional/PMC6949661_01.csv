@@ -1,0 +1,44 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC6949661_01,the patient,The patient,PATIENT,any fever,any fever,SYMPTOM,HAS_SYMPTOM,denied
+PMC6949661_01,the patient,The patient,PATIENT,headache,headache,SYMPTOM,HAS_SYMPTOM,"denied any fever,"
+PMC6949661_01,the patient,The patient,PATIENT,chest pain,chest pain,SYMPTOM,HAS_SYMPTOM,"denied any fever, headache,"
+PMC6949661_01,his pulse,his pulse,PROCEDURE,jvp,JVP,PROCEDURE,TREATED_BY,"was 75 beats pressure 125/78,"
+PMC6949661_01,the patient,The patient,PATIENT,a syncopal attack,a syncopal attack,PROCEDURE,UNDERWENT_PROCEDURE,was thought to have had
+PMC6949661_01,his complete blood count,His complete blood count,FINDING,biochemical test,biochemical test,PROCEDURE,TREATED_BY,and
+PMC6949661_01,computed tomography,Computed tomography,PROCEDURE,(ct,(CT,PROCEDURE,TREATED_BY,
+PMC6949661_01,computed tomography,Computed tomography,PROCEDURE,ecg,ECG,PROCEDURE,TREATED_BY,(CT) was unremarkable and
+PMC6949661_01,(ct,(CT,PROCEDURE,ecg,ECG,PROCEDURE,TREATED_BY,) scan of was unremarkable and
+PMC6949661_01,(ct,(CT,PROCEDURE,left ventricular hypertrophy,left ventricular hypertrophy,FINDING,SUPPORTS,) scan of and ECG showed
+PMC6949661_01,ecg,ECG,PROCEDURE,left ventricular hypertrophy,left ventricular hypertrophy,FINDING,SUPPORTS,showed
+PMC6949661_01,ecg,ECG,PROCEDURE,early repolarization,early repolarization,PROCEDURE,TREATED_BY,showed left ventricular hypertrophy and
+PMC6949661_01,left ventricular hypertrophy,left ventricular hypertrophy,FINDING,early repolarization,early repolarization,PROCEDURE,TREATED_BY,and
+PMC6949661_01,further history,Further history,PROCEDURE,an episode,an episode,PROCEDURE,TREATED_BY,revealed that the patient had
+PMC6949661_01,the patient,the patient,PATIENT,an episode,an episode,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC6949661_01,the patient,the patient,PATIENT,tachycardia,tachycardia,PROCEDURE,UNDERWENT_PROCEDURE,developed
+PMC6949661_01,the patient,the patient,PATIENT,blood pressure,blood pressure,FINDING,HAS_SYMPTOM,developed tachycardia of 122 bpm but
+PMC6949661_01,tachycardia,tachycardia,PROCEDURE,blood pressure,blood pressure,FINDING,SUPPORTS,of 122 bpm but
+PMC6949661_01,his abdomen,His abdomen,PROCEDURE,nontender,nontender,PROCEDURE,TREATED_BY,"was soft, lax,"
+PMC6949661_01,digital rectal examination,Digital Rectal Examination,PROCEDURE,(dre,(DRE,PROCEDURE,TREATED_BY,
+PMC6949661_01,digital rectal examination,Digital Rectal Examination,PROCEDURE,melanotic stool,melanotic stool,SYMPTOM,SUPPORTS,(DRE) showed
+PMC6949661_01,(dre,(DRE,PROCEDURE,melanotic stool,melanotic stool,SYMPTOM,SUPPORTS,) showed
+PMC6949661_01,laboratory results,Laboratory results,PROCEDURE,a drop,a drop,PROCEDURE,TREATED_BY,showed
+PMC6949661_01,2 units,2 units,PROCEDURE,his hemoglobin level,his hemoglobin level,FINDING,SUPPORTS,"of packed red cells, and"
+PMC6949661_01,esophagogastroduodenoscopy,Esophagogastroduodenoscopy,PROCEDURE,(egd,(EGD,PROCEDURE,TREATED_BY,
+PMC6949661_01,esophagogastroduodenoscopy,Esophagogastroduodenoscopy,PROCEDURE,normal examination,normal examination,FINDING,SUPPORTS,(EGD) showed
+PMC6949661_01,(egd,(EGD,PROCEDURE,normal examination,normal examination,FINDING,SUPPORTS,) showed
+PMC6949661_01,colonoscopy,Colonoscopy,PROCEDURE,enteroscopy,enteroscopy,PROCEDURE,TREATED_BY,"was normal, whereas"
+PMC6949661_01,colonoscopy,Colonoscopy,PROCEDURE,a jejunal diverticulum,a jejunal diverticulum,PROCEDURE,TREATED_BY,"was normal, whereas enteroscopy showed"
+PMC6949661_01,enteroscopy,enteroscopy,PROCEDURE,a jejunal diverticulum,a jejunal diverticulum,PROCEDURE,TREATED_BY,showed
+PMC6949661_01,ct angiography,CT angiography,PROCEDURE,a source,a source,PROCEDURE,TREATED_BY,was done in attempt to identify
+PMC6949661_01,the patient,The patient,PATIENT,diagnostic laparoscopy,diagnostic laparoscopy,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC6949661_01,the patient,The patient,PATIENT,that,that,PROCEDURE,UNDERWENT_PROCEDURE,underwent diagnostic laparoscopy
+PMC6949661_01,the patient,The patient,PATIENT,any abnormality,any abnormality,FINDING,HAS_SYMPTOM,underwent diagnostic laparoscopy did not show
+PMC6949661_01,diagnostic laparoscopy,diagnostic laparoscopy,PROCEDURE,that,that,PROCEDURE,TREATED_BY,
+PMC6949661_01,diagnostic laparoscopy,diagnostic laparoscopy,PROCEDURE,any abnormality,any abnormality,FINDING,SUPPORTS,that did not show
+PMC6949661_01,that,that,PROCEDURE,any abnormality,any abnormality,FINDING,SUPPORTS,did not show
+PMC6949661_01,endoscopy,Endoscopy,PROCEDURE,the jejunal lesion,the jejunal lesion,FINDING,SUPPORTS,was carried out to localize
+PMC6949661_01,midline laparotomy,Midline laparotomy,PROCEDURE,the enteroscope,the enteroscope,FINDING,SUPPORTS,was performed to guide
+PMC6949661_01,the patient,The patient,PATIENT,smooth recovery,smooth recovery,PROCEDURE,UNDERWENT_PROCEDURE,made
+PMC6949661_01,the patient,The patient,PATIENT,further episodes,further episodes,PROCEDURE,UNDERWENT_PROCEDURE,made smooth recovery did not develop
+PMC6949661_01,smooth recovery,smooth recovery,PROCEDURE,further episodes,further episodes,PROCEDURE,TREATED_BY,from the surgery did not develop
+PMC6949661_01,histology,Histology,PROCEDURE,a small jejunal diverticulum,a small jejunal diverticulum,DIAGNOSIS,SUPPORTS,showed

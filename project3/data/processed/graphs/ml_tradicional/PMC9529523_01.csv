@@ -1,0 +1,111 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC9529523_01,she,she,PATIENT,bilateral finger pain,bilateral finger pain,SYMPTOM,HAS_SYMPTOM,developed
+PMC9529523_01,she,she,PATIENT,ulcers,ulcers,PROCEDURE,UNDERWENT_PROCEDURE,"developed bilateral finger pain,"
+PMC9529523_01,she,she,PATIENT,drainage,drainage,PROCEDURE,UNDERWENT_PROCEDURE,"developed bilateral finger ulcers, and"
+PMC9529523_01,bilateral finger pain,bilateral finger pain,SYMPTOM,ulcers,ulcers,PROCEDURE,TREATED_BY,","
+PMC9529523_01,bilateral finger pain,bilateral finger pain,SYMPTOM,drainage,drainage,PROCEDURE,TREATED_BY,", ulcers, and"
+PMC9529523_01,the patient,The patient,PATIENT,a transthoracic echocardiogram,a transthoracic echocardiogram,PROCEDURE,UNDERWENT_PROCEDURE,was evaluated extensively;
+PMC9529523_01,the patient,The patient,PATIENT,evidence,evidence,PROCEDURE,UNDERWENT_PROCEDURE,was evaluated extensively did not show
+PMC9529523_01,a transthoracic echocardiogram,a transthoracic echocardiogram,PROCEDURE,evidence,evidence,PROCEDURE,TREATED_BY,did not show
+PMC9529523_01,evidence,evidence,PROCEDURE,scattered microocclusion,scattered microocclusion,PROCEDURE,TREATED_BY,of infective endocarditis extremity angiogram showed
+PMC9529523_01,scattered microocclusion,scattered microocclusion,PROCEDURE,flow,flow,PROCEDURE,TREATED_BY,of the bilateral fingers;
+PMC9529523_01,the patient,The patient,PATIENT,a left index fingertip abscess,a left index fingertip abscess,FINDING,HAS_SYMPTOM,developed
+PMC9529523_01,the patient,The patient,PATIENT,incision,incision,PROCEDURE,UNDERWENT_PROCEDURE,developed a left abscess for which
+PMC9529523_01,the patient,The patient,PATIENT,drainage,drainage,PROCEDURE,UNDERWENT_PROCEDURE,developed a left which incision and
+PMC9529523_01,a left index fingertip abscess,a left index fingertip abscess,FINDING,incision,incision,PROCEDURE,TREATED_BY,for which
+PMC9529523_01,a left index fingertip abscess,a left index fingertip abscess,FINDING,drainage,drainage,PROCEDURE,TREATED_BY,for which incision and
+PMC9529523_01,laboratory testing,Laboratory testing,PROCEDURE,(ana,(ANA,PROCEDURE,TREATED_BY,was notable for positive Antinuclear Antibody
+PMC9529523_01,positive chromatin,positive Chromatin,FINDING,ssa,SSA,PROCEDURE,TREATED_BY,","
+PMC9529523_01,positive chromatin,positive Chromatin,FINDING,smith,Smith,PROCEDURE,TREATED_BY,", SSA,"
+PMC9529523_01,positive chromatin,positive Chromatin,FINDING,u1-rnp,U1-RNP,PROCEDURE,TREATED_BY,", SSA, Smith, and"
+PMC9529523_01,ssa,SSA,PROCEDURE,smith,Smith,PROCEDURE,TREATED_BY,","
+PMC9529523_01,u1-rnp,U1-RNP,PROCEDURE,"furthermore, work","Furthermore, work",PROCEDURE,TREATED_BY,antibodies with elevated of 2317 mg/dL.
+PMC9529523_01,"furthermore, work","Furthermore, work",PROCEDURE,normal c3,normal C3,FINDING,SUPPORTS,up showed
+PMC9529523_01,"furthermore, work","Furthermore, work",PROCEDURE,c4 complements,C4 complements,PROCEDURE,TREATED_BY,up showed normal C3 and
+PMC9529523_01,normal c3,normal C3,FINDING,c4 complements,C4 complements,PROCEDURE,TREATED_BY,and
+PMC9529523_01,the vasculitis workup,The vasculitis workup,PROCEDURE,(anca,(ANCA,PROCEDURE,TREATED_BY,was negative for antineutrophil cytoplasmic cntibodies
+PMC9529523_01,the vasculitis workup,The vasculitis workup,PROCEDURE,antiproteinase-3,antiproteinase-3,PROCEDURE,TREATED_BY,"was negative for ANCA),"
+PMC9529523_01,(anca,(ANCA,PROCEDURE,antiproteinase-3,antiproteinase-3,PROCEDURE,TREATED_BY,"),"
+PMC9529523_01,(anca,(ANCA,PROCEDURE,(pr3,(PR3,PROCEDURE,TREATED_BY,"), antiproteinase-3"
+PMC9529523_01,(anca,(ANCA,PROCEDURE,antimyeloperoxidase antibodies,antimyeloperoxidase antibodies,FINDING,SUPPORTS,"), antiproteinase-3 PR3),"
+PMC9529523_01,(anca,(ANCA,PROCEDURE,(mpo,(MPO,PROCEDURE,TREATED_BY,"), antiproteinase-3 , antimyeloperoxidase antibodies"
+PMC9529523_01,antiproteinase-3,antiproteinase-3,PROCEDURE,(pr3,(PR3,PROCEDURE,TREATED_BY,
+PMC9529523_01,antiproteinase-3,antiproteinase-3,PROCEDURE,antimyeloperoxidase antibodies,antimyeloperoxidase antibodies,FINDING,SUPPORTS,"(PR3),"
+PMC9529523_01,antiproteinase-3,antiproteinase-3,PROCEDURE,(mpo,(MPO,PROCEDURE,TREATED_BY,"(PR3), antimyeloperoxidase antibodies"
+PMC9529523_01,(pr3,(PR3,PROCEDURE,antimyeloperoxidase antibodies,antimyeloperoxidase antibodies,FINDING,SUPPORTS,"),"
+PMC9529523_01,(pr3,(PR3,PROCEDURE,(mpo,(MPO,PROCEDURE,TREATED_BY,"), antimyeloperoxidase antibodies"
+PMC9529523_01,antimyeloperoxidase antibodies,antimyeloperoxidase antibodies,FINDING,(mpo,(MPO,PROCEDURE,TREATED_BY,
+PMC9529523_01,antimyeloperoxidase antibodies,antimyeloperoxidase antibodies,FINDING,cryoglobulins,cryoglobulins,PROCEDURE,TREATED_BY,"(MPO), and"
+PMC9529523_01,erythrocyte sedimentation rate,erythrocyte sedimentation rate,FINDING,(esr,(ESR,PROCEDURE,TREATED_BY,
+PMC9529523_01,erythrocyte sedimentation rate,erythrocyte sedimentation rate,FINDING,(crp,(CRP,PROCEDURE,TREATED_BY,(ESR) and C-reactive protein
+PMC9529523_01,(esr,(ESR,PROCEDURE,c-reactive protein,C-reactive protein,FINDING,SUPPORTS,") was 77 mm, and"
+PMC9529523_01,(esr,(ESR,PROCEDURE,(crp,(CRP,PROCEDURE,TREATED_BY,) was 77 and C-reactive protein
+PMC9529523_01,c-reactive protein,C-reactive protein,FINDING,(crp,(CRP,PROCEDURE,TREATED_BY,
+PMC9529523_01,(crp,(CRP,PROCEDURE,no skin thickening,no skin thickening,FINDING,SUPPORTS,") was 6.2 , she had"
+PMC9529523_01,she,she,PATIENT,no skin thickening,no skin thickening,FINDING,HAS_SYMPTOM,had
+PMC9529523_01,she,she,PATIENT,other features,other features,PROCEDURE,UNDERWENT_PROCEDURE,had no skin thickening or
+PMC9529523_01,no skin thickening,no skin thickening,FINDING,other features,other features,PROCEDURE,TREATED_BY,or
+PMC9529523_01,the patient,The patient,PATIENT,(3.9 mg/kg/day,(3.9 mg/kg/day,VALUE,HAS_VALUE,was started on 300 mg daily
+PMC9529523_01,(3.9 mg/kg/day,(3.9 mg/kg/day,VALUE,mycophenolate mofetil,mycophenolate mofetil,PROCEDURE,TREATED_BY,"), and advised to start"
+PMC9529523_01,she,she,PATIENT,mycophenolate mofetil,mycophenolate mofetil,PROCEDURE,UNDERWENT_PROCEDURE,was advised to start
+PMC9529523_01,the patient,the patient,PATIENT,this medication,this medication,PROCEDURE,UNDERWENT_PROCEDURE,chose to not start
+PMC9529523_01,the patient,the patient,PATIENT,she,she,PATIENT,HAS_SYMPTOM,"chose to not medication, and"
+PMC9529523_01,her physical examination,Her physical examination,PROCEDURE,progressive alopecia,progressive alopecia,PROCEDURE,TREATED_BY,showed
+PMC9529523_01,her physical examination,Her physical examination,PROCEDURE,a hypopigmented rash,a hypopigmented rash,SYMPTOM,SUPPORTS,showed progressive alopecia and
+PMC9529523_01,evaluation,Evaluation,PROCEDURE,a progressive rise,a progressive rise,PROCEDURE,TREATED_BY,of her outside labs showed
+PMC9529523_01,low c3,low C3,SYMPTOM,(61 mg/dl,(61 mg/dL,VALUE,HAS_VALUE,
+PMC9529523_01,low c3,low C3,SYMPTOM,esr 90 mm,ESR 90 mm,VALUE,HAS_VALUE,"(61 mg/dL),"
+PMC9529523_01,(61 mg/dl,(61 mg/dL,VALUE,esr 90 mm,ESR 90 mm,VALUE,HAS_VALUE,"),"
+PMC9529523_01,the patient,The patient,PATIENT,the hydroxychloroquine dose,the hydroxychloroquine dose,FINDING,HAS_SYMPTOM,was referred to nephrology and
+PMC9529523_01,a kidney biopsy,a kidney biopsy,PROCEDURE,vascular changes,vascular changes,PROCEDURE,TREATED_BY,was conducted and showed
+PMC9529523_01,vascular changes,vascular changes,PROCEDURE,(tma,(TMA,PROCEDURE,TREATED_BY,consistent with malignant chronic thrombotic microangiopathy
+PMC9529523_01,further testing,Further testing,PROCEDURE,a forced vital capacity,a forced vital capacity,PROCEDURE,TREATED_BY,", including pulmonary testing, revealed"
+PMC9529523_01,a forced vital capacity,a forced vital capacity,PROCEDURE,(fvc,(FVC,PROCEDURE,TREATED_BY,
+PMC9529523_01,a forced vital capacity,a forced vital capacity,PROCEDURE,forced expiratory volume,forced expiratory volume,PROCEDURE,TREATED_BY,"(FVC) 78%,"
+PMC9529523_01,(fvc,(FVC,PROCEDURE,forced expiratory volume,forced expiratory volume,PROCEDURE,TREATED_BY,") of 78%,"
+PMC9529523_01,(fvc,(FVC,PROCEDURE,(fev1,(FEV1,PROCEDURE,TREATED_BY,) of 78 expiratory volume 1
+PMC9529523_01,forced expiratory volume,forced expiratory volume,PROCEDURE,(fev1,(FEV1,PROCEDURE,TREATED_BY,1
+PMC9529523_01,the diffusing capacity,The diffusing capacity,FINDING,(dlco,(DLCO,PROCEDURE,TREATED_BY,for carbon monoxide
+PMC9529523_01,computed tomography,computed tomography,PROCEDURE,(hrct,(HRCT,PROCEDURE,TREATED_BY,
+PMC9529523_01,computed tomography,computed tomography,PROCEDURE,evidence,evidence,PROCEDURE,TREATED_BY,(HRCT) did not show
+PMC9529523_01,(hrct,(HRCT,PROCEDURE,evidence,evidence,PROCEDURE,TREATED_BY,) scan of did not show
+PMC9529523_01,evidence,evidence,PROCEDURE,(ild,(ILD,PROCEDURE,TREATED_BY,of interstitial lung disease
+PMC9529523_01,additional workup,Additional workup,PROCEDURE,adamts,ADAMTS,PROCEDURE,TREATED_BY,showed
+PMC9529523_01,additional workup,Additional workup,PROCEDURE,13 activity,13 activity,FINDING,SUPPORTS,showed ADAMTS
+PMC9529523_01,additional workup,Additional workup,PROCEDURE,inhibitors,inhibitors,PROCEDURE,TREATED_BY,"showed ADAMTS 13 5%,"
+PMC9529523_01,additional workup,Additional workup,PROCEDURE,125%,125%,PROCEDURE,TREATED_BY,"showed ADAMTS 13 %, inhibitors"
+PMC9529523_01,adamts,ADAMTS,PROCEDURE,13 activity,13 activity,FINDING,SUPPORTS,
+PMC9529523_01,adamts,ADAMTS,PROCEDURE,inhibitors,inhibitors,PROCEDURE,TREATED_BY,"13 activity <5%,"
+PMC9529523_01,adamts,ADAMTS,PROCEDURE,125%,125%,PROCEDURE,TREATED_BY,"13 activity < %, inhibitors"
+PMC9529523_01,13 activity,13 activity,FINDING,inhibitors,inhibitors,PROCEDURE,TREATED_BY,"<5%,"
+PMC9529523_01,13 activity,13 activity,FINDING,125%,125%,PROCEDURE,TREATED_BY,"<5%, inhibitors"
+PMC9529523_01,13 activity,13 activity,FINDING,nt-probnp 995 pg/ml. mycophenolate mofetil,NT-ProBNP 995 pg/mL. Mycophenolate mofetil,VALUE,HAS_VALUE,"<5% %, and"
+PMC9529523_01,inhibitors,inhibitors,PROCEDURE,125%,125%,PROCEDURE,TREATED_BY,
+PMC9529523_01,inhibitors,inhibitors,PROCEDURE,nt-probnp 995 pg/ml. mycophenolate mofetil,NT-ProBNP 995 pg/mL. Mycophenolate mofetil,VALUE,HAS_VALUE,"125%, and"
+PMC9529523_01,inhibitors,inhibitors,PROCEDURE,(mmf,(MMF,PROCEDURE,TREATED_BY,"125%, pg/mL. Mycophenolate mofetil"
+PMC9529523_01,125%,125%,PROCEDURE,nt-probnp 995 pg/ml. mycophenolate mofetil,NT-ProBNP 995 pg/mL. Mycophenolate mofetil,VALUE,HAS_VALUE,", and"
+PMC9529523_01,125%,125%,PROCEDURE,(mmf,(MMF,PROCEDURE,TREATED_BY,", and NT-ProBNP pg/mL. Mycophenolate mofetil"
+PMC9529523_01,nt-probnp 995 pg/ml. mycophenolate mofetil,NT-ProBNP 995 pg/mL. Mycophenolate mofetil,VALUE,(mmf,(MMF,PROCEDURE,TREATED_BY,
+PMC9529523_01,(v/q,(V/Q,PROCEDURE,no abnormalities,no abnormalities,FINDING,SUPPORTS,) scan showed
+PMC9529523_01,(v/q,(V/Q,PROCEDURE,transthoracic echocardiography,transthoracic echocardiography,PROCEDURE,TREATED_BY,") scan showed no abnormalities,"
+PMC9529523_01,(v/q,(V/Q,PROCEDURE,severe biventricular hypertrophy,severe biventricular hypertrophy,SYMPTOM,SUPPORTS,) scan showed transthoracic echocardiography showed
+PMC9529523_01,no abnormalities,no abnormalities,FINDING,transthoracic echocardiography,transthoracic echocardiography,PROCEDURE,TREATED_BY,","
+PMC9529523_01,no abnormalities,no abnormalities,FINDING,cardiac magnetic resonance imaging,cardiac magnetic resonance imaging,PROCEDURE,TREATED_BY,", transthoracic echocardiography hypertrophy, and"
+PMC9529523_01,transthoracic echocardiography,transthoracic echocardiography,PROCEDURE,severe biventricular hypertrophy,severe biventricular hypertrophy,SYMPTOM,SUPPORTS,showed
+PMC9529523_01,transthoracic echocardiography,transthoracic echocardiography,PROCEDURE,cardiac magnetic resonance imaging,cardiac magnetic resonance imaging,PROCEDURE,TREATED_BY,"showed severe biventricular hypertrophy, and"
+PMC9529523_01,transthoracic echocardiography,transthoracic echocardiography,PROCEDURE,(mri,(MRI,PROCEDURE,TREATED_BY,showed severe biventricular magnetic resonance imaging
+PMC9529523_01,severe biventricular hypertrophy,severe biventricular hypertrophy,SYMPTOM,cardiac magnetic resonance imaging,cardiac magnetic resonance imaging,PROCEDURE,TREATED_BY,", and"
+PMC9529523_01,severe biventricular hypertrophy,severe biventricular hypertrophy,SYMPTOM,(mri,(MRI,PROCEDURE,TREATED_BY,", and cardiac magnetic resonance imaging"
+PMC9529523_01,cardiac magnetic resonance imaging,cardiac magnetic resonance imaging,PROCEDURE,(mri,(MRI,PROCEDURE,TREATED_BY,
+PMC9529523_01,a repeat hrct,A repeat HRCT,PROCEDURE,"a new, large pericardial effusion","a new, large pericardial effusion",FINDING,SUPPORTS,of the chest changes but noted
+PMC9529523_01,the patient,The patient,PATIENT,about 1.5 weeks,about 1.5 weeks,VALUE,HAS_VALUE,noted missing
+PMC9529523_01,electrocardiogram,Electrocardiogram,PROCEDURE,(ekg,(EKG,PROCEDURE,TREATED_BY,
+PMC9529523_01,electrocardiogram,Electrocardiogram,PROCEDURE,normal sinus rhythm,normal sinus rhythm,FINDING,SUPPORTS,(EKG) showed
+PMC9529523_01,(ekg,(EKG,PROCEDURE,normal sinus rhythm,normal sinus rhythm,FINDING,SUPPORTS,) showed
+PMC9529523_01,normal sinus rhythm,normal sinus rhythm,FINDING,a transthoracic echocardiogram,a transthoracic echocardiogram,PROCEDURE,TREATED_BY,"with QT prolongation ms, and"
+PMC9529523_01,a transthoracic echocardiogram,a transthoracic echocardiogram,PROCEDURE,(lvef,(LVEF,PROCEDURE,TREATED_BY,showed worsening Left ventricular ejection fraction
+PMC9529523_01,(lvef,(LVEF,PROCEDURE,pericardiocentesis,pericardiocentesis,PROCEDURE,TREATED_BY,") to 10%,"
+PMC9529523_01,(lvef,(LVEF,PROCEDURE,860 ml,860 ml,VALUE,HAS_VALUE,") to 10 , pericardiocentesis yielded"
+PMC9529523_01,pericardiocentesis,pericardiocentesis,PROCEDURE,860 ml,860 ml,VALUE,HAS_VALUE,yielded
+PMC9529523_01,860 ml,860 ml,VALUE,cytology,cytology,PROCEDURE,TREATED_BY,"of exudative serous cultures, and"
+PMC9529523_01,endomyocardial biopsy,Endomyocardial biopsy,PROCEDURE,occasional curvilinear bodies,occasional curvilinear bodies,PROCEDURE,TREATED_BY,showed no features myocarditis but demonstrated

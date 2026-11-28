@@ -1,0 +1,31 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC11723754_01,sensory level t10,Sensory level T10,FINDING,nli,NLI,PROCEDURE,TREATED_BY,", motor level T10,"
+PMC11723754_01,sensory level t10,Sensory level T10,FINDING,t10,T10,PROCEDURE,TREATED_BY,", motor level , NLI:"
+PMC11723754_01,motor level t10,motor level T10,FINDING,nli,NLI,PROCEDURE,TREATED_BY,","
+PMC11723754_01,motor level t10,motor level T10,FINDING,t10,T10,PROCEDURE,TREATED_BY,", NLI:"
+PMC11723754_01,nli,NLI,PROCEDURE,t10,T10,PROCEDURE,TREATED_BY,:
+PMC11723754_01,the patient,the patient,PATIENT,a fall,a fall,PROCEDURE,UNDERWENT_PROCEDURE,developed
+PMC11723754_01,the condition,The condition,FINDING,resuscitation,resuscitation,PROCEDURE,TREATED_BY,of the patient assessed and fluid
+PMC11723754_01,resuscitation,resuscitation,PROCEDURE,itself,itself,PROCEDURE,TREATED_BY,was started in the ward
+PMC11723754_01,inotropic drugs,inotropic drugs,DIAGNOSIS,multiple organ dysfunction syndrome,multiple organ dysfunction syndrome,PROCEDURE,TREATED_BY,were started to and to prevent
+PMC11723754_01,multiple organ dysfunction syndrome,multiple organ dysfunction syndrome,PROCEDURE,(mods,(MODS,PROCEDURE,TREATED_BY,
+PMC11723754_01,renal function tests,Renal function tests,PROCEDURE,deranged electrolytes,deranged electrolytes,PROCEDURE,TREATED_BY,showed
+PMC11723754_01,renal function tests,Renal function tests,PROCEDURE,creatinine,creatinine,PROCEDURE,TREATED_BY,showed deranged electrolytes and raised
+PMC11723754_01,the patient,The patient,PATIENT,qsofa,qSOFA,PROCEDURE,UNDERWENT_PROCEDURE,was assessed and
+PMC11723754_01,inotrope support,inotrope support,PROCEDURE,his condition,his condition,PROCEDURE,TREATED_BY,"was weaned off,"
+PMC11723754_01,appropriate antibiotic medication,Appropriate antibiotic medication,PROCEDURE,creatinine clearance,creatinine clearance,PROCEDURE,TREATED_BY,was administered as reports after calculating
+PMC11723754_01,liver,liver,PROCEDURE,function,function,PROCEDURE,TREATED_BY,
+PMC11723754_01,liver,liver,PROCEDURE,total count,total count,FINDING,SUPPORTS,"function tests normalised,"
+PMC11723754_01,liver,liver,PROCEDURE,blood,blood,PROCEDURE,TREATED_BY,"function tests normalised count decreased,"
+PMC11723754_01,liver,liver,PROCEDURE,urine,urine,PROCEDURE,TREATED_BY,"function tests normalised , blood and"
+PMC11723754_01,function,function,PROCEDURE,total count,total count,FINDING,SUPPORTS,"tests normalised,"
+PMC11723754_01,function,function,PROCEDURE,blood,blood,PROCEDURE,TREATED_BY,"tests normalised, count decreased,"
+PMC11723754_01,function,function,PROCEDURE,urine,urine,PROCEDURE,TREATED_BY,"tests normalised, , blood and"
+PMC11723754_01,total count,total count,FINDING,blood,blood,PROCEDURE,TREATED_BY,"decreased,"
+PMC11723754_01,total count,total count,FINDING,urine,urine,PROCEDURE,TREATED_BY,"decreased, blood and"
+PMC11723754_01,npd,NPD,PROCEDURE,considerable improvement,considerable improvement,FINDING,SUPPORTS,was applied over PI following which
+PMC11723754_01,patient,Patient,PATIENT,healthy pressure injuries,healthy pressure injuries,DIAGNOSIS,HAS_SYMPTOM,"was discharged with stable vitals,"
+PMC11723754_01,patient,Patient,PATIENT,granulation tissue,granulation tissue,FINDING,HAS_SYMPTOM,was discharged with pressure injuries having
+PMC11723754_01,patient,Patient,PATIENT,bilateral hip knee ankle foot orthosis,bilateral hip knee ankle foot orthosis,FINDING,HAS_SYMPTOM,was given
+PMC11723754_01,patient,Patient,PATIENT,(hkafo,(HKAFO,PROCEDURE,UNDERWENT_PROCEDURE,was given bilateral ankle foot orthosis
+PMC11723754_01,bilateral hip knee ankle foot orthosis,bilateral hip knee ankle foot orthosis,FINDING,(hkafo,(HKAFO,PROCEDURE,TREATED_BY,

@@ -1,0 +1,10 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC2817501_01,his physical examination,His physical examination,PROCEDURE,hemiparesis,hemiparesis,PROCEDURE,TREATED_BY,revealed left
+PMC2817501_01,cardiac auscultation,Cardiac auscultation,PROCEDURE,a 4/6 systolic murmur,a 4/6 systolic murmur,PROCEDURE,TREATED_BY,revealed
+PMC2817501_01,cardiac auscultation,Cardiac auscultation,PROCEDURE,rales,rales,PROCEDURE,TREATED_BY,revealed a 4/6 systolic murmur and
+PMC2817501_01,transesophageal echocardiography,Transesophageal echocardiography,PROCEDURE,a functioning starr-edwards caged ball mechanical prosthesis,a functioning Starr-Edwards caged ball mechanical prosthesis,PROCEDURE,TREATED_BY,showed
+PMC2817501_01,coronary arteriography,Coronary arteriography,PROCEDURE,a 90% stenosis,a 90% stenosis,PROCEDURE,TREATED_BY,showed
+PMC2817501_01,the patient,The patient,PATIENT,a reoperation,a reoperation,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC2817501_01,the mitral valve,the mitral valve,PROCEDURE,st. jude medical 29 mm,St. Jude Medical 29 mm,VALUE,HAS_VALUE,"was replaced with bileaflet prosthesis,"
+PMC2817501_01,st. jude medical 29 mm,St. Jude Medical 29 mm,VALUE,an aortotomy,an aortotomy,PROCEDURE,TREATED_BY,", and"
+PMC2817501_01,the starr-edwards caged-ball prosthesis,the Starr-Edwards caged-ball prosthesis,FINDING,prosthesis,prosthesis,PROCEDURE,TREATED_BY,was replaced with mm bileaflet valve

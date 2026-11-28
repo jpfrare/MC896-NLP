@@ -1,0 +1,14 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC10710131_01,four patients,Four patients,PATIENT,bone block,bone block,DIAGNOSIS,HAS_SYMPTOM,received onlay
+PMC10710131_01,bone block,bone block,DIAGNOSIS,surgical guide,surgical guide,PROCEDURE,TREATED_BY,grafting under the of 3D printed
+PMC10710131_01,eighteen patients,Eighteen patients,PATIENT,second bone augmentation,second bone augmentation,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC10710131_01,six patients,Six patients,PATIENT,connective tissue,connective tissue,FINDING,HAS_SYMPTOM,received
+PMC10710131_01,these cases,These cases,PROCEDURE,all the techniques,all the techniques,FINDING,SUPPORTS,can cover
+PMC10710131_01,these cases,These cases,PROCEDURE,theoretical knowledge,theoretical knowledge,PROCEDURE,TREATED_BY,can cover all the techniques and
+PMC10710131_01,all the techniques,all the techniques,FINDING,theoretical knowledge,theoretical knowledge,PROCEDURE,TREATED_BY,and
+PMC10710131_01,the patient,The patient,PATIENT,who,who,PROCEDURE,UNDERWENT_PROCEDURE,was a 26-year-old female patient
+PMC10710131_01,a clinical exam,A clinical exam,PROCEDURE,good oral hygiene,good oral hygiene,PROCEDURE,TREATED_BY,revealed
+PMC10710131_01,a clinical exam,A clinical exam,PROCEDURE,a normal smile line,a normal smile line,FINDING,SUPPORTS,revealed good oral hygiene and
+PMC10710131_01,good oral hygiene,good oral hygiene,PROCEDURE,a normal smile line,a normal smile line,FINDING,SUPPORTS,and
+PMC10710131_01,the frontal and occlusal view,The frontal and occlusal view,DIAGNOSIS,a severely collapsed contour and gingival recession,a severely collapsed contour and gingival recession,DIAGNOSIS,TREATED_BY,of the residual ridge displayed
+PMC10710131_01,a severely vertical and horizontal bone defect,a severely vertical and horizontal bone defect,DIAGNOSIS,(fig. 1d,(Fig. 1D,PROCEDURE,TREATED_BY,with a bladed alveolar crest

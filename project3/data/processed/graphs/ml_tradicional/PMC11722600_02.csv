@@ -1,0 +1,39 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC11722600_02,a 44-year-old female,A 44-year-old female,PATIENT,previous surgeries,previous surgeries,PROCEDURE,UNDERWENT_PROCEDURE,"with a history hormonal treatment,"
+PMC11722600_02,no fever,No fever,SYMPTOM,urinary symptoms,urinary symptoms,PROCEDURE,TREATED_BY,or
+PMC11722600_02,physical examination,Physical examination,PROCEDURE,abdominal pain,abdominal pain,SYMPTOM,SUPPORTS,showed
+PMC11722600_02,rebound tenderness,Rebound tenderness,PROCEDURE,a positive blumberg sign,a positive Blumberg sign,FINDING,SUPPORTS,was positive in the RIF showing
+PMC11722600_02,a positive blumberg sign,a positive Blumberg sign,FINDING,obturator sign,obturator sign,PROCEDURE,TREATED_BY,;
+PMC11722600_02,laboratory tests,Laboratory tests,PROCEDURE,leukocytosis,leukocytosis,PROCEDURE,TREATED_BY,indicated
+PMC11722600_02,laboratory tests,Laboratory tests,PROCEDURE,"3800-10,000/mm3","3800-10,000/mm3",VALUE,HAS_VALUE,indicated leukocytosis with cells (NR
+PMC11722600_02,leukocytosis,leukocytosis,PROCEDURE,"3800-10,000/mm3","3800-10,000/mm3",VALUE,HAS_VALUE,"with 17,200/mm3 white cells (NR"
+PMC11722600_02,"3800-10,000/mm3","3800-10,000/mm3",VALUE,crp,CRP,PROCEDURE,TREATED_BY,"),"
+PMC11722600_02,"3800-10,000/mm3","3800-10,000/mm3",VALUE,(nr <5 mg/dl,(NR <5 mg/dL,VALUE,HAS_VALUE,"), CRP at 85 mg/L"
+PMC11722600_02,crp,CRP,PROCEDURE,(nr <5 mg/dl,(NR <5 mg/dL,VALUE,HAS_VALUE,at 85 mg/L
+PMC11722600_02,an abdominal and pelvic ct,an abdominal and pelvic CT,SYMPTOM,an enlarged cecal appendix,an enlarged cecal appendix,PROCEDURE,TREATED_BY,revealed
+PMC11722600_02,an abdominal and pelvic ct,an abdominal and pelvic CT,SYMPTOM,17 mm,17 mm,VALUE,HAS_VALUE,revealed an enlarged cecal appendix measuring
+PMC11722600_02,an enlarged cecal appendix,an enlarged cecal appendix,PROCEDURE,17 mm,17 mm,VALUE,HAS_VALUE,measuring
+PMC11722600_02,the evolution,The evolution,FINDING,tachycardia,tachycardia,PROCEDURE,TREATED_BY,"was irregular, abdominal pain,"
+PMC11722600_02,abdominal pain,abdominal pain,SYMPTOM,tachycardia,tachycardia,PROCEDURE,TREATED_BY,","
+PMC11722600_02,acute phase reactants,acute phase reactants,SYMPTOM,inflammatory process,inflammatory process,PROCEDURE,TREATED_BY,", leading to laparoscopy which revealed"
+PMC11722600_02,the cecum,the cecum,FINDING,terminal ileum,terminal ileum,PROCEDURE,TREATED_BY,","
+PMC11722600_02,the cecum,the cecum,FINDING,greater omentum,greater omentum,PROCEDURE,TREATED_BY,", terminal ileum, and"
+PMC11722600_02,this a control ct,this a control CT,PROCEDURE,complete drainage,complete drainage,PROCEDURE,TREATED_BY,was performed to ensure
+PMC11722600_02,complete drainage,complete drainage,PROCEDURE,this case,this case,PROCEDURE,TREATED_BY,"of the periappendiceal collection, as"
+PMC11722600_02,complete drainage,complete drainage,PROCEDURE,an atypical scenario,an atypical scenario,PROCEDURE,TREATED_BY,of the periappendiceal this case presented
+PMC11722600_02,this case,this case,PROCEDURE,an atypical scenario,an atypical scenario,PROCEDURE,TREATED_BY,presented
+PMC11722600_02,a follow-up ct,a follow-up CT,PROCEDURE,(image 5a,(Image 5A,PROCEDURE,TREATED_BY,
+PMC11722600_02,a follow-up ct,a follow-up CT,PROCEDURE,image 5b,Image 5B,PROCEDURE,TREATED_BY,"(Image 5A,"
+PMC11722600_02,a follow-up ct,a follow-up CT,PROCEDURE,an enlarged cecal appendix,an enlarged cecal appendix,PROCEDURE,TREATED_BY,(Image 5A 5B) showed
+PMC11722600_02,(image 5a,(Image 5A,PROCEDURE,image 5b,Image 5B,PROCEDURE,TREATED_BY,","
+PMC11722600_02,(image 5a,(Image 5A,PROCEDURE,an enlarged cecal appendix,an enlarged cecal appendix,PROCEDURE,TREATED_BY,", Image 5B) showed"
+PMC11722600_02,image 5b,Image 5B,PROCEDURE,an enlarged cecal appendix,an enlarged cecal appendix,PROCEDURE,TREATED_BY,) showed
+PMC11722600_02,the patient,the patient,PATIENT,a scheduled laparoscopic appendectomy,a scheduled laparoscopic appendectomy,PROCEDURE,UNDERWENT_PROCEDURE,"was asymptomatic,"
+PMC11722600_02,laparoscopic appendectomy,Laparoscopic appendectomy,PROCEDURE,a cecal appendix,a cecal appendix,PROCEDURE,TREATED_BY,"was performed, revealing"
+PMC11722600_02,the base,The base,FINDING,a diameter,a diameter,PROCEDURE,TREATED_BY,of the appendix had
+PMC11722600_02,histopathological examination,Histopathological examination,PROCEDURE,a cecal appendix,a cecal appendix,PROCEDURE,TREATED_BY,showed
+PMC11722600_02,that,that,PROCEDURE,hemorrhage,hemorrhage,FINDING,SUPPORTS,indicates
+PMC11722600_02,that,that,PROCEDURE,no malignant lesions,no malignant lesions,FINDING,SUPPORTS,indicates hemorrhage associated ectopic location;
+PMC11722600_02,no malignant lesions,no malignant lesions,FINDING,image 6b,Image 6B,PROCEDURE,TREATED_BY,"were found (Image 6A,"
+PMC11722600_02,no malignant lesions,no malignant lesions,FINDING,image,Image,PROCEDURE,TREATED_BY,"were found ( Image 6B,"
+PMC11722600_02,image 6b,Image 6B,PROCEDURE,image,Image,PROCEDURE,TREATED_BY,","

@@ -1,0 +1,84 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC9815523_01,the percentage,the percentage,FINDING,(paget-schroetter syndrome,(Paget-Schroetter syndrome,PROCEDURE,TREATED_BY,of patients with effort induced thrombosis
+PMC9815523_01,ten patients,Ten patients,PATIENT,(22.2%,(22.2%,PROCEDURE,UNDERWENT_PROCEDURE,
+PMC9815523_01,ten patients,Ten patients,PATIENT,additional diagnostic imaging,additional diagnostic imaging,PROCEDURE,UNDERWENT_PROCEDURE,(22.2%) received
+PMC9815523_01,(22.2%,(22.2%,PROCEDURE,additional diagnostic imaging,additional diagnostic imaging,PROCEDURE,TREATED_BY,) received
+PMC9815523_01,six patients,Six patients,PATIENT,(13.3%,(13.3%,PROCEDURE,UNDERWENT_PROCEDURE,
+PMC9815523_01,six patients,Six patients,PATIENT,(8.9%,(8.9%,PROCEDURE,UNDERWENT_PROCEDURE,"(13.3% vTOS, four"
+PMC9815523_01,(13.3%,(13.3%,PROCEDURE,(8.9%,(8.9%,PROCEDURE,TREATED_BY,") were diagnosed vTOS, four"
+PMC9815523_01,forty-four patients,Forty-four patients,PATIENT,(97.8%,(97.8%,PROCEDURE,UNDERWENT_PROCEDURE,
+PMC9815523_01,(97.8%,(97.8%,PROCEDURE,18 vitamin k antagonist,18 vitamin K antagonist,PROCEDURE,TREATED_BY,") were treated 25 DOAC,"
+PMC9815523_01,18 vitamin k antagonist,18 vitamin K antagonist,PROCEDURE,one antiplatelet therapy,one antiplatelet therapy,PROCEDURE,TREATED_BY,","
+PMC9815523_01,one patient,One patient,PATIENT,physical therapy,physical therapy,PROCEDURE,UNDERWENT_PROCEDURE,only received
+PMC9815523_01,sixteen patients,Sixteen patients,PATIENT,(35.6%,(35.6%,PROCEDURE,UNDERWENT_PROCEDURE,
+PMC9815523_01,the remaining 29 patients,the remaining 29 patients,PATIENT,symptoms,symptoms,PROCEDURE,UNDERWENT_PROCEDURE,had persisting or recurrent
+PMC9815523_01,symptoms,symptoms,PROCEDURE,recurrent thrombosis,recurrent thrombosis,DIAGNOSIS,SUPPORTS,(N = 22) or
+PMC9815523_01,three patients,Three patients,PATIENT,bleeding complications,bleeding complications,PROCEDURE,UNDERWENT_PROCEDURE,suffered
+PMC9815523_01,three patients,Three patients,PATIENT,one patient,one patient,PATIENT,HAS_SYMPTOM,suffered bleeding complications DOAC usage;
+PMC9815523_01,three patients,Three patients,PATIENT,frequent but mild epistaxis,frequent but mild epistaxis,SYMPTOM,HAS_SYMPTOM,suffered bleeding complications one patient had
+PMC9815523_01,bleeding complications,bleeding complications,PROCEDURE,frequent but mild epistaxis,frequent but mild epistaxis,SYMPTOM,SUPPORTS,under DOAC usage one patient had
+PMC9815523_01,one patient,one patient,PATIENT,frequent but mild epistaxis,frequent but mild epistaxis,SYMPTOM,HAS_SYMPTOM,had
+PMC9815523_01,one patient,one patient,PATIENT,(grade,(Grade,PROCEDURE,UNDERWENT_PROCEDURE,had frequent but mild epistaxis
+PMC9815523_01,one patient,one patient,PATIENT,one,one,VALUE,HAS_VALUE,"had frequent but 1),"
+PMC9815523_01,frequent but mild epistaxis,frequent but mild epistaxis,SYMPTOM,(grade,(Grade,PROCEDURE,TREATED_BY,
+PMC9815523_01,frequent but mild epistaxis,frequent but mild epistaxis,SYMPTOM,one,one,VALUE,HAS_VALUE,"(Grade 1),"
+PMC9815523_01,(grade,(Grade,PROCEDURE,one,one,VALUE,HAS_VALUE,"1),"
+PMC9815523_01,(grade,(Grade,PROCEDURE,severe menorrhagia,severe menorrhagia,SYMPTOM,SUPPORTS,"1), one had"
+PMC9815523_01,one,one,VALUE,anticoagulation therapy,anticoagulation therapy,PROCEDURE,TREATED_BY,had severe menorrhagia ) and ceased
+PMC9815523_01,severe menorrhagia,severe menorrhagia,SYMPTOM,anticoagulation therapy,anticoagulation therapy,PROCEDURE,TREATED_BY,(Grade 2) and ceased
+PMC9815523_01,anticoagulation therapy,anticoagulation therapy,PROCEDURE,a blood transfusion,a blood transfusion,PROCEDURE,TREATED_BY,", the third patient required"
+PMC9815523_01,the third patient,the third patient,PATIENT,a blood transfusion,a blood transfusion,PROCEDURE,UNDERWENT_PROCEDURE,required
+PMC9815523_01,the third patient,the third patient,PATIENT,(grade,(Grade,PROCEDURE,UNDERWENT_PROCEDURE,required a blood vaginal blood loss
+PMC9815523_01,a blood transfusion,a blood transfusion,PROCEDURE,(grade,(Grade,PROCEDURE,TREATED_BY,due to severe vaginal blood loss
+PMC9815523_01,(grade,(Grade,PROCEDURE,anticoagulation therapy,anticoagulation therapy,PROCEDURE,TREATED_BY,3) but continued
+PMC9815523_01,the only patient,The only patient,PATIENT,who,who,PROCEDURE,UNDERWENT_PROCEDURE,
+PMC9815523_01,the only patient,The only patient,PATIENT,a reintervention,a reintervention,PROCEDURE,UNDERWENT_PROCEDURE,who required
+PMC9815523_01,who,who,PROCEDURE,a reintervention,a reintervention,PROCEDURE,TREATED_BY,required
+PMC9815523_01,symptoms,symptoms,PROCEDURE,a tod,a TOD,PROCEDURE,TREATED_BY,
+PMC9815523_01,the majority,The majority,FINDING,(58%,(58%,PROCEDURE,TREATED_BY,of patients were ; 31 patients
+PMC9815523_01,(58%,(58%,PROCEDURE,(26%,(26%,PROCEDURE,TREATED_BY,") with CDT , 14 patients"
+PMC9815523_01,three patients,Three patients,PATIENT,surgery,surgery,PROCEDURE,UNDERWENT_PROCEDURE,did not primarily undergo
+PMC9815523_01,three patients,Three patients,PATIENT,intravenous stent placement,intravenous stent placement,PROCEDURE,UNDERWENT_PROCEDURE,did not primarily surgery but received
+PMC9815523_01,surgery,surgery,PROCEDURE,intravenous stent placement,intravenous stent placement,PROCEDURE,TREATED_BY,but received
+PMC9815523_01,44 patients,44 patients,PATIENT,(83%,(83%,PROCEDURE,UNDERWENT_PROCEDURE,
+PMC9815523_01,44 patients,44 patients,PATIENT,some form,some form,PROCEDURE,UNDERWENT_PROCEDURE,(83%) received
+PMC9815523_01,(83%,(83%,PROCEDURE,some form,some form,PROCEDURE,TREATED_BY,) received
+PMC9815523_01,24 patients,24 patients,PATIENT,29 patients,29 patients,PATIENT,HAS_SYMPTOM,were symptom free and
+PMC9815523_01,24 patients,24 patients,PATIENT,recurrent or persisting symptoms,recurrent or persisting symptoms,SYMPTOM,HAS_SYMPTOM,were symptom free 29 patients had
+PMC9815523_01,29 patients,29 patients,PATIENT,recurrent or persisting symptoms,recurrent or persisting symptoms,SYMPTOM,HAS_SYMPTOM,had
+PMC9815523_01,seven patients,Seven patients,PATIENT,an ipsilateral recurrent thrombosis,an ipsilateral recurrent thrombosis,DIAGNOSIS,HAS_SYMPTOM,suffered
+PMC9815523_01,seven patients,Seven patients,PATIENT,the remaining 22 patients,the remaining 22 patients,PATIENT,HAS_SYMPTOM,"suffered an ipsilateral recurrent thrombosis,"
+PMC9815523_01,three patients,Three patients,PATIENT,a redo tod,a redo TOD,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC9815523_01,the two primarily stented patients,The two primarily stented patients,PATIENT,a stent fracture,a stent fracture,PROCEDURE,UNDERWENT_PROCEDURE,both suffered
+PMC9815523_01,the third patient,The third patient,PATIENT,finally a subclavian vein bypass,finally a subclavian vein bypass,PROCEDURE,UNDERWENT_PROCEDURE,was additionally treated minor release and
+PMC9815523_01,two patients,Two patients,PATIENT,(4%,(4%,PROCEDURE,UNDERWENT_PROCEDURE,
+PMC9815523_01,two patients,Two patients,PATIENT,postoperative bleeding complications,postoperative bleeding complications,PROCEDURE,UNDERWENT_PROCEDURE,(4%) suffered
+PMC9815523_01,(4%,(4%,PROCEDURE,postoperative bleeding complications,postoperative bleeding complications,PROCEDURE,TREATED_BY,) suffered
+PMC9815523_01,six additional surgery related complications,Six additional surgery related complications,PROCEDURE,none,none,PROCEDURE,TREATED_BY,"occurred in five patients,"
+PMC9815523_01,all 27 patients,All 27 patients,PATIENT,either persisting or recurrent symptoms,either persisting or recurrent symptoms,SYMPTOM,HAS_SYMPTOM,were originally treated anticoagulants but experienced
+PMC9815523_01,thirteen patients,Thirteen patients,PATIENT,a recurrent thrombosis,a recurrent thrombosis,DIAGNOSIS,HAS_SYMPTOM,suffered
+PMC9815523_01,all patients,All patients,PATIENT,dedicated diagnostic imaging,dedicated diagnostic imaging,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC9815523_01,dedicated diagnostic imaging,dedicated diagnostic imaging,PROCEDURE,vtos,VTOS,PROCEDURE,TREATED_BY,"(CTv, ) to confirm"
+PMC9815523_01,vtos,VTOS,PROCEDURE,tod,TOD,PROCEDURE,TREATED_BY,", after which"
+PMC9815523_01,eighteen patients,Eighteen patients,PATIENT,postoperative anticoagulation therapy,postoperative anticoagulation therapy,PROCEDURE,UNDERWENT_PROCEDURE,received
+PMC9815523_01,eleven patients,Eleven patients,PATIENT,symptom,symptom,PROCEDURE,UNDERWENT_PROCEDURE,remained
+PMC9815523_01,eleven patients,Eleven patients,PATIENT,16 patients,16 patients,PATIENT,HAS_SYMPTOM,"remained symptom free intervention, but"
+PMC9815523_01,16 patients,16 patients,PATIENT,symptoms,symptoms,PROCEDURE,UNDERWENT_PROCEDURE,had persisting
+PMC9815523_01,16 patients,16 patients,PATIENT,recurrent thrombosis,recurrent thrombosis,DIAGNOSIS,HAS_SYMPTOM,had persisting symptoms ) or suffered
+PMC9815523_01,symptoms,symptoms,PROCEDURE,recurrent thrombosis,recurrent thrombosis,DIAGNOSIS,SUPPORTS,(N = ) or suffered
+PMC9815523_01,13 symptom free patients,13 symptom free patients,PATIENT,(48.1%,(48.1%,PROCEDURE,UNDERWENT_PROCEDURE,in total
+PMC9815523_01,bleeding complications,Bleeding complications,PROCEDURE,a bleeding complication,a bleeding complication,PROCEDURE,TREATED_BY,occurred in five One patient had
+PMC9815523_01,one patient,One patient,PATIENT,a bleeding complication,a bleeding complication,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC9815523_01,one patient,One patient,PATIENT,(grade,(Grade,PROCEDURE,UNDERWENT_PROCEDURE,had a bleeding complication after CDT
+PMC9815523_01,a bleeding complication,a bleeding complication,PROCEDURE,(grade,(Grade,PROCEDURE,TREATED_BY,after CDT
+PMC9815523_01,a bleeding complication,a bleeding complication,PROCEDURE,a haematothorax,a haematothorax,PROCEDURE,TREATED_BY,after CDT ( four patients suffered
+PMC9815523_01,(grade,(Grade,PROCEDURE,a haematothorax,a haematothorax,PROCEDURE,TREATED_BY,2) and four patients suffered
+PMC9815523_01,four patients,four patients,PATIENT,a haematothorax,a haematothorax,PROCEDURE,UNDERWENT_PROCEDURE,suffered
+PMC9815523_01,four patients,four patients,PATIENT,three grade,three grade,PROCEDURE,UNDERWENT_PROCEDURE,suffered a haematothorax (
+PMC9815523_01,a haematothorax,a haematothorax,PROCEDURE,three grade,three grade,PROCEDURE,TREATED_BY,(
+PMC9815523_01,one patient,one patient,PATIENT,a pneumonia,a pneumonia,PROCEDURE,UNDERWENT_PROCEDURE,developed
+PMC9815523_01,one patient,one patient,PATIENT,that,that,PROCEDURE,UNDERWENT_PROCEDURE,developed a pneumonia
+PMC9815523_01,one patient,one patient,PATIENT,antibiotic treatment,antibiotic treatment,PROCEDURE,UNDERWENT_PROCEDURE,developed a pneumonia that required
+PMC9815523_01,a pneumonia,a pneumonia,PROCEDURE,that,that,PROCEDURE,TREATED_BY,
+PMC9815523_01,a pneumonia,a pneumonia,PROCEDURE,antibiotic treatment,antibiotic treatment,PROCEDURE,TREATED_BY,that required
+PMC9815523_01,that,that,PROCEDURE,antibiotic treatment,antibiotic treatment,PROCEDURE,TREATED_BY,required

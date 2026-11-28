@@ -1,0 +1,79 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC9532611_02,her weight,Her weight,SYMPTOM,height,height,PROCEDURE,TREATED_BY,and
+PMC9532611_02,136 cm,136 cm,VALUE,(2 sds,(2 SDs,PROCEDURE,TREATED_BY,
+PMC9532611_02,the child,The child,FINDING,surgical exploration,surgical exploration,PROCEDURE,TREATED_BY,underwent
+PMC9532611_02,the child,The child,FINDING,a vagina,a vagina,PROCEDURE,TREATED_BY,underwent surgical exploration which revealed that
+PMC9532611_02,surgical exploration,surgical exploration,PROCEDURE,a vagina,a vagina,PROCEDURE,TREATED_BY,", which revealed that"
+PMC9532611_02,a vagina,a vagina,PROCEDURE,masses,masses,PROCEDURE,TREATED_BY,was absent and right and left
+PMC9532611_02,blood hormone,Blood hormone,PROCEDURE,adrenocorticotropic hormone,Adrenocorticotropic hormone,PROCEDURE,TREATED_BY,","
+PMC9532611_02,blood hormone,Blood hormone,PROCEDURE,(acth,(ACTH,PROCEDURE,TREATED_BY,", Adrenocorticotropic hormone"
+PMC9532611_02,blood hormone,Blood hormone,PROCEDURE,plasma renin activity,plasma renin activity,FINDING,SUPPORTS,", Adrenocorticotropic hormone ACTH),"
+PMC9532611_02,blood hormone,Blood hormone,PROCEDURE,(pra,(PRA,PROCEDURE,TREATED_BY,", Adrenocorticotropic hormone plasma renin activity"
+PMC9532611_02,adrenocorticotropic hormone,Adrenocorticotropic hormone,PROCEDURE,(acth,(ACTH,PROCEDURE,TREATED_BY,
+PMC9532611_02,adrenocorticotropic hormone,Adrenocorticotropic hormone,PROCEDURE,plasma renin activity,plasma renin activity,FINDING,SUPPORTS,"(ACTH),"
+PMC9532611_02,adrenocorticotropic hormone,Adrenocorticotropic hormone,PROCEDURE,(pra,(PRA,PROCEDURE,TREATED_BY,(ACTH) plasma renin activity
+PMC9532611_02,(acth,(ACTH,PROCEDURE,plasma renin activity,plasma renin activity,FINDING,SUPPORTS,"),"
+PMC9532611_02,(acth,(ACTH,PROCEDURE,(pra,(PRA,PROCEDURE,TREATED_BY,"), plasma renin activity"
+PMC9532611_02,(acth,(ACTH,PROCEDURE,aldosterone,aldosterone,PROCEDURE,TREATED_BY,"), plasma PRA),"
+PMC9532611_02,(acth,(ACTH,PROCEDURE,(ald,(ALD,PROCEDURE,TREATED_BY,"), plasma ), aldosterone"
+PMC9532611_02,plasma renin activity,plasma renin activity,FINDING,(pra,(PRA,PROCEDURE,TREATED_BY,
+PMC9532611_02,plasma renin activity,plasma renin activity,FINDING,aldosterone,aldosterone,PROCEDURE,TREATED_BY,"(PRA),"
+PMC9532611_02,plasma renin activity,plasma renin activity,FINDING,(ald,(ALD,PROCEDURE,TREATED_BY,"(PRA), aldosterone"
+PMC9532611_02,plasma renin activity,plasma renin activity,FINDING,17alpha-hydroxyprogesterone (17ohp) amh (anti-mullerian hormone,17alpha-hydroxyprogesterone (17OHP) AMH (anti-Mullerian hormone,PROCEDURE,TREATED_BY,"(PRA) ALD),"
+PMC9532611_02,(pra,(PRA,PROCEDURE,aldosterone,aldosterone,PROCEDURE,TREATED_BY,"),"
+PMC9532611_02,(pra,(PRA,PROCEDURE,(ald,(ALD,PROCEDURE,TREATED_BY,"), aldosterone"
+PMC9532611_02,(pra,(PRA,PROCEDURE,17alpha-hydroxyprogesterone (17ohp) amh (anti-mullerian hormone,17alpha-hydroxyprogesterone (17OHP) AMH (anti-Mullerian hormone,PROCEDURE,TREATED_BY,"), aldosterone ALD),"
+PMC9532611_02,aldosterone,aldosterone,PROCEDURE,(ald,(ALD,PROCEDURE,TREATED_BY,
+PMC9532611_02,aldosterone,aldosterone,PROCEDURE,17alpha-hydroxyprogesterone (17ohp) amh (anti-mullerian hormone,17alpha-hydroxyprogesterone (17OHP) AMH (anti-Mullerian hormone,PROCEDURE,TREATED_BY,"(ALD),"
+PMC9532611_02,(ald,(ALD,PROCEDURE,17alpha-hydroxyprogesterone (17ohp) amh (anti-mullerian hormone,17alpha-hydroxyprogesterone (17OHP) AMH (anti-Mullerian hormone,PROCEDURE,TREATED_BY,"),"
+PMC9532611_02,inhibin b,inhibin B,PROCEDURE,(inb,(INB,PROCEDURE,TREATED_BY,
+PMC9532611_02,inhibin b,inhibin B,PROCEDURE,cortisol,cortisol,PROCEDURE,TREATED_BY,(INB) by chemiluminescence;
+PMC9532611_02,(inb,(INB,PROCEDURE,cortisol,cortisol,PROCEDURE,TREATED_BY,) were measured by chemiluminescence;
+PMC9532611_02,cortisol,cortisol,PROCEDURE,(dht,(DHT,PROCEDURE,TREATED_BY,(F) electrochemiluminescence; dihydrotestosterone
+PMC9532611_02,androstenedione,androstenedione,PROCEDURE,(ad,(AD,PROCEDURE,TREATED_BY,
+PMC9532611_02,androstenedione,androstenedione,PROCEDURE,dehydroepiandrosterone,dehydroepiandrosterone,PROCEDURE,TREATED_BY,(AD) chromatography-mass spectrometry;
+PMC9532611_02,(ad,(AD,PROCEDURE,dehydroepiandrosterone,dehydroepiandrosterone,PROCEDURE,TREATED_BY,) were measured chromatography-mass spectrometry;
+PMC9532611_02,(ad,(AD,PROCEDURE,(dhea,(DHEA,PROCEDURE,TREATED_BY,) were measured spectrometry; dehydroepiandrosterone
+PMC9532611_02,dehydroepiandrosterone,dehydroepiandrosterone,PROCEDURE,(dhea,(DHEA,PROCEDURE,TREATED_BY,
+PMC9532611_02,dehydroepiandrosterone,dehydroepiandrosterone,PROCEDURE,luteinizing hormone,luteinizing hormone,PROCEDURE,TREATED_BY,"(DHEA),"
+PMC9532611_02,dehydroepiandrosterone,dehydroepiandrosterone,PROCEDURE,(lh,(LH,PROCEDURE,TREATED_BY,"(DHEA), luteinizing hormone"
+PMC9532611_02,dehydroepiandrosterone,dehydroepiandrosterone,PROCEDURE,follicle-stimulating hormone,follicle-stimulating hormone,PROCEDURE,TREATED_BY,"(DHEA) LH),"
+PMC9532611_02,(dhea,(DHEA,PROCEDURE,luteinizing hormone,luteinizing hormone,PROCEDURE,TREATED_BY,"),"
+PMC9532611_02,(dhea,(DHEA,PROCEDURE,(lh,(LH,PROCEDURE,TREATED_BY,"), luteinizing hormone"
+PMC9532611_02,(dhea,(DHEA,PROCEDURE,follicle-stimulating hormone,follicle-stimulating hormone,PROCEDURE,TREATED_BY,"), luteinizing LH),"
+PMC9532611_02,(dhea,(DHEA,PROCEDURE,(fsh,(FSH,PROCEDURE,TREATED_BY,"), luteinizing , follicle-stimulating hormone"
+PMC9532611_02,luteinizing hormone,luteinizing hormone,PROCEDURE,(lh,(LH,PROCEDURE,TREATED_BY,
+PMC9532611_02,luteinizing hormone,luteinizing hormone,PROCEDURE,follicle-stimulating hormone,follicle-stimulating hormone,PROCEDURE,TREATED_BY,"(LH),"
+PMC9532611_02,luteinizing hormone,luteinizing hormone,PROCEDURE,(fsh,(FSH,PROCEDURE,TREATED_BY,"(LH), follicle-stimulating hormone"
+PMC9532611_02,luteinizing hormone,luteinizing hormone,PROCEDURE,estradiol,estradiol,PROCEDURE,TREATED_BY,"(LH) FSH),"
+PMC9532611_02,(lh,(LH,PROCEDURE,follicle-stimulating hormone,follicle-stimulating hormone,PROCEDURE,TREATED_BY,"),"
+PMC9532611_02,(lh,(LH,PROCEDURE,(fsh,(FSH,PROCEDURE,TREATED_BY,"), follicle-stimulating hormone"
+PMC9532611_02,(lh,(LH,PROCEDURE,estradiol,estradiol,PROCEDURE,TREATED_BY,"), follicle-stimulating FSH),"
+PMC9532611_02,(lh,(LH,PROCEDURE,(e2,(E2,PROCEDURE,TREATED_BY,"), follicle-stimulating ), estradiol"
+PMC9532611_02,follicle-stimulating hormone,follicle-stimulating hormone,PROCEDURE,(fsh,(FSH,PROCEDURE,TREATED_BY,
+PMC9532611_02,follicle-stimulating hormone,follicle-stimulating hormone,PROCEDURE,estradiol,estradiol,PROCEDURE,TREATED_BY,"(FSH),"
+PMC9532611_02,follicle-stimulating hormone,follicle-stimulating hormone,PROCEDURE,(e2,(E2,PROCEDURE,TREATED_BY,"(FSH), estradiol"
+PMC9532611_02,follicle-stimulating hormone,follicle-stimulating hormone,PROCEDURE,testosterone,testosterone,PROCEDURE,TREATED_BY,"(FSH) E2),"
+PMC9532611_02,(fsh,(FSH,PROCEDURE,estradiol,estradiol,PROCEDURE,TREATED_BY,"),"
+PMC9532611_02,(fsh,(FSH,PROCEDURE,(e2,(E2,PROCEDURE,TREATED_BY,"), estradiol"
+PMC9532611_02,(fsh,(FSH,PROCEDURE,testosterone,testosterone,PROCEDURE,TREATED_BY,"), estradiol E2),"
+PMC9532611_02,estradiol,estradiol,PROCEDURE,(e2,(E2,PROCEDURE,TREATED_BY,
+PMC9532611_02,estradiol,estradiol,PROCEDURE,testosterone,testosterone,PROCEDURE,TREATED_BY,"(E2),"
+PMC9532611_02,estradiol,estradiol,PROCEDURE,progesterone,progesterone,PROCEDURE,TREATED_BY,"(E2) T),"
+PMC9532611_02,(e2,(E2,PROCEDURE,testosterone,testosterone,PROCEDURE,TREATED_BY,"),"
+PMC9532611_02,(e2,(E2,PROCEDURE,progesterone,progesterone,PROCEDURE,TREATED_BY,"), testosterone T),"
+PMC9532611_02,testosterone,testosterone,PROCEDURE,progesterone,progesterone,PROCEDURE,TREATED_BY,"(T),"
+PMC9532611_02,progesterone,progesterone,PROCEDURE,levels,levels,FINDING,SUPPORTS,(P) (PRL)
+PMC9532611_02,(prl,(PRL,PROCEDURE,levels,levels,FINDING,SUPPORTS,)
+PMC9532611_02,dna,DNA,FINDING,(ngs,(NGS,PROCEDURE,TREATED_BY,"was extracted, next-generation sequencing"
+PMC9532611_02,a minimum,A minimum,PROCEDURE,indexed illumina libraries,indexed Illumina libraries,PROCEDURE,TREATED_BY,of 3 mug used to prepare
+PMC9532611_02,indexed illumina libraries,indexed Illumina libraries,PROCEDURE,beijing,Beijing,PROCEDURE,TREATED_BY,"(MyGenostics,"
+PMC9532611_02,indexed illumina libraries,indexed Illumina libraries,PROCEDURE,china,China,PROCEDURE,TREATED_BY,"(MyGenostics, Beijing,"
+PMC9532611_02,beijing,Beijing,PROCEDURE,china,China,PROCEDURE,TREATED_BY,","
+PMC9532611_02,tbx19 tp53 txnrd2,TBX19 TP53 TXNRD2,PROCEDURE,the gencap custom enrichment kit,the GenCap custom enrichment kit,FINDING,SUPPORTS,") were targeted strategy, using"
+PMC9532611_02,the gencap custom enrichment kit,the GenCap custom enrichment kit,FINDING,(mygenostics,(MyGenostics,PROCEDURE,TREATED_BY,
+PMC9532611_02,usa,USA,PROCEDURE,paired-end reads,paired-end reads,PROCEDURE,TREATED_BY,) to generate
+PMC9532611_02,single-nucleotide polymorphisms,Single-nucleotide polymorphisms,PROCEDURE,insertions,insertions,PROCEDURE,TREATED_BY,","
+PMC9532611_02,single-nucleotide polymorphisms,Single-nucleotide polymorphisms,PROCEDURE,genome analysis toolkit software,Genome Analysis Toolkit software,PROCEDURE,TREATED_BY,", insertions, were identified using"
+PMC9532611_02,insertions,insertions,PROCEDURE,genome analysis toolkit software,Genome Analysis Toolkit software,PROCEDURE,TREATED_BY,", and deletions were identified using"
+PMC9532611_02,deletions,deletions,PROCEDURE,genome analysis toolkit software,Genome Analysis Toolkit software,PROCEDURE,TREATED_BY,were identified using

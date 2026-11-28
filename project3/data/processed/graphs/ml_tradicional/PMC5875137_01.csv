@@ -1,0 +1,21 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC5875137_01,(ct,(CT,PROCEDURE,an asymptomatic ascending aortic aneurysm,an asymptomatic ascending aortic aneurysm,DIAGNOSIS,SUPPORTS,) scan as having
+PMC5875137_01,(ct,(CT,PROCEDURE,(maximum diameter,(maximum diameter,PROCEDURE,TREATED_BY,) scan as ascending aortic aneurysm
+PMC5875137_01,an asymptomatic ascending aortic aneurysm,an asymptomatic ascending aortic aneurysm,DIAGNOSIS,(maximum diameter,(maximum diameter,PROCEDURE,TREATED_BY,
+PMC5875137_01,an asymptomatic ascending aortic aneurysm,an asymptomatic ascending aortic aneurysm,DIAGNOSIS,6.5 cm,6.5 cm,VALUE,HAS_VALUE,(maximum diameter
+PMC5875137_01,(maximum diameter,(maximum diameter,PROCEDURE,6.5 cm,6.5 cm,VALUE,HAS_VALUE,
+PMC5875137_01,she,she,PATIENT,elective replacement,elective replacement,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC5875137_01,she,she,PATIENT,aorta,aorta,PROCEDURE,UNDERWENT_PROCEDURE,underwent elective replacement of ascending
+PMC5875137_01,elective replacement,elective replacement,PROCEDURE,aorta,aorta,PROCEDURE,TREATED_BY,of ascending
+PMC5875137_01,that,that,PROCEDURE,a tight stenosis,a tight stenosis,PROCEDURE,TREATED_BY,had
+PMC5875137_01,she,She,PATIENT,cardiac rehabilitation,cardiac rehabilitation,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC5875137_01,cardiac rehabilitation,cardiac rehabilitation,PROCEDURE,during the hospital,during the hospital,FINDING,SUPPORTS,in our department no complications occurred
+PMC5875137_01,a routine,A routine,PROCEDURE,tte,TTE,PROCEDURE,TREATED_BY,"after surgery,"
+PMC5875137_01,a routine,A routine,PROCEDURE,good biventricular systolic function,good biventricular systolic function,PROCEDURE,TREATED_BY,"after surgery, TTE showed"
+PMC5875137_01,a routine,A routine,PROCEDURE,normal appearance,normal appearance,FINDING,SUPPORTS,"after surgery, systolic function,"
+PMC5875137_01,tte,TTE,PROCEDURE,good biventricular systolic function,good biventricular systolic function,PROCEDURE,TREATED_BY,showed
+PMC5875137_01,tte,TTE,PROCEDURE,normal appearance,normal appearance,FINDING,SUPPORTS,"showed good biventricular systolic function,"
+PMC5875137_01,good biventricular systolic function,good biventricular systolic function,PROCEDURE,normal appearance,normal appearance,FINDING,SUPPORTS,","
+PMC5875137_01,good biventricular systolic function,good biventricular systolic function,PROCEDURE,an unclear la image,an unclear LA image,PROCEDURE,TREATED_BY,", normal appearance prosthesis, and"
+PMC5875137_01,normal appearance,normal appearance,FINDING,an unclear la image,an unclear LA image,PROCEDURE,TREATED_BY,"of the visible prosthesis, and"
+PMC5875137_01,an unclear la image,an unclear LA image,PROCEDURE,[figure 1a-d,[Figure 1a-d,PROCEDURE,TREATED_BY,", looking hyperechoic the four-chamber view"

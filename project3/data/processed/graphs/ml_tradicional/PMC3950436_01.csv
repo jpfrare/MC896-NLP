@@ -1,0 +1,55 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC3950436_01,a 19-year-old female patient,A 19-year-old female patient,PATIENT,40 kg,40 kg,VALUE,HAS_VALUE,", weighted"
+PMC3950436_01,the tumor,The tumor,FINDING,displacement,displacement,PROCEDURE,TREATED_BY,invaded the hypo and oropharynx causing
+PMC3950436_01,displacement,displacement,PROCEDURE,nasal obstruction,nasal obstruction,DIAGNOSIS,SUPPORTS,"of the eyes,"
+PMC3950436_01,the patient,The patient,PATIENT,obstructive sleep apnea,obstructive sleep apnea,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC3950436_01,the patient,The patient,PATIENT,shortness,shortness,PROCEDURE,UNDERWENT_PROCEDURE,"had obstructive sleep apnea,"
+PMC3950436_01,the patient,The patient,PATIENT,visual impairment,visual impairment,PROCEDURE,UNDERWENT_PROCEDURE,"had obstructive sleep of breath,"
+PMC3950436_01,obstructive sleep apnea,obstructive sleep apnea,PROCEDURE,shortness,shortness,PROCEDURE,TREATED_BY,","
+PMC3950436_01,obstructive sleep apnea,obstructive sleep apnea,PROCEDURE,visual impairment,visual impairment,PROCEDURE,TREATED_BY,", shortness of breath,"
+PMC3950436_01,obstructive sleep apnea,obstructive sleep apnea,PROCEDURE,dysphagia,dysphagia,PROCEDURE,TREATED_BY,", shortness of visual impairment and"
+PMC3950436_01,shortness,shortness,PROCEDURE,visual impairment,visual impairment,PROCEDURE,TREATED_BY,"of breath,"
+PMC3950436_01,shortness,shortness,PROCEDURE,dysphagia,dysphagia,PROCEDURE,TREATED_BY,"of breath, visual impairment and"
+PMC3950436_01,shortness,shortness,PROCEDURE,gastrostomy,gastrostomy,PROCEDURE,TREATED_BY,"of breath, dysphagia for which"
+PMC3950436_01,visual impairment,visual impairment,PROCEDURE,gastrostomy,gastrostomy,PROCEDURE,TREATED_BY,and dysphagia for which
+PMC3950436_01,dysphagia,dysphagia,PROCEDURE,gastrostomy,gastrostomy,PROCEDURE,TREATED_BY,for which
+PMC3950436_01,the patient,The patient,PATIENT,a recurrence,a recurrence,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC3950436_01,the patient,The patient,PATIENT,any trial,any trial,PROCEDURE,UNDERWENT_PROCEDURE,absolutely refused
+PMC3950436_01,the patient,The patient,PATIENT,an intravenous (iv) cannula,an intravenous (IV) cannula,PROCEDURE,UNDERWENT_PROCEDURE,absolutely refused any trial to insert
+PMC3950436_01,any trial,any trial,PROCEDURE,an intravenous (iv) cannula,an intravenous (IV) cannula,PROCEDURE,TREATED_BY,to insert
+PMC3950436_01,an intravenous (iv) cannula,an intravenous (IV) cannula,PROCEDURE,a low threshold,a low threshold,SYMPTOM,SUPPORTS,as she had
+PMC3950436_01,she,she,PATIENT,a low threshold,a low threshold,SYMPTOM,HAS_SYMPTOM,had
+PMC3950436_01,she,she,PATIENT,her veins,her veins,PROCEDURE,UNDERWENT_PROCEDURE,"had a low on examination,"
+PMC3950436_01,a low threshold,a low threshold,SYMPTOM,her veins,her veins,PROCEDURE,TREATED_BY,"for pain and on examination,"
+PMC3950436_01,she,she,PATIENT,her daughter,her daughter,PROCEDURE,UNDERWENT_PROCEDURE,reported that
+PMC3950436_01,she,she,PATIENT,iv cannulation,IV cannulation,PROCEDURE,UNDERWENT_PROCEDURE,reported that her is absolutely refusing
+PMC3950436_01,she,she,PATIENT,she,she,PATIENT,HAS_SYMPTOM,reported that her IV cannulation and
+PMC3950436_01,her daughter,her daughter,PROCEDURE,iv cannulation,IV cannulation,PROCEDURE,TREATED_BY,is absolutely refusing
+PMC3950436_01,she,she,PATIENT,her fear,her fear,PATIENT,HAS_SYMPTOM,expressed
+PMC3950436_01,consent,Consent,PROCEDURE,a photo,a photo,PROCEDURE,TREATED_BY,was taken from patient to take
+PMC3950436_01,2 h,2 h,PROCEDURE,sedation,sedation,PROCEDURE,TREATED_BY,"before surgery,"
+PMC3950436_01,sedation,sedation,PROCEDURE,(bp,(BP,PROCEDURE,TREATED_BY,was initiated under non-invasive blood pressure
+PMC3950436_01,(bp,(BP,PROCEDURE,111/74 mmhg,111/74 mmHg,VALUE,HAS_VALUE,)
+PMC3950436_01,(bp,(BP,PROCEDURE,heart rate (hr) 92/min,heart rate (HR) 92/min,FINDING,SUPPORTS,") 111/74 mmHg,"
+PMC3950436_01,heart rate (hr) 92/min,heart rate (HR) 92/min,FINDING,(rr,(RR,PROCEDURE,TREATED_BY,", oxygen hemoglobin and respiratory rate"
+PMC3950436_01,oxygen hemoglobin saturation,oxygen hemoglobin saturation,FINDING,(rr,(RR,PROCEDURE,TREATED_BY,98% and respiratory rate
+PMC3950436_01,ketamine,Ketamine,PROCEDURE,tekam,Tekam,PROCEDURE,TREATED_BY,(
+PMC3950436_01,ketamine,Ketamine,PROCEDURE,hikma,Hikma,PROCEDURE,TREATED_BY,"(Tekam,"
+PMC3950436_01,ketamine,Ketamine,PROCEDURE,jordan,Jordan,PROCEDURE,TREATED_BY,"(Tekam, Hikma,"
+PMC3950436_01,tekam,Tekam,PROCEDURE,hikma,Hikma,PROCEDURE,TREATED_BY,","
+PMC3950436_01,tekam,Tekam,PROCEDURE,jordan,Jordan,PROCEDURE,TREATED_BY,", Hikma,"
+PMC3950436_01,hikma,Hikma,PROCEDURE,jordan,Jordan,PROCEDURE,TREATED_BY,","
+PMC3950436_01,hikma,Hikma,PROCEDURE,(3 mg/kg,(3 mg/kg,VALUE,HAS_VALUE,", Jordan) of 120 mg"
+PMC3950436_01,jordan,Jordan,PROCEDURE,(3 mg/kg,(3 mg/kg,VALUE,HAS_VALUE,) with a of 120 mg
+PMC3950436_01,emla,EMLA,PROCEDURE,"astra pharma, inc.","Astra Pharma, Inc.",PROCEDURE,TREATED_BY,5 g cream 5% (
+PMC3950436_01,"astra pharma, inc.","Astra Pharma, Inc.",PROCEDURE,mississauga,Mississauga,PROCEDURE,TREATED_BY,","
+PMC3950436_01,"astra pharma, inc.","Astra Pharma, Inc.",PROCEDURE,ontario,Ontario,PROCEDURE,TREATED_BY,", Mississauga,"
+PMC3950436_01,"astra pharma, inc.","Astra Pharma, Inc.",PROCEDURE,canada,Canada,PROCEDURE,TREATED_BY,", Mississauga, Ontario,"
+PMC3950436_01,mississauga,Mississauga,PROCEDURE,ontario,Ontario,PROCEDURE,TREATED_BY,","
+PMC3950436_01,mississauga,Mississauga,PROCEDURE,canada,Canada,PROCEDURE,TREATED_BY,", Ontario,"
+PMC3950436_01,ontario,Ontario,PROCEDURE,canada,Canada,PROCEDURE,TREATED_BY,","
+PMC3950436_01,3m health-care,3M Health-Care,PROCEDURE,usa,USA,PROCEDURE,TREATED_BY,","
+PMC3950436_01,non-invasive monitoring,Non-invasive monitoring,PROCEDURE,pulse oximetry,pulse oximetry,PROCEDURE,TREATED_BY,"was applied for , electrocardiogram,"
+PMC3950436_01,5 ml lidocaine,5 ml lidocaine,VALUE,"adrenaline 1/200,000","adrenaline 1/200,000",VALUE,HAS_VALUE,1% +
+PMC3950436_01,the mother,The mother,FINDING,her daughter,her daughter,PROCEDURE,TREATED_BY,informed the team that
+PMC3950436_01,the team,the team,FINDING,her daughter,her daughter,PROCEDURE,TREATED_BY,that

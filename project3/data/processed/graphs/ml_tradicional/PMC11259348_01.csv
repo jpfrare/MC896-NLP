@@ -1,0 +1,10 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC11259348_01,a child,A child,PROCEDURE,dark color urine,dark color urine,PROCEDURE,TREATED_BY,"admitted with fever stools, and"
+PMC11259348_01,", loose stools",", loose stools",SYMPTOM,dark color urine,dark color urine,PROCEDURE,TREATED_BY,", and"
+PMC11259348_01,dark color urine,dark color urine,PROCEDURE,positive donath-landsteiner test,positive Donath-Landsteiner test,PROCEDURE,TREATED_BY,was diagnosed with PCH after having
+PMC11259348_01,hemoglobin level,hemoglobin level,FINDING,three blood units,three blood units,PROCEDURE,TREATED_BY,"was 4 g/dL,"
+PMC11259348_01,her blood group,Her blood group,PROCEDURE,antibody,antibody,FINDING,SUPPORTS,was A Rh D-positive and
+PMC11259348_01,her blood group,Her blood group,PROCEDURE,screening,screening,PROCEDURE,TREATED_BY,was A Rh D-positive and antibody
+PMC11259348_01,antibody,antibody,FINDING,screening,screening,PROCEDURE,TREATED_BY,
+PMC11259348_01,the patient,The patient,PATIENT,a blood warmer,a blood warmer,PROCEDURE,UNDERWENT_PROCEDURE,was transfused with three occasions using
+PMC11259348_01,she,she,PATIENT,episodes,episodes,PROCEDURE,UNDERWENT_PROCEDURE,developed

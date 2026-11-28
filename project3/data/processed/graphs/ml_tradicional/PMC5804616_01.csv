@@ -1,0 +1,54 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC5804616_01,clip plication,clip plication,PROCEDURE,the fistulae,the fistulae,FINDING,SUPPORTS,was unsuccessful and
+PMC5804616_01,the patient,The patient,PATIENT,a past history,a past history,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC5804616_01,preoperative arterial blood gas analysis,Preoperative arterial blood gas analysis,PROCEDURE,a partial oxygen tension,a partial oxygen tension,PROCEDURE,TREATED_BY,showed
+PMC5804616_01,preoperative arterial blood gas analysis,Preoperative arterial blood gas analysis,PROCEDURE,(pao2,(PaO2,PROCEDURE,TREATED_BY,showed a partial oxygen tension
+PMC5804616_01,a partial oxygen tension,a partial oxygen tension,PROCEDURE,(pao2,(PaO2,PROCEDURE,TREATED_BY,
+PMC5804616_01,a partial oxygen tension,a partial oxygen tension,PROCEDURE,partial carbon dioxide tension,partial carbon dioxide tension,PROCEDURE,TREATED_BY,"(PaO2) 80.5 mmHg,"
+PMC5804616_01,(pao2,(PaO2,PROCEDURE,partial carbon dioxide tension,partial carbon dioxide tension,PROCEDURE,TREATED_BY,") of 80.5 mmHg,"
+PMC5804616_01,(pao2,(PaO2,PROCEDURE,(paco2,(PaCO2,PROCEDURE,TREATED_BY,) of 80.5 carbon dioxide tension
+PMC5804616_01,partial carbon dioxide tension,partial carbon dioxide tension,PROCEDURE,(paco2,(PaCO2,PROCEDURE,TREATED_BY,
+PMC5804616_01,preoperative computed tomography,Preoperative computed tomography,PROCEDURE,two esophagobronchial fistulae,two esophagobronchial fistulae,VALUE,HAS_VALUE,showed
+PMC5804616_01,the patient,the patient,PATIENT,the operating room,the operating room,FINDING,HAS_SYMPTOM,entered
+PMC5804616_01,the patient,the patient,PATIENT,an epidural catheter,an epidural catheter,PROCEDURE,UNDERWENT_PROCEDURE,"entered the operating room,"
+PMC5804616_01,the operating room,the operating room,FINDING,an epidural catheter,an epidural catheter,PROCEDURE,TREATED_BY,","
+PMC5804616_01,bronchoscopy,bronchoscopy,PROCEDURE,35 mg,35 mg,VALUE,HAS_VALUE,after intravenously administering
+PMC5804616_01,tracheal intubation,Tracheal intubation,PROCEDURE,a long spiral tube,a long spiral tube,PROCEDURE,TREATED_BY,was performed nasally bronchoscopic guidance using
+PMC5804616_01,a long spiral tube,a long spiral tube,PROCEDURE,400 mm length,400 mm length,VALUE,HAS_VALUE,"with a short internal diameter,"
+PMC5804616_01,400 mm length,400 mm length,VALUE,japan,Japan,PROCEDURE,TREATED_BY,"; Phycon, Tokyo,"
+PMC5804616_01,cardiac surgeons,Cardiac surgeons,PROCEDURE,a veno-venous extracorporeal membrane oxygenator,a veno-venous extracorporeal membrane oxygenator,PROCEDURE,TREATED_BY,were ready to apply
+PMC5804616_01,tidal volume,Tidal volume,PROCEDURE,respiratory rate,respiratory rate,FINDING,SUPPORTS,and
+PMC5804616_01,tidal volume,Tidal volume,PROCEDURE,10-20 breaths,10-20 breaths,VALUE,HAS_VALUE,and respiratory rate 400 ml and
+PMC5804616_01,respiratory rate,respiratory rate,FINDING,10-20 breaths,10-20 breaths,VALUE,HAS_VALUE,were around 250 400 ml and
+PMC5804616_01,the abdominal incision,the abdominal incision,SYMPTOM,6 ml,6 ml,VALUE,HAS_VALUE,"was made,"
+PMC5804616_01,arterial blood gas analysis,Arterial blood gas analysis,PROCEDURE,a pao2,a PaO2,PROCEDURE,TREATED_BY,showed
+PMC5804616_01,arterial blood gas analysis,Arterial blood gas analysis,PROCEDURE,a paco2,a PaCO2,PROCEDURE,TREATED_BY,"showed a PaO2 252.4 mmHg,"
+PMC5804616_01,a pao2,a PaO2,PROCEDURE,a paco2,a PaCO2,PROCEDURE,TREATED_BY,"of 252.4 mmHg,"
+PMC5804616_01,a paco2,a PaCO2,PROCEDURE,a ph,a pH,PROCEDURE,TREATED_BY,"of 36.9 mmHg, and"
+PMC5804616_01,a ph,a pH,PROCEDURE,(fio2,(FiO2,PROCEDURE,TREATED_BY,of 7.424 with fraction of oxygen
+PMC5804616_01,bronchofiberscopic examination,Bronchofiberscopic examination,PROCEDURE,obstruction,obstruction,DIAGNOSIS,SUPPORTS,showed
+PMC5804616_01,this secretion,This secretion,PROCEDURE,fio2,FiO2,PROCEDURE,TREATED_BY,"was suctioned, and"
+PMC5804616_01,fio2,FiO2,PROCEDURE,pressure support level,pressure support level,FINDING,SUPPORTS,"was increased to 0.6, and"
+PMC5804616_01,oxygenation,oxygenation,PROCEDURE,blood gas analysis,blood gas analysis,PROCEDURE,TREATED_BY,only improved partially and arterial
+PMC5804616_01,oxygenation,oxygenation,PROCEDURE,a pao2,a PaO2,PROCEDURE,TREATED_BY,only improved partially gas analysis showed
+PMC5804616_01,blood gas analysis,blood gas analysis,PROCEDURE,a pao2,a PaO2,PROCEDURE,TREATED_BY,showed
+PMC5804616_01,after a chest drainage tube,After a chest drainage tube,PROCEDURE,spo2,SpO2,PROCEDURE,TREATED_BY,"was inserted, , and then"
+PMC5804616_01,spo2,SpO2,PROCEDURE,(99%,(99%,PROCEDURE,TREATED_BY,returned to the baseline
+PMC5804616_01,the postoperative course,The postoperative course,FINDING,650 ml,650 ml,VALUE,HAS_VALUE,"was mostly uneventful, except that"
+PMC5804616_01,our management plan,Our management plan,PROCEDURE,combination,combination,PROCEDURE,TREATED_BY,", comprising"
+PMC5804616_01,the first case report,the first case report,FINDING,an adverse event,an adverse event,PROCEDURE,TREATED_BY,to describe
+PMC5804616_01,the first case report,the first case report,FINDING,spontaneous respiration,spontaneous respiration,PROCEDURE,TREATED_BY,to describe an associated with maintaining
+PMC5804616_01,an adverse event,an adverse event,PROCEDURE,spontaneous respiration,spontaneous respiration,PROCEDURE,TREATED_BY,associated with maintaining
+PMC5804616_01,a tube cuff,a tube cuff,PROCEDURE,the fistula,the fistula,FINDING,SUPPORTS,can easily block
+PMC5804616_01,one-lung ventilation,one-lung ventilation,VALUE,independent ventilation,independent ventilation,PROCEDURE,TREATED_BY,"with a small tracheal tube,"
+PMC5804616_01,a veno-venous extracorporeal membrane oxygenator,A veno-venous extracorporeal membrane oxygenator,PROCEDURE,oxygenation,oxygenation,PROCEDURE,TREATED_BY,can also be used to improve
+PMC5804616_01,the exact mechanisms,the exact mechanisms,FINDING,that,that,PROCEDURE,TREATED_BY,underlying the pneumothorax
+PMC5804616_01,the pneumothorax,the pneumothorax,FINDING,that,that,PROCEDURE,TREATED_BY,
+PMC5804616_01,the parietal pleura,the parietal pleura,FINDING,surgical manipulations,surgical manipulations,PROCEDURE,TREATED_BY,was injured while
+PMC5804616_01,our university hospital,our university hospital,PROCEDURE,48 cases,48 cases,PROCEDURE,TREATED_BY,had treated
+PMC5804616_01,(2.1%,(2.1%,PROCEDURE,(personal communication,(personal communication,PROCEDURE,TREATED_BY,)
+PMC5804616_01,(2.1%,(2.1%,PROCEDURE,department,Department,PROCEDURE,TREATED_BY,") (personal Dr. Nakajima,"
+PMC5804616_01,the fact,the fact,FINDING,pneumothorax,pneumothorax,PROCEDURE,TREATED_BY,that
+PMC5804616_01,pneumothorax,pneumothorax,PROCEDURE,spontaneous respiration,spontaneous respiration,PROCEDURE,TREATED_BY,"can occur ( into account,"
+PMC5804616_01,another backup plan,another backup plan,PROCEDURE,spontaneous respiration,spontaneous respiration,PROCEDURE,TREATED_BY,to convert
+PMC5804616_01,one-lung ventilation,one-lung ventilation,VALUE,spontaneous respiration,spontaneous respiration,PROCEDURE,TREATED_BY,rather than

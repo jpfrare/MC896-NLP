@@ -1,0 +1,14 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC9532611_01,the index patient,the index patient,PATIENT,(patient,(patient,PATIENT,HAS_SYMPTOM,
+PMC9532611_01,the index patient,the index patient,PATIENT,who,who,PROCEDURE,UNDERWENT_PROCEDURE,(patient 1 12-year-old female-phenotype patient
+PMC9532611_01,(patient,(patient,PATIENT,who,who,PROCEDURE,UNDERWENT_PROCEDURE,1) was 12-year-old female-phenotype patient
+PMC9532611_01,who,who,PROCEDURE,that,that,PROCEDURE,TREATED_BY,presented with hypokalemic mmol/l) weakness
+PMC9532611_01,that,that,PROCEDURE,(138/94 mmhg,(138/94 mmHg,VALUE,HAS_VALUE,was accompanied by hypertension
+PMC9532611_01,she,She,PATIENT,tanner stage 1 breasts,Tanner stage 1 breasts,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC9532611_01,she,She,PATIENT,pubic hair,pubic hair,PROCEDURE,UNDERWENT_PROCEDURE,"had Tanner stage 1 breasts,"
+PMC9532611_01,tanner stage 1 breasts,Tanner stage 1 breasts,PROCEDURE,pubic hair,pubic hair,PROCEDURE,TREATED_BY,","
+PMC9532611_01,she,She,PATIENT,three younger siblings,three younger siblings,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC9532611_01,patient,patient,PATIENT,children,children,PROCEDURE,UNDERWENT_PROCEDURE,3)
+PMC9532611_01,patient,patient,PATIENT,hypertension,hypertension,DIAGNOSIS,HAS_SYMPTOM,3) children twins and had
+PMC9532611_01,children,children,PROCEDURE,hypertension,hypertension,DIAGNOSIS,SUPPORTS,were twins and had
+PMC9532611_01,the proband,the proband,FINDING,surgery,surgery,PROCEDURE,TREATED_BY,had undergone

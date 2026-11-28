@@ -1,0 +1,201 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC9650410_01,a biotech company,a biotech company,PROCEDURE,that,that,PROCEDURE,TREATED_BY,started by Elizabeth Holmes
+PMC9650410_01,a biotech company,a biotech company,PROCEDURE,a 9-billion-dollar valuation,a 9-billion-dollar valuation,PROCEDURE,TREATED_BY,started by Elizabeth Holmes that hit
+PMC9650410_01,that,that,PROCEDURE,a 9-billion-dollar valuation,a 9-billion-dollar valuation,PROCEDURE,TREATED_BY,hit
+PMC9650410_01,that,that,PROCEDURE,leadership,leadership,PROCEDURE,TREATED_BY,hit a 9-billion-dollar valuation just before
+PMC9650410_01,a 9-billion-dollar valuation,a 9-billion-dollar valuation,PROCEDURE,leadership,leadership,PROCEDURE,TREATED_BY,just before
+PMC9650410_01,the story,The story,FINDING,that,that,PROCEDURE,TREATED_BY,is one
+PMC9650410_01,the story,The story,FINDING,several important lessons,several important lessons,PROCEDURE,TREATED_BY,is one that obviously demonstrates
+PMC9650410_01,that,that,PROCEDURE,several important lessons,several important lessons,PROCEDURE,TREATED_BY,obviously demonstrates
+PMC9650410_01,several important lessons,several important lessons,PROCEDURE,transparency,transparency,PROCEDURE,TREATED_BY,"regarding deception in Silicon Valley,"
+PMC9650410_01,dozens,dozens,PROCEDURE,the most glaring,the most glaring,FINDING,SUPPORTS,"of individual cases could explore,"
+PMC9650410_01,the standards,the standards,FINDING,his untimely death,his untimely death,PROCEDURE,TREATED_BY,"of his practice , he met"
+PMC9650410_01,the reporting,the reporting,FINDING,narrative,narrative,PROCEDURE,TREATED_BY,and
+PMC9650410_01,that,that,PROCEDURE,the company,the company,FINDING,SUPPORTS,ousted
+PMC9650410_01,the idea,The idea,FINDING,elizabeth holmes,Elizabeth Holmes,PROCEDURE,TREATED_BY,"for Theranos began and founder,"
+PMC9650410_01,she,She,PATIENT,the dream,the dream,FINDING,HAS_SYMPTOM,dropped out of Stanford to pursue
+PMC9650410_01,she,She,PATIENT,healthcare,healthcare,PROCEDURE,UNDERWENT_PROCEDURE,dropped out of dream of revolutionizing
+PMC9650410_01,the dream,the dream,FINDING,healthcare,healthcare,PROCEDURE,TREATED_BY,of revolutionizing
+PMC9650410_01,healthcare,healthcare,PROCEDURE,small fingerpricks,small fingerpricks,DIAGNOSIS,SUPPORTS,by using
+PMC9650410_01,healthcare,healthcare,PROCEDURE,hundreds,hundreds,PROCEDURE,TREATED_BY,by using small blood to run
+PMC9650410_01,small fingerpricks,small fingerpricks,DIAGNOSIS,hundreds,hundreds,PROCEDURE,TREATED_BY,of blood to run
+PMC9650410_01,holmes,Holmes,PROCEDURE,nearly 100 million dollars,nearly 100 million dollars,PROCEDURE,TREATED_BY,was able to secure
+PMC9650410_01,nearly 100 million dollars,nearly 100 million dollars,PROCEDURE,an impressive board,an impressive board,PROCEDURE,TREATED_BY,in venture capital and built
+PMC9650410_01,she,She,PATIENT,she,she,PATIENT,HAS_SYMPTOM,was able to do so because
+PMC9650410_01,she,She,PATIENT,an inspiring mission,an inspiring mission,PROCEDURE,UNDERWENT_PROCEDURE,was able to because she presented
+PMC9650410_01,she,she,PATIENT,an inspiring mission,an inspiring mission,PROCEDURE,UNDERWENT_PROCEDURE,presented
+PMC9650410_01,holmes,Holmes,PROCEDURE,theranos,Theranos,PROCEDURE,TREATED_BY,championed
+PMC9650410_01,she,she,PATIENT,our work,Our work,PROCEDURE,UNDERWENT_PROCEDURE,"explained in an Bill Clinton,"
+PMC9650410_01,our work,Our work,PROCEDURE,the access,the access,FINDING,SUPPORTS,is in the belief that
+PMC9650410_01,health data,Health data,PROCEDURE,they,they,PROCEDURE,TREATED_BY,needs to be to people before
+PMC9650410_01,they,they,PROCEDURE,our work,Our work,PROCEDURE,TREATED_BY,get sick. [...]
+PMC9650410_01,every person,every person,PROCEDURE,they,they,PROCEDURE,TREATED_BY,irrespective of their irrespective of where
+PMC9650410_01,they,they,PROCEDURE,the ability,the ability,FINDING,SUPPORTS,"live, can afford"
+PMC9650410_01,they,they,PROCEDURE,a test,a test,PROCEDURE,TREATED_BY,"live, can ability to get"
+PMC9650410_01,the ability,the ability,FINDING,a test,a test,PROCEDURE,TREATED_BY,to get
+PMC9650410_01,theranos,Theranos,PROCEDURE,access,access,PROCEDURE,TREATED_BY,supposedly existed for :to expand
+PMC9650410_01,access,access,PROCEDURE,health care,health care,PROCEDURE,TREATED_BY,to needed
+PMC9650410_01,this purpose,this purpose,PROCEDURE,theranos,Theranos,PROCEDURE,TREATED_BY,"was communicated in and pitches,"
+PMC9650410_01,theranos,Theranos,PROCEDURE,that,that,PROCEDURE,TREATED_BY,was never actually a company
+PMC9650410_01,theranos,Theranos,PROCEDURE,access,access,PROCEDURE,TREATED_BY,was never actually sought to expand
+PMC9650410_01,that,that,PROCEDURE,access,access,PROCEDURE,TREATED_BY,principally sought to expand
+PMC9650410_01,holmes,Holmes,PROCEDURE,a very different mission,a very different mission,PROCEDURE,TREATED_BY,had
+PMC9650410_01,she,She,PATIENT,exponential growth,exponential growth,PROCEDURE,UNDERWENT_PROCEDURE,sought
+PMC9650410_01,she,She,PATIENT,an innovative product,an innovative product,PROCEDURE,UNDERWENT_PROCEDURE,sought exponential growth above actually developing
+PMC9650410_01,exponential growth,exponential growth,PROCEDURE,an innovative product,an innovative product,PROCEDURE,TREATED_BY,over and above actually developing
+PMC9650410_01,exponential growth,exponential growth,PROCEDURE,that,that,PROCEDURE,TREATED_BY,over and above product in biotechnology
+PMC9650410_01,an innovative product,an innovative product,PROCEDURE,that,that,PROCEDURE,TREATED_BY,in biotechnology
+PMC9650410_01,this end,This end,PROCEDURE,a billionaire,a billionaire,PROCEDURE,TREATED_BY,:becoming
+PMC9650410_01,this end,This end,PROCEDURE,the way,the way,FINDING,SUPPORTS,:becoming a billionaire:colored
+PMC9650410_01,this end,This end,PROCEDURE,holmes,Holmes,PROCEDURE,TREATED_BY,:becoming a colored the way
+PMC9650410_01,a billionaire,a billionaire,PROCEDURE,the way,the way,FINDING,SUPPORTS,:colored
+PMC9650410_01,a billionaire,a billionaire,PROCEDURE,holmes,Holmes,PROCEDURE,TREATED_BY,:colored the way
+PMC9650410_01,a billionaire,a billionaire,PROCEDURE,everything,everything,PROCEDURE,TREATED_BY,:colored the led and managed
+PMC9650410_01,the way,the way,FINDING,holmes,Holmes,PROCEDURE,TREATED_BY,
+PMC9650410_01,the way,the way,FINDING,everything,everything,PROCEDURE,TREATED_BY,Holmes led and managed
+PMC9650410_01,holmes,Holmes,PROCEDURE,everything,everything,PROCEDURE,TREATED_BY,led and managed
+PMC9650410_01,they,They,PROCEDURE,guide,guide,PROCEDURE,TREATED_BY,"inform,"
+PMC9650410_01,our actions,our actions,PROCEDURE,the appropriate final ends,the appropriate final ends,FINDING,SUPPORTS,", and they regardless of whether"
+PMC9650410_01,they,they,PROCEDURE,the appropriate final ends,the appropriate final ends,FINDING,SUPPORTS,do so regardless of whether
+PMC9650410_01,holmes,Holmes,PROCEDURE,extraordinary claims,extraordinary claims,PROCEDURE,TREATED_BY,made
+PMC9650410_01,extraordinary claims,extraordinary claims,PROCEDURE,that,that,PROCEDURE,TREATED_BY,about the capabilities of the technology
+PMC9650410_01,she,She,PATIENT,silos,silos,PROCEDURE,UNDERWENT_PROCEDURE,carefully created
+PMC9650410_01,she,She,PATIENT,employees,employees,PROCEDURE,UNDERWENT_PROCEDURE,carefully created silos to ensure that
+PMC9650410_01,she,She,PATIENT,the full scope,the full scope,FINDING,HAS_SYMPTOM,carefully created silos did not understand
+PMC9650410_01,silos,silos,PROCEDURE,employees,employees,PROCEDURE,TREATED_BY,to ensure that
+PMC9650410_01,silos,silos,PROCEDURE,the full scope,the full scope,FINDING,SUPPORTS,to ensure that did not understand
+PMC9650410_01,employees,employees,PROCEDURE,the full scope,the full scope,FINDING,SUPPORTS,did not understand
+PMC9650410_01,she,She,PATIENT,outrageous expectations,outrageous expectations,PROCEDURE,UNDERWENT_PROCEDURE,held
+PMC9650410_01,she,She,PATIENT,departments,departments,PROCEDURE,UNDERWENT_PROCEDURE,"held outrageous expectations , sometimes demanding"
+PMC9650410_01,outrageous expectations,outrageous expectations,PROCEDURE,departments,departments,PROCEDURE,TREATED_BY,"for her workers, sometimes demanding"
+PMC9650410_01,she,She,PATIENT,employees,employees,PROCEDURE,UNDERWENT_PROCEDURE,treated
+PMC9650410_01,she,She,PATIENT,who,who,PROCEDURE,UNDERWENT_PROCEDURE,treated employees as quickly discarding those
+PMC9650410_01,employees,employees,PROCEDURE,who,who,PROCEDURE,TREATED_BY,as disposable linchpins quickly discarding those
+PMC9650410_01,she,she,PATIENT,who,who,PROCEDURE,UNDERWENT_PROCEDURE,would punish those
+PMC9650410_01,she,she,PATIENT,the morality,the morality,FINDING,HAS_SYMPTOM,would punish those who challenged
+PMC9650410_01,who,who,PROCEDURE,the morality,the morality,FINDING,SUPPORTS,challenged
+PMC9650410_01,who,who,PROCEDURE,them,them,PROCEDURE,TREATED_BY,challenged the morality actions by firing
+PMC9650410_01,the morality,the morality,FINDING,them,them,PROCEDURE,TREATED_BY,of her actions by firing
+PMC9650410_01,the morality,the morality,FINDING,them,them,PROCEDURE,TREATED_BY,"of her actions them, demoting"
+PMC9650410_01,them,them,PROCEDURE,them,them,PROCEDURE,TREATED_BY,", demoting"
+PMC9650410_01,them,them,PROCEDURE,them,them,PROCEDURE,TREATED_BY,", demoting them ceasing to give"
+PMC9650410_01,them,them,PROCEDURE,pertinent information,pertinent information,PROCEDURE,TREATED_BY,", demoting them to give them"
+PMC9650410_01,them,them,PROCEDURE,them,them,PROCEDURE,TREATED_BY,", or ceasing to give"
+PMC9650410_01,them,them,PROCEDURE,pertinent information,pertinent information,PROCEDURE,TREATED_BY,", or ceasing to give them"
+PMC9650410_01,them,them,PROCEDURE,pertinent information,pertinent information,PROCEDURE,TREATED_BY,
+PMC9650410_01,them,them,PROCEDURE,her goals,her goals,PROCEDURE,TREATED_BY,pertinent information. laser-focused on achieving
+PMC9650410_01,pertinent information,pertinent information,PROCEDURE,her goals,her goals,PROCEDURE,TREATED_BY,". ""She laser-focused on achieving"
+PMC9650410_01,she,She,PATIENT,her goals,her goals,PROCEDURE,UNDERWENT_PROCEDURE,was so laser-focused on achieving
+PMC9650410_01,she,She,PATIENT,she,she,PATIENT,HAS_SYMPTOM,was so laser-focused her goals that
+PMC9650410_01,holmes,Holmes,PROCEDURE,her billionaire vision,her billionaire vision,PROCEDURE,TREATED_BY,would pursue whatever necessary to make
+PMC9650410_01,holmes's myopic billionaire vision,Holmes's myopic billionaire vision,PROCEDURE,"the two ""core"" practices","the two ""core"" practices",VALUE,HAS_VALUE,effectively marginalized
+PMC9650410_01,"the two ""core"" practices","the two ""core"" practices",VALUE,:biochemistry,:biochemistry,PROCEDURE,TREATED_BY,vital to the of her project
+PMC9650410_01,"the two ""core"" practices","the two ""core"" practices",VALUE,engineering,engineering,PROCEDURE,TREATED_BY,vital to the :biochemistry and
+PMC9650410_01,she,She,PATIENT,excellent scientists,excellent scientists,PROCEDURE,UNDERWENT_PROCEDURE,hired
+PMC9650410_01,she,She,PATIENT,who,who,PROCEDURE,UNDERWENT_PROCEDURE,hired excellent scientists
+PMC9650410_01,excellent scientists,excellent scientists,PROCEDURE,who,who,PROCEDURE,TREATED_BY,
+PMC9650410_01,holmes,Holmes,PROCEDURE,them,them,PROCEDURE,TREATED_BY,did not want
+PMC9650410_01,she,She,PATIENT,technocrats,technocrats,PROCEDURE,UNDERWENT_PROCEDURE,wanted
+PMC9650410_01,she,She,PATIENT,her product,her product,PROCEDURE,UNDERWENT_PROCEDURE,wanted technocrats to create
+PMC9650410_01,technocrats,technocrats,PROCEDURE,her product,her product,PROCEDURE,TREATED_BY,to create
+PMC9650410_01,technocrats,technocrats,PROCEDURE,profitability,profitability,PROCEDURE,TREATED_BY,to create her sake of maximizing
+PMC9650410_01,her product,her product,PROCEDURE,profitability,profitability,PROCEDURE,TREATED_BY,for the sake of maximizing
+PMC9650410_01,holmes,Holmes,PROCEDURE,"""the edison""","""the Edison""",FINDING,SUPPORTS,insisted that
+PMC9650410_01,holmes,Holmes,PROCEDURE,the machine,the machine,FINDING,SUPPORTS,"insisted that ""the Edison"":"
+PMC9650410_01,holmes,Holmes,PROCEDURE,theranos,Theranos,PROCEDURE,TREATED_BY,"insisted that "" the machine that"
+PMC9650410_01,"""the edison""","""the Edison""",FINDING,theranos,Theranos,PROCEDURE,TREATED_BY,:the machine that
+PMC9650410_01,"""the edison""","""the Edison""",FINDING,the blood tests,the blood tests,PROCEDURE,TREATED_BY,:the machine on to conduct
+PMC9650410_01,the machine,the machine,FINDING,theranos,Theranos,PROCEDURE,TREATED_BY,that
+PMC9650410_01,the machine,the machine,FINDING,the blood tests,the blood tests,PROCEDURE,TREATED_BY,that Theranos was on to conduct
+PMC9650410_01,theranos,Theranos,PROCEDURE,the blood tests,the blood tests,PROCEDURE,TREATED_BY,was working on to conduct
+PMC9650410_01,the blood tests,the blood tests,PROCEDURE,only a small droplet,only a small droplet,DIAGNOSIS,SUPPORTS,:had to had to use
+PMC9650410_01,she,She,PATIENT,she,she,PATIENT,HAS_SYMPTOM,was uncompromising in these demands because
+PMC9650410_01,she,She,PATIENT,them,them,PROCEDURE,UNDERWENT_PROCEDURE,was uncompromising in she already promised
+PMC9650410_01,she,she,PATIENT,them,them,PROCEDURE,UNDERWENT_PROCEDURE,already promised
+PMC9650410_01,she,She,PATIENT,they,they,PROCEDURE,UNDERWENT_PROCEDURE,did this without really understanding whether
+PMC9650410_01,she,she,PATIENT,a successful test,a successful test,PROCEDURE,UNDERWENT_PROCEDURE,hoped to yield
+PMC9650410_01,her teams,her teams,PROCEDURE,the desired answers,the desired answers,FINDING,SUPPORTS,did not produce
+PMC9650410_01,she,She,PATIENT,things,things,PROCEDURE,UNDERWENT_PROCEDURE,kept moving
+PMC9650410_01,she,She,PATIENT,clinical trials,clinical trials,PROCEDURE,UNDERWENT_PROCEDURE,kept moving things forward:scheduling
+PMC9650410_01,things,things,PROCEDURE,clinical trials,clinical trials,PROCEDURE,TREATED_BY,forward:scheduling
+PMC9650410_01,clinical trials,clinical trials,PROCEDURE,the technology,the technology,FINDING,SUPPORTS,and seeking partnerships stores:though
+PMC9650410_01,holmes,Holmes,PROCEDURE,not excellent science,not excellent science,PROCEDURE,TREATED_BY,"settled for the the lab,"
+PMC9650410_01,that,that,PROCEDURE,ian gibbons,Ian Gibbons,PROCEDURE,TREATED_BY,
+PMC9650410_01,carreyrou,Carreyrou,PROCEDURE,an exceptional character sketch,an exceptional character sketch,PROCEDURE,TREATED_BY,develops
+PMC9650410_01,an exceptional character sketch,an exceptional character sketch,PROCEDURE,gibbons,Gibbons,PROCEDURE,TREATED_BY,"of Gibbons during , explaining that"
+PMC9650410_01,little lectures,little lectures,PROCEDURE,the rest,the rest,FINDING,SUPPORTS,to educate
+PMC9650410_01,gibbons,Gibbons,PROCEDURE,high standards,high standards,FINDING,SUPPORTS,had
+PMC9650410_01,concessions,concessions,PROCEDURE,corners,corners,PROCEDURE,TREATED_BY,or cutting
+PMC9650410_01,concessions,concessions,PROCEDURE,that,that,PROCEDURE,TREATED_BY,or cutting corners
+PMC9650410_01,concessions,concessions,PROCEDURE,the veracity,the veracity,FINDING,SUPPORTS,or cutting corners would somehow endanger
+PMC9650410_01,corners,corners,PROCEDURE,that,that,PROCEDURE,TREATED_BY,
+PMC9650410_01,corners,corners,PROCEDURE,the veracity,the veracity,FINDING,SUPPORTS,that would somehow endanger
+PMC9650410_01,that,that,PROCEDURE,the veracity,the veracity,FINDING,SUPPORTS,would somehow endanger
+PMC9650410_01,gibbons,Gibbons,PROCEDURE,who,who,PROCEDURE,TREATED_BY,"was, in , a chemist"
+PMC9650410_01,gibbons,Gibbons,PROCEDURE,excellence,excellence,PROCEDURE,TREATED_BY,"was, in chemist who pursued"
+PMC9650410_01,who,who,PROCEDURE,excellence,excellence,PROCEDURE,TREATED_BY,pursued
+PMC9650410_01,she,she,PATIENT,the secrecy,the secrecy,FINDING,HAS_SYMPTOM,"created,"
+PMC9650410_01,she,she,PATIENT,the exaggerations,the exaggerations,FINDING,HAS_SYMPTOM,"created, the secrecy, and"
+PMC9650410_01,frustration,frustration,PROCEDURE,theranos,Theranos,PROCEDURE,TREATED_BY,to a co-worker when
+PMC9650410_01,frustration,frustration,PROCEDURE,a partnership,a partnership,PROCEDURE,TREATED_BY,to a co-worker forward with pursuing
+PMC9650410_01,gibbons's willingness,Gibbons's willingness,PROCEDURE,the truth,the truth,FINDING,SUPPORTS,to vocalize
+PMC9650410_01,gibbons's willingness,Gibbons's willingness,PROCEDURE,the secrecy holmes,the secrecy Holmes,FINDING,SUPPORTS,to vocalize the the science threatened
+PMC9650410_01,she,She,PATIENT,his expert opinion,his expert opinion,PROCEDURE,UNDERWENT_PROCEDURE,did not want
+PMC9650410_01,she,She,PATIENT,his job,his job,PROCEDURE,UNDERWENT_PROCEDURE,"did not want , even though"
+PMC9650410_01,his expert opinion,his expert opinion,PROCEDURE,his job,his job,PROCEDURE,TREATED_BY,", even though"
+PMC9650410_01,his job,his job,PROCEDURE,his expert opinion,his expert opinion,PROCEDURE,TREATED_BY,was to do :to provide
+PMC9650410_01,holmes,Holmes,PROCEDURE,gibbons,Gibbons,PROCEDURE,TREATED_BY,caught wind that
+PMC9650410_01,holmes,Holmes,PROCEDURE,these realities,these realities,PROCEDURE,TREATED_BY,caught wind that Gibbons was discussing
+PMC9650410_01,gibbons,Gibbons,PROCEDURE,these realities,these realities,PROCEDURE,TREATED_BY,was discussing
+PMC9650410_01,she,she,PATIENT,him,him,PATIENT,HAS_SYMPTOM,attempted to fire
+PMC9650410_01,his expertise,his expertise,PROCEDURE,another role,another role,PROCEDURE,TREATED_BY,"proved invaluable, he was offered"
+PMC9650410_01,the demotion,the demotion,FINDING,what,what,PROCEDURE,TREATED_BY,", hoping he could continue doing"
+PMC9650410_01,another job,another job,PROCEDURE,theranos,Theranos,PROCEDURE,TREATED_BY,as a chemist if he left
+PMC9650410_01,another job,another job,PROCEDURE,(p.,(p.,PROCEDURE,TREATED_BY,as a chemist he left Theranos
+PMC9650410_01,theranos,Theranos,PROCEDURE,(p.,(p.,PROCEDURE,TREATED_BY,
+PMC9650410_01,two choices,two choices,VALUE,himself,himself,PROCEDURE,TREATED_BY,: lie and perjure
+PMC9650410_01,an nda,an NDA,PROCEDURE,holmes's wrath,Holmes's wrath,PROCEDURE,TREATED_BY,with Theranos and face
+PMC9650410_01,theranos attorneys,Theranos attorneys,PROCEDURE,the deposition,the deposition,FINDING,SUPPORTS,kept pressuring him to push back
+PMC9650410_01,him,him,PATIENT,the deposition,the deposition,FINDING,HAS_SYMPTOM,"to lie, to push back"
+PMC9650410_01,the deposition,the deposition,FINDING,his cancer,his cancer,PROCEDURE,TREATED_BY,", to use"
+PMC9650410_01,the deposition,the deposition,FINDING,court,court,PROCEDURE,TREATED_BY,", to use excuse to evade"
+PMC9650410_01,his cancer,his cancer,PROCEDURE,court,court,PROCEDURE,TREATED_BY,as an excuse to evade
+PMC9650410_01,gibbons,Gibbons,PROCEDURE,his own life,his own life,PROCEDURE,TREATED_BY,tragically took
+PMC9650410_01,that,that,PROCEDURE,they,they,PROCEDURE,TREATED_BY,
+PMC9650410_01,her remorse,her remorse,PROCEDURE,holmes,Holmes,PROCEDURE,TREATED_BY,"to his wife,"
+PMC9650410_01,her remorse,her remorse,PROCEDURE,gibbons's laptop and corporate documents,Gibbons's laptop and corporate documents,DIAGNOSIS,SUPPORTS,to his wife told her that
+PMC9650410_01,holmes,Holmes,PROCEDURE,gibbons's laptop and corporate documents,Gibbons's laptop and corporate documents,DIAGNOSIS,SUPPORTS,told her that
+PMC9650410_01,her,her,PATIENT,gibbons's laptop and corporate documents,Gibbons's laptop and corporate documents,DIAGNOSIS,HAS_SYMPTOM,that
+PMC9650410_01,gibbons's laptop and corporate documents,Gibbons's laptop and corporate documents,DIAGNOSIS,them,them,PROCEDURE,TREATED_BY,belonged to Theranos needed to return
+PMC9650410_01,she,she,PATIENT,them,them,PROCEDURE,UNDERWENT_PROCEDURE,needed to return
+PMC9650410_01,holmes,Holmes,PROCEDURE,a billion-dollar valuation,a billion-dollar valuation,PROCEDURE,TREATED_BY,vigorously pursued
+PMC9650410_01,she,She,PATIENT,particularly excellent scientists,particularly excellent scientists,PROCEDURE,UNDERWENT_PROCEDURE,hired
+PMC9650410_01,she,She,PATIENT,they,they,PROCEDURE,UNDERWENT_PROCEDURE,hired particularly excellent and demanded that
+PMC9650410_01,she,She,PATIENT,their commitment,their commitment,PROCEDURE,UNDERWENT_PROCEDURE,hired particularly excellent that they sacrifice
+PMC9650410_01,particularly excellent scientists,particularly excellent scientists,PROCEDURE,they,they,PROCEDURE,TREATED_BY,and demanded that
+PMC9650410_01,particularly excellent scientists,particularly excellent scientists,PROCEDURE,their commitment,their commitment,PROCEDURE,TREATED_BY,and demanded that they sacrifice
+PMC9650410_01,they,they,PROCEDURE,their commitment,their commitment,PROCEDURE,TREATED_BY,sacrifice
+PMC9650410_01,chemists,Chemists,PROCEDURE,the standards,the standards,FINDING,SUPPORTS,and engineers at expected to betray
+PMC9650410_01,engineers,engineers,PROCEDURE,the standards,the standards,FINDING,SUPPORTS,at Theranos were expected to betray
+PMC9650410_01,gibbons,Gibbons,PROCEDURE,the stress,the stress,FINDING,SUPPORTS,"was forced into protest, enduring"
+PMC9650410_01,a particular sort,a particular sort,PROCEDURE,someone,someone,PROCEDURE,TREATED_BY,of pain when
+PMC9650410_01,a particular sort,a particular sort,PROCEDURE,a practitioner,a practitioner,PROCEDURE,TREATED_BY,of pain when like Gibbons:
+PMC9650410_01,someone,someone,PROCEDURE,a practitioner,a practitioner,PROCEDURE,TREATED_BY,like Gibbons:
+PMC9650410_01,the conclusion,the conclusion,FINDING,such circumstances,such circumstances,PROCEDURE,TREATED_BY,that
+PMC9650410_01,such circumstances,such circumstances,PROCEDURE,the example,the example,FINDING,SUPPORTS,are rare:to hold up
+PMC9650410_01,more lawyers,more lawyers,PROCEDURE,the opportunity,the opportunity,FINDING,SUPPORTS,being thwarted
+PMC9650410_01,more lawyers,more lawyers,PROCEDURE,doctors,doctors,PROCEDURE,TREATED_BY,"being thwarted the for justice,"
+PMC9650410_01,the opportunity,the opportunity,FINDING,doctors,doctors,PROCEDURE,TREATED_BY,"to work for justice,"
+PMC9650410_01,doctors,doctors,PROCEDURE,the opportunity,the opportunity,FINDING,SUPPORTS,being thwarted
+PMC9650410_01,doctors,doctors,PROCEDURE,chemists,chemists,PROCEDURE,TREATED_BY,"being thwarted the health, and"
+PMC9650410_01,the opportunity,the opportunity,FINDING,chemists,chemists,PROCEDURE,TREATED_BY,"to work for health, and"
+PMC9650410_01,chemists,chemists,PROCEDURE,the opportunity,the opportunity,FINDING,SUPPORTS,being thwarted
+PMC9650410_01,chemists,chemists,PROCEDURE,the standards,the standards,FINDING,SUPPORTS,being thwarted the opportunity to uphold
+PMC9650410_01,holmes's persona,Holmes's persona,PROCEDURE,the structure,the structure,FINDING,SUPPORTS,and
+PMC9650410_01,she,She,PATIENT,silicon valley,Silicon Valley,PROCEDURE,UNDERWENT_PROCEDURE,captivated
+PMC9650410_01,she,She,PATIENT,she,she,PATIENT,HAS_SYMPTOM,captivated Silicon Valley because
+PMC9650410_01,the secrecy and results-driven demands,The secrecy and results-driven demands,DIAGNOSIS,that,that,PROCEDURE,TREATED_BY,
+PMC9650410_01,the secrecy and results-driven demands,The secrecy and results-driven demands,DIAGNOSIS,the theranos culture,the Theranos culture,PROCEDURE,TREATED_BY,that characterized
+PMC9650410_01,that,that,PROCEDURE,the theranos culture,the Theranos culture,PROCEDURE,TREATED_BY,characterized
+PMC9650410_01,the theranos culture,the Theranos culture,PROCEDURE,they,they,PROCEDURE,TREATED_BY,were easily dismissed of how closely
+PMC9650410_01,they,they,PROCEDURE,the norm,the norm,FINDING,SUPPORTS,mirrored

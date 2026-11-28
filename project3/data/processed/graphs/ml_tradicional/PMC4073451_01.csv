@@ -1,0 +1,24 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC4073451_01,a multilocular radiolucent lesion,a multilocular radiolucent lesion,FINDING,that,that,PROCEDURE,TREATED_BY,involving body and of right mandible
+PMC4073451_01,that,that,PROCEDURE,[figure 1a,[Figure 1a,PROCEDURE,TREATED_BY,"was discovered, in orthodontic documentation"
+PMC4073451_01,the extraoral view,The extraoral view,FINDING,the intraoral examination,the intraoral examination,PROCEDURE,TREATED_BY,showed slight swelling right mandible and
+PMC4073451_01,slight swelling,slight swelling,SYMPTOM,the intraoral examination,the intraoral examination,PROCEDURE,TREATED_BY,in region of right mandible and
+PMC4073451_01,computerized tomography,computerized tomography,PROCEDURE,(ct,(CT,PROCEDURE,TREATED_BY,
+PMC4073451_01,the views,the views,FINDING,that,that,PROCEDURE,TREATED_BY,showed hypodense expansive lingual cortical expansion
+PMC4073451_01,hypodense expansive lesion,hypodense expansive lesion,FINDING,that,that,PROCEDURE,TREATED_BY,with buccal and lingual cortical expansion
+PMC4073451_01,that,that,PROCEDURE,the mandibular canal,the mandibular canal,FINDING,SUPPORTS,pushed
+PMC4073451_01,incisional biopsy,Incisional biopsy,PROCEDURE,a cystic lesion,a cystic lesion,FINDING,SUPPORTS,was performed under local anesthesia revealing
+PMC4073451_01,the histological examination,The histological examination,PROCEDURE,a keratocystic odontogenic tumor,a keratocystic odontogenic tumor,FINDING,SUPPORTS,of the specimen diagnosed
+PMC4073451_01,an oblique mandibular radiograph,an oblique mandibular radiograph,PROCEDURE,a small radiolucent lesion,a small radiolucent lesion,FINDING,SUPPORTS,"was done, revealing"
+PMC4073451_01,a ct scan,A CT scan,PROCEDURE,a hypodense lesion,a hypodense lesion,FINDING,SUPPORTS,was done and it revealed
+PMC4073451_01,a ct scan,A CT scan,PROCEDURE,that,that,PROCEDURE,TREATED_BY,was done and a hypodense lesion
+PMC4073451_01,a ct scan,A CT scan,PROCEDURE,the expansion,the expansion,FINDING,SUPPORTS,was done and lesion that caused
+PMC4073451_01,a hypodense lesion,a hypodense lesion,FINDING,that,that,PROCEDURE,TREATED_BY,
+PMC4073451_01,a hypodense lesion,a hypodense lesion,FINDING,bone repair,bone repair,PROCEDURE,TREATED_BY,that caused the cortical bone suggesting
+PMC4073451_01,that,that,PROCEDURE,the expansion,the expansion,FINDING,SUPPORTS,caused
+PMC4073451_01,that,that,PROCEDURE,bone repair,bone repair,PROCEDURE,TREATED_BY,caused the expansion cortical bone suggesting
+PMC4073451_01,the expansion,the expansion,FINDING,bone repair,bone repair,PROCEDURE,TREATED_BY,of cortical bone suggesting
+PMC4073451_01,a multislice ct scan,a multislice CT scan,PROCEDURE,an ascendant bifurcation,an ascendant bifurcation,PROCEDURE,TREATED_BY,was performed which revealed
+PMC4073451_01,the bone repair,the bone repair,FINDING,sclerotic margins,sclerotic margins,PROCEDURE,TREATED_BY,", simulating"
+PMC4073451_01,the bone repair,the bone repair,FINDING,[figure,[Figure,PROCEDURE,TREATED_BY,", simulating sclerotic a possible recurrence"
+PMC4073451_01,sclerotic margins,sclerotic margins,PROCEDURE,[figure,[Figure,PROCEDURE,TREATED_BY,of a possible recurrence

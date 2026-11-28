@@ -1,0 +1,15 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC11259348_02,transfusion reaction investigations,Transfusion reaction investigations,PROCEDURE,the presence,the presence,FINDING,SUPPORTS,excluded
+PMC11259348_02,p antigen-negative red cell transfusion,P antigen-negative red cell transfusion,FINDING,such situations,such situations,PROCEDURE,TREATED_BY,is an option for
+PMC11259348_02,p antigen-negative red cell transfusion,P antigen-negative red cell transfusion,FINDING,further hemolysis,further hemolysis,PROCEDURE,TREATED_BY,is an option situations to avoid
+PMC11259348_02,such situations,such situations,PROCEDURE,further hemolysis,further hemolysis,PROCEDURE,TREATED_BY,to avoid
+PMC11259348_02,supernatant,supernatant,PROCEDURE,p-positive red cells,P-positive red cells,FINDING,SUPPORTS,of the tubes containing
+PMC11259348_02,the tubes,the tubes,PROCEDURE,p-negative red cells,P-negative red cells,FINDING,SUPPORTS,without a color need to carry
+PMC11259348_02,p-negative red cells,P-negative red cells,FINDING,only test control,only test control,PROCEDURE,TREATED_BY,"were not available,"
+PMC11259348_02,p-positive red cells,P-positive red cells,FINDING,three randomly selected group-specific blood units,three randomly selected group-specific blood units,PROCEDURE,TREATED_BY,can be prepared by pooling
+PMC11259348_02,group,Group,PROCEDURE,50% red cell suspensions,50% red cell suspensions,FINDING,SUPPORTS,"A-positive ten blood selected, and"
+PMC11259348_02,ten clean test tubes,Ten clean test tubes,PROCEDURE,(t1-t10) one volume,(T1-T10) One volume,PROCEDURE,TREATED_BY,were taken and labeled
+PMC11259348_02,three group a blood units,three group A blood units,PROCEDURE,tubes,tubes,PROCEDURE,TREATED_BY,T1-T10 and control
+PMC11259348_02,all tubes,all tubes,PROCEDURE,the supernatants,the supernatants,FINDING,SUPPORTS,"were centrifuged under s, and"
+PMC11259348_02,supernatant,Supernatant,PROCEDURE,color change,color change,PROCEDURE,TREATED_BY,of the tenth did not show
+PMC11259348_02,color change,color change,PROCEDURE,the negativity,the negativity,FINDING,SUPPORTS,"compared to the serum, indicating"
