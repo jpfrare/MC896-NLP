@@ -24,16 +24,3 @@ Instale as dependências (incluindo `streamlit` listado em `requirements.txt`):
 uv pip install -r requirements.txt
 streamlit run src/app/app.py
 ```
-
-## Executando os Testes Unitários
-
-```bash
-python3 -m unittest src/app/test_app.py -v
-```
-
-## Adaptando ao Formato Final do Grupo
-
-Quando o grupo definir o formato final dos arquivos ou os atributos extras do grafo:
-1. Abra `src/app/loader.py`.
-2. Adicione ou ajuste uma função leitora (~20 linhas) que mapeie os nós e arestas para `KGNode(id, type, text, attrs)` e `KGEdge(source, target, relation, attrs)`.
-3. Nada em `simulator.py`, `viz.py`, `llm_agent.py` ou `app.py` precisa ser alterado.
