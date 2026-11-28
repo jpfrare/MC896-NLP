@@ -20,21 +20,27 @@ except ImportError:
 NODE_COLORS: dict[str, str] = {
     "PATIENT": "#2563eb",
     "SYMPTOM": "#d97706",
+    "HISTORY": "#f97316",
     "PROCEDURE": "#7c3aed",
     "FINDING": "#059669",
     "VALUE": "#0891b2",
     "DIAGNOSIS": "#dc2626",
     "MEDICATION": "#db2777",
+    "TREATMENT": "#e11d48",
+    "CONTEXT": "#64748b",
 }
 
 _LAYER_ORDER: dict[str, int] = {
     "PATIENT": 0,
+    "CONTEXT": 0,
     "SYMPTOM": 1,
+    "HISTORY": 1,
     "PROCEDURE": 1,
     "FINDING": 2,
     "VALUE": 3,
     "DIAGNOSIS": 4,
     "MEDICATION": 4,
+    "TREATMENT": 4,
 }
 
 

@@ -42,9 +42,8 @@ def _parse_uploaded_csvs(nodes_file, edges_file, meta):
 
 def _format_case_option(cid: str, graph) -> str:
     label = simulator._format_patient_label(graph)
-    split = graph.metadata.get("split") or "custom"
     playable = "" if graph.is_playable() else " [incomplete KG]"
-    return f"{cid} — {label} ({split}){playable}"
+    return f"{cid} — {label} {playable}"
 
 
 def _ensure_session(bundle: simulator.CaseBundle, source_key: str) -> simulator.SimulationState:

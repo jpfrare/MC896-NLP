@@ -16,6 +16,9 @@ NODE_TYPES = (
     "PROCEDURE",
     "MEDICATION",
     "VALUE",
+    "TREATMENT",
+    "HISTORY",
+    "CONTEXT",
 )
 
 RELATION_TYPES = (
@@ -24,7 +27,23 @@ RELATION_TYPES = (
     "SUPPORTS",
     "TREATED_BY",
     "HAS_VALUE",
+    "MODIFY",
+    "SUB_PROCEDURE",
+    "OVERLAP",
+    "BEFORE",
+    "AFTER",
+    "IDENTICAL",
+    "CAUSE",
 )
+
+
+_TREND_LABELS = {
+    "INCREASE": "increasing",
+    "INC": "increasing",
+    "DECREASE": "decreasing",
+    "DEC": "decreasing",
+    "STAY": "stable",
+}
 
 
 @dataclass
@@ -37,12 +56,16 @@ class KGNode:
     attrs: dict[str, Any] = field(default_factory=dict)
 
     def display_text(self) -> str:
-        """Return text enriched with structured value/unit if present."""
+        """Return text enriched with structured value/unit or trend if present."""
+        out = self.text
         val = self.attrs.get("value")
         unit = self.attrs.get("unit")
-        if val is not None and unit and str(val) not in self.text:
-            return f"{self.text} ({val} {unit})".strip()
-        return self.text
+        if val is not None and unit and str(val) not in out:
+            out = f"{out} ({val} {unit})".strip()
+        trend = str(self.attrs.get("trend") or "").strip().upper()
+        if trend:
+            out = f"{out} ({_TREND_LABELS.get(trend, trend.lower())})"
+        return out
 
 
 @dataclass

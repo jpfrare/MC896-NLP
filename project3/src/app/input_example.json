@@ -1,0 +1,108 @@
+{
+  "entities": [
+    {
+      "id": "N2",
+      "text": "male",
+      "type": "Sex",
+      "polarity": "POS",
+      "trend": null
+    },
+    {
+      "id": "N3",
+      "text": "presented",
+      "type": "Clinical_event",
+      "polarity": "POS",
+      "trend": null
+    },
+    {
+      "id": "N4",
+      "text": "Emergency Department",
+      "type": "Nonbiological_location",
+      "polarity": "POS",
+      "trend": null
+    },
+    {
+      "id": "N5",
+      "text": "progressive dyspnea",
+      "type": "Sign_symptom",
+      "polarity": "POS",
+      "trend": "INCREASE"
+    },
+    {
+      "id": "N6",
+      "text": "chest pain",
+      "type": "Sign_symptom",
+      "polarity": "NEG",
+      "trend": null
+    },
+    {
+      "id": "N7",
+      "text": "chest CT",
+      "type": "Diagnostic_procedure",
+      "polarity": "POS",
+      "trend": null
+    },
+    {
+      "id": "N8",
+      "text": "bilateral pulmonary embolism",
+      "type": "Disease_disorder",
+      "polarity": "POS",
+      "trend": null
+    },
+    {
+      "id": "N9",
+      "text": "enoxaparin",
+      "type": "Medication",
+      "polarity": "POS",
+      "trend": null
+    },
+    {
+      "id": "N10",
+      "text": "60 mg twice daily",
+      "type": "Dosage",
+      "polarity": "POS",
+      "trend": null
+    }
+  ],
+  "relations": [
+    {
+      "type": "OVERLAP",
+      "source": "N1",
+      "target": "N3"
+    },
+    {
+      "type": "OVERLAP",
+      "source": "N2",
+      "target": "N3"
+    },
+    {
+      "type": "BEFORE",
+      "source": "N5",
+      "target": "N3"
+    },
+    {
+      "type": "AFTER",
+      "source": "N7",
+      "target": "N3"
+    },
+    {
+      "type": "IDENTICAL",
+      "source": "N8",
+      "target": "N7"
+    },
+    {
+      "type": "MODIFY",
+      "source": "N10",
+      "target": "N9"
+    },
+    {
+      "type": "AFTER",
+      "source": "N9",
+      "target": "N8"
+    }
+  ],
+  "overlap_groups": [
+    ["N1", "N2", "N3"],
+    ["N5", "N6"]
+  ]
+}

@@ -26,6 +26,34 @@ _FALLBACK_DECOYS = [
     "Thyroid function panel",
 ]
 
+# Acronyms / abbreviations that should stay uppercase inside a title-cased label
+_KEEP_UPPER = {
+    "CBC", "ECG", "EKG", "MRI", "CT", "PET", "SPECT", "EEG", "EMG",
+    "EUS", "FNA", "PCR", "ELISA", "ABG", "ABCs", "INR", "PTT", "TSH",
+    "T3", "T4", "FSH", "LH", "AFP", "PSA", "CEA", "CA", "HIV", "HCV",
+    "HBV", "CSF", "BMP", "CMP", "LFT", "CRP", "ESR", "ANA", "ANCA",
+    "AST", "ALT", "GGT", "LDH", "BNP", "ABI", "EUS-FNA",
+}
+
+
+def _normalize_procedure_label(text: str) -> str:
+    """Title-case a procedure label while preserving known acronyms."""
+    # title() lowercases everything then upcases after word boundaries —
+    # we need a smarter approach to keep acronyms intact.
+    words = text.strip().split()
+    result = []
+    for i, word in enumerate(words):
+        # Strip surrounding punctuation to check the core token
+        core = word.strip("(),;:")
+        if core.upper() in _KEEP_UPPER:
+            # Keep the acronym uppercase, preserve surrounding punctuation
+            result.append(word.upper() if core == word else word.replace(core, core.upper()))
+        elif i == 0 or word[0].isalpha():
+            result.append(word.capitalize())
+        else:
+            result.append(word)
+    return " ".join(result)
+
 _STOPWORDS = {
     "a", "an", "the", "of", "and", "or", "with", "in", "on", "to", "for", "by", "is", "was"
 }
@@ -88,10 +116,41 @@ def _seed_for_case(case_id: str) -> int:
     return int(digest[:8], 16)
 
 
+_PATIENT_PART_ORDER = {
+    "AGE": 0,
+    "SEX": 1,
+    "SUBJECT": 2,
+    "PATIENT": 3,
+    "PERSONAL_BACKGROUND": 4,
+    "OCCUPATION": 5,
+}
+
+
+_PATIENT_STOPWORDS = {
+    "he", "she", "they", "the patient", "patient", "the man", "the woman",
+    "the child", "the boy", "the girl", "him", "her", "his", "their",
+    "our patient", "a patient", "this patient",
+}
+
+
 def _format_patient_label(graph: CaseGraph) -> str:
     patients = graph.nodes_of_type("PATIENT")
     if patients:
-        return patients[0].text
+        ordered = sorted(
+            patients,
+            key=lambda n: _PATIENT_PART_ORDER.get(str(n.attrs.get("raw_type", n.type)).upper(), 9),
+        )
+        seen: list[str] = []
+        for p in ordered:
+            t = p.text.strip()
+            # Skip pronouns and generic nouns — prefer descriptive mentions (age, sex, etc.)
+            if t and t.lower() not in _PATIENT_STOPWORDS and t.lower() not in {x.lower() for x in seen}:
+                seen.append(t)
+        if seen:
+            return " ".join(seen)
+        # All nodes were stopwords — fall back to the longest one
+        best = max(patients, key=lambda n: len(n.text))
+        return best.text.strip()
     age = str(graph.metadata.get("age", "")).strip()
     gender = str(graph.metadata.get("gender", "")).strip()
     parts = []
@@ -106,28 +165,61 @@ def _format_patient_label(graph: CaseGraph) -> str:
     return " ".join(parts) if parts else f"Patient ({graph.case_id})"
 
 
+def _attached_modifiers(
+    graph: CaseGraph,
+    node_id: str,
+    allowed_types: set[str] | None = None,
+) -> tuple[list[str], list[tuple[str, str, str]]]:
+    """Collect attached values/modifiers from both outgoing HAS_VALUE and incoming MODIFY."""
+    mod_ids: list[str] = []
+    edge_keys: list[tuple[str, str, str]] = []
+    allowed = allowed_types or {"VALUE", "CONTEXT", "FINDING"}
+
+    for edge in graph.outgoing(node_id, "HAS_VALUE"):
+        tgt = graph.nodes.get(edge.target)
+        if tgt and tgt.type in allowed:
+            mod_ids.append(tgt.id)
+            edge_keys.append(edge.key)
+
+    for edge in graph.incoming(node_id, "MODIFY"):
+        src = graph.nodes.get(edge.source)
+        if src and src.type in allowed:
+            mod_ids.append(src.id)
+            edge_keys.append(edge.key)
+
+    return list(dict.fromkeys(mod_ids)), list(dict.fromkeys(edge_keys))
+
+
 def _collect_treatments(graph: CaseGraph) -> list[dict[str, Any]]:
     treatments: list[dict[str, Any]] = []
     seen: set[str] = set()
-    for edge in graph.edges:
-        if edge.relation != "TREATED_BY":
-            continue
-        target = graph.nodes.get(edge.target)
-        if not target or target.id in seen:
-            continue
+
+    def add_target(target: KGNode, evidence: str = "") -> None:
+        if target.id in seen:
+            return
         seen.add(target.id)
-        doses = [
-            graph.nodes[ve.target].display_text()
-            for ve in graph.outgoing(target.id, "HAS_VALUE")
-            if ve.target in graph.nodes
-        ]
+        mod_ids, _ = _attached_modifiers(graph, target.id, allowed_types={"VALUE", "CONTEXT"})
+        doses = [graph.nodes[mid].display_text() for mid in mod_ids if mid in graph.nodes]
         treatments.append({
             "node_id": target.id,
             "text": target.text,
             "type": target.type,
             "doses": doses,
-            "evidence": edge.attrs.get("evidence", ""),
+            "evidence": evidence,
         })
+
+    for edge in graph.edges:
+        if edge.relation != "TREATED_BY":
+            continue
+        target = graph.nodes.get(edge.target)
+        if target:
+            add_target(target, evidence=str(edge.attrs.get("evidence", "")))
+
+    # MACCROBAT-style fallback: MEDICATION and TREATMENT nodes without explicit TREATED_BY edges
+    for ntype in ("MEDICATION", "TREATMENT"):
+        for node in graph.nodes_of_type(ntype):
+            add_target(node)
+
     return treatments
 
 
@@ -149,12 +241,23 @@ def build_case_bundle(
         and not any(ie.relation == "UNDERWENT_PROCEDURE" for ie in graph.incoming(e.target))
     }
 
-    # Initial reveal: PATIENT + first non-negated SYMPTOM (chief complaint);
-    # remaining non-negated SYMPTOMs stay locked until uncovered in patient chat.
+    # Initial reveal: PATIENT + presentation CONTEXT + first non-negated SYMPTOM;
+    # secondary SYMPTOMs and HISTORY stay locked until uncovered in patient chat.
     initial_nodes: set[str] = set(patient_ids)
     initial_edges: set[tuple[str, str, str]] = set()
     hidden_symptom_ids: list[str] = []
     denied_items: list[str] = []
+
+    # Unlock non-diagnostic presentation context (e.g., Clinical_event, Nonbiological_location)
+    secret_types = {"DIAGNOSIS", "PROCEDURE", "FINDING", "MEDICATION", "TREATMENT"}
+    for cnode in graph.nodes_of_type("CONTEXT"):
+        raw_t = str(cnode.attrs.get("raw_type", "")).upper()
+        touches_secret = any(
+            (e.target in graph.nodes and graph.nodes[e.target].type in secret_types and e.relation == "MODIFY")
+            for e in graph.outgoing(cnode.id)
+        )
+        if not touches_secret and raw_t in {"CLINICAL_EVENT", "NONBIOLOGICAL_LOCATION", "DATE", "TIME", "CONTEXT", ""}:
+            initial_nodes.add(cnode.id)
 
     positive_symptoms = []
     for node in graph.nodes_of_type("SYMPTOM"):
@@ -166,15 +269,21 @@ def build_case_bundle(
     for idx, node in enumerate(positive_symptoms):
         if idx == 0:
             initial_nodes.add(node.id)
-            for edge in graph.incoming(node.id, "HAS_SYMPTOM"):
-                if edge.source in patient_ids:
-                    initial_edges.add(edge.key)
-            for v_edge in graph.outgoing(node.id, "HAS_VALUE"):
-                if v_edge.target in graph.nodes:
-                    initial_nodes.add(v_edge.target)
-                    initial_edges.add(v_edge.key)
+            mod_ids, mod_edges = _attached_modifiers(graph, node.id, allowed_types={"VALUE", "CONTEXT"})
+            initial_nodes.update(mod_ids)
+            initial_edges.update(mod_edges)
         else:
             hidden_symptom_ids.append(node.id)
+
+    for hnode in graph.nodes_of_type("HISTORY"):
+        if _is_negated(hnode):
+            denied_items.append(hnode.text)
+        else:
+            hidden_symptom_ids.append(hnode.id)
+
+    for edge in graph.edges:
+        if edge.source in initial_nodes and edge.target in initial_nodes:
+            initial_edges.add(edge.key)
 
     # Workup procedures: every PROCEDURE except pure TREATED_BY targets (unless no others exist)
     all_procs = graph.nodes_of_type("PROCEDURE")
@@ -187,7 +296,7 @@ def build_case_bundle(
     for proc in workup_procs:
         count = used_labels.get(proc.text.lower(), 0) + 1
         used_labels[proc.text.lower()] = count
-        label = proc.text if count == 1 else f"{proc.text} (#{count})"
+        label = _normalize_procedure_label(proc.text) if count == 1 else f"{_normalize_procedure_label(proc.text)} (#{count})"
 
         finding_ids: list[str] = []
         value_ids: list[str] = []
@@ -198,6 +307,7 @@ def build_case_bundle(
             if edge.source in patient_ids:
                 edge_keys.append(edge.key)
 
+        # Outgoing links (schema.py SUPPORTS/HAS_VALUE or timeline context edges)
         for edge in graph.outgoing(proc.id):
             tgt = graph.nodes.get(edge.target)
             if not tgt or tgt.id in diagnosis_ids:
@@ -211,15 +321,43 @@ def build_case_bundle(
                 edge_keys.append(edge.key)
                 if ev := edge.attrs.get("evidence"):
                     evidences.append(str(ev))
-                for v_edge in graph.outgoing(tgt.id, "HAS_VALUE"):
-                    if v_edge.target in graph.nodes:
-                        value_ids.append(v_edge.target)
-                        edge_keys.append(v_edge.key)
+                mod_ids, mod_edges = _attached_modifiers(graph, tgt.id, allowed_types={"VALUE", "CONTEXT"})
+                value_ids.extend(mod_ids)
+                edge_keys.extend(mod_edges)
             elif tgt.type == "VALUE" or edge.relation == "HAS_VALUE":
                 value_ids.append(tgt.id)
                 edge_keys.append(edge.key)
                 if ev := edge.attrs.get("evidence"):
                     evidences.append(str(ev))
+            elif tgt.id in initial_nodes and edge.relation in {"BEFORE", "AFTER", "OVERLAP"}:
+                edge_keys.append(edge.key)
+
+        # Incoming MACCROBAT modifiers (Lab_value/Detailed_description --MODIFY--> Procedure)
+        # and sub-procedures (Child_proc --SUB_PROCEDURE--> Parent_proc)
+        mod_ids, mod_edges = _attached_modifiers(
+            graph, proc.id, allowed_types={"VALUE", "CONTEXT", "FINDING"}
+        )
+        for mid in mod_ids:
+            mnode = graph.nodes[mid]
+            if mnode.type == "FINDING":
+                finding_ids.append(mid)
+                key_finding_ids.add(mid)
+            else:
+                value_ids.append(mid)
+        edge_keys.extend(mod_edges)
+
+        for sub_edge in graph.incoming(proc.id, "SUB_PROCEDURE"):
+            sub_node = graph.nodes.get(sub_edge.source)
+            if not sub_node or sub_node.id in diagnosis_ids:
+                continue
+            edge_keys.append(sub_edge.key)
+            if sub_node.type == "PROCEDURE":
+                finding_ids.append(sub_node.id)
+            else:
+                value_ids.append(sub_node.id)
+            sub_mods, sub_mod_edges = _attached_modifiers(graph, sub_node.id, allowed_types={"VALUE", "CONTEXT", "FINDING"})
+            value_ids.extend(sub_mods)
+            edge_keys.extend(sub_mod_edges)
 
         procedures_by_label[label] = ProcedureEntry(
             node_id=proc.id,
@@ -238,13 +376,15 @@ def build_case_bundle(
             if cid == graph.case_id:
                 continue
             for p in other.nodes_of_type("PROCEDURE"):
-                if p.text.lower() not in real_lower and p.text not in candidate_decoys:
-                    candidate_decoys.append(p.text)
+                normed = _normalize_procedure_label(p.text)
+                if p.text.lower() not in real_lower and normed not in candidate_decoys:
+                    candidate_decoys.append(normed)
 
     rng.shuffle(candidate_decoys)
     decoys = candidate_decoys[:num_decoys]
     if len(decoys) < num_decoys:
-        extras = [d for d in _FALLBACK_DECOYS if d.lower() not in real_lower and d not in decoys]
+        normed_fallbacks = [_normalize_procedure_label(d) for d in _FALLBACK_DECOYS]
+        extras = [d for d in normed_fallbacks if d.lower() not in real_lower and d not in decoys]
         rng.shuffle(extras)
         decoys.extend(extras[: num_decoys - len(decoys)])
 
@@ -305,19 +445,21 @@ def order_procedure(state: SimulationState, bundle: CaseBundle, selected_label: 
         findings_out = []
         for fid in entry.finding_ids:
             fnode = bundle.graph.nodes[fid]
+            mod_ids, _ = _attached_modifiers(bundle.graph, fid, allowed_types={"VALUE", "CONTEXT"})
             attached_vals = [
-                bundle.graph.nodes[ve.target].display_text()
-                for ve in bundle.graph.outgoing(fid, "HAS_VALUE")
-                if ve.target in bundle.graph.nodes
+                bundle.graph.nodes[mid].display_text()
+                for mid in mod_ids
+                if mid in bundle.graph.nodes
             ]
-            label = fnode.text if not attached_vals else f"{fnode.text} ({', '.join(attached_vals)})"
+            label = fnode.display_text() if not attached_vals else f"{fnode.display_text()} ({', '.join(attached_vals)})"
             findings_out.append(label)
 
         direct_vals = [
             bundle.graph.nodes[vid].display_text()
             for vid in entry.value_ids
             if not any(
-                e.target == vid and e.source in entry.finding_ids
+                (e.source in entry.finding_ids and e.target == vid)
+                or (e.target in entry.finding_ids and e.source == vid)
                 for e in bundle.graph.edges
             )
         ]
@@ -445,11 +587,10 @@ def unlock_symptoms(
     bundle: CaseBundle,
     symptom_ids: list[str],
 ) -> list[str]:
-    """Unlock specific symptom nodes (and attached edges/values) in the KG."""
+    """Unlock specific symptom/history nodes (and attached edges/modifiers) in the KG."""
     if state.submitted:
         return []
     allowed = set(bundle.hidden_symptom_ids)
-    patient_ids = {n.id for n in bundle.graph.nodes_of_type("PATIENT")}
     newly_unlocked: list[str] = []
 
     for sid in symptom_ids:
@@ -459,13 +600,13 @@ def unlock_symptoms(
         if not node:
             continue
         state.unlocked_nodes.add(sid)
-        for edge in bundle.graph.incoming(sid, "HAS_SYMPTOM"):
-            if edge.source in patient_ids:
-                state.unlocked_edges.add(edge.key)
-        for v_edge in bundle.graph.outgoing(sid, "HAS_VALUE"):
-            if v_edge.target in bundle.graph.nodes:
-                state.unlocked_nodes.add(v_edge.target)
-                state.unlocked_edges.add(v_edge.key)
+        mod_ids, mod_edges = _attached_modifiers(bundle.graph, sid, allowed_types={"VALUE", "CONTEXT"})
+        state.unlocked_nodes.update(mod_ids)
+        state.unlocked_edges.update(mod_edges)
+        for edge in bundle.graph.edges:
+            if edge.source in state.unlocked_nodes and edge.target in state.unlocked_nodes:
+                if edge.source == sid or edge.target == sid:
+                    state.unlocked_edges.add(edge.key)
 
         label = node.display_text()
         if label not in state.discovered_symptoms:
@@ -477,16 +618,22 @@ def unlock_symptoms(
 def get_unlocked_context(state: SimulationState, bundle: CaseBundle) -> dict[str, Any]:
     """Return spoiler-free unlocked facts for the grounded Patient Chat LLM."""
     symptoms: list[str] = []
+    history: list[str] = []
+    context_items: list[str] = []
     procedures: list[str] = []
     findings: list[str] = []
     values: list[str] = []
 
     for nid in sorted(state.unlocked_nodes):
         node = bundle.graph.nodes.get(nid)
-        if not node or node.type == "DIAGNOSIS":
+        if not node or node.type in {"DIAGNOSIS", "MEDICATION", "TREATMENT"}:
             continue
         if node.type == "SYMPTOM":
             symptoms.append(node.display_text())
+        elif node.type == "HISTORY":
+            history.append(node.display_text())
+        elif node.type == "CONTEXT":
+            context_items.append(node.display_text())
         elif node.type == "PROCEDURE":
             procedures.append(node.text)
         elif node.type == "FINDING":
@@ -499,12 +646,14 @@ def get_unlocked_context(state: SimulationState, bundle: CaseBundle) -> dict[str
         for e in bundle.graph.edges
         if e.key in state.unlocked_edges
         and e.attrs.get("evidence")
-        and bundle.graph.nodes[e.target].type != "DIAGNOSIS"
+        and bundle.graph.nodes[e.target].type not in {"DIAGNOSIS", "MEDICATION", "TREATMENT"}
     ]
 
     return {
         "patient": bundle.patient_label,
+        "clinical_setting": context_items,
         "symptoms": symptoms,
+        "history": history,
         "denied_or_negative": bundle.denied_items,
         "procedures_done": procedures,
         "findings": findings,
