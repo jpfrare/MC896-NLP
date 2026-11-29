@@ -4,6 +4,7 @@ Translates different possible input formats into `dict[str, CaseGraph]`:
 - mock/internal JSON (nodes + edges arrays)
 - MACCROBAT JSON (entities + relations arrays)
 - gold_v2-style JSON (single-case or multi-case)
+- JSONL with one case object per line (e.g., `structured` / `output` payload)
 - pipeline CSV folder with `nodes.csv` + `edges.csv`
 - pipeline CSV folder with per-case `{case_id}.csv` triplet files
 - single triplet CSV with columns:
@@ -121,8 +122,7 @@ def _parse_list_field(raw: str) -> list[str]:
 def load_multicare_metadata(
     multicare_dir: Path = MULTICARE_DIR,
 ) -> dict[str, dict[str, Any]]:
-    """Load case demographics, splits, and publication metadata keyed by case_id."""
-
+    """Load case demographics and publication metadata keyed by case_id."""
     articles: dict[str, dict[str, Any]] = {}
     meta_file = multicare_dir / "metadata.csv"
     if meta_file.exists():
@@ -190,7 +190,13 @@ def _normalize_edge(raw: dict[str, Any]) -> KGEdge | None:
 
 def _case_from_dict(payload: dict[str, Any], fallback_id: str = "case_1") -> CaseGraph:
     cid = str(payload.get("case_id") or fallback_id)
-    inner = payload.get("output") if isinstance(payload.get("output"), dict) else payload
+    if isinstance(payload.get("structured"), dict):
+        inner = payload["structured"]
+    elif isinstance(payload.get("output"), dict):
+        inner = payload["output"]
+    else:
+        inner = payload
+
     raw_nodes = inner.get("nodes") or inner.get("entities") or []
     raw_edges = inner.get("edges") or inner.get("relations") or []
 
@@ -223,7 +229,7 @@ def _case_from_dict(payload: dict[str, Any], fallback_id: str = "case_1") -> Cas
 
 
 def _looks_like_single_case(payload: dict[str, Any]) -> bool:
-    return any(k in payload for k in ("nodes", "entities", "edges", "relations", "output"))
+    return any(k in payload for k in ("nodes", "entities", "edges", "relations", "output", "structured"))
 
 
 def load_from_json_payload(payload: Any, meta_by_case: dict[str, dict[str, Any]] | None = None) -> dict[str, CaseGraph]:
@@ -244,6 +250,28 @@ def load_from_json_payload(payload: Any, meta_by_case: dict[str, dict[str, Any]]
     for fallback_cid, item in items:
         g = _case_from_dict(item, fallback_id=fallback_cid)
         graphs[g.case_id] = g
+
+    if meta_by_case:
+        _attach_metadata(graphs, meta_by_case)
+    return graphs
+
+
+def load_from_jsonl(
+    path: Path,
+    meta_by_case: dict[str, dict[str, Any]] | None = None,
+) -> dict[str, CaseGraph]:
+    """Load a JSONL file with one case object per line."""
+    graphs: dict[str, CaseGraph] = {}
+    with path.open(encoding="utf-8") as f:
+        for idx, line in enumerate(f, start=1):
+            line = line.strip()
+            if not line:
+                continue
+            item = json.loads(line)
+            if not isinstance(item, dict):
+                raise ValueError(f"Expected JSON object on line {idx} of {path}")
+            g = _case_from_dict(item, fallback_id=f"case_{idx}")
+            graphs[g.case_id] = g
 
     if meta_by_case:
         _attach_metadata(graphs, meta_by_case)
@@ -300,32 +328,17 @@ def load_from_triplet_csv(
     meta_by_case: dict[str, dict[str, Any]] | None = None,
     default_case_id: str | None = None,
 ) -> dict[str, CaseGraph]:
-    """Load a triplet-style CSV file into CaseGraph objects.
-
-    Expected columns (in any order):
-        doc_id (optional if filename is {case_id}.csv),
-        e1_text, e1_type, e2_text, e2_type,
-        intermediate_text (optional), relation_label
-
-    Rows where either entity type is ``NOT_ENTITY`` or the relation is
-    ``NO_RELATION`` are skipped — they carry no graph information.
-
-    Nodes are deduplicated by ``(case_id, normalised_text, canonical_type)``
-    so that the same mention appearing in multiple rows maps to one node.
-    """
+    """Load a triplet-style CSV file into CaseGraph objects."""
     graphs: dict[str, CaseGraph] = {}
     fallback_cid = default_case_id or path.stem or "case_1"
 
-    # When loading a per-case file ({case_id}.csv), ensure the case exists even if empty
     if default_case_id:
         graphs[default_case_id] = CaseGraph(case_id=default_case_id)
 
-    # Maps (case_id, text_lower, canon_type) -> node_id
     _node_key: dict[tuple[str, str, str], str] = {}
     _node_counters: dict[str, int] = {}
 
     def _get_or_create_node(cid: str, text: str, raw_type: str) -> str:
-        """Return existing node_id or create a new one, return id."""
         canon = _TYPE_ALIASES.get(raw_type.upper(), raw_type.upper())
         key = (cid, text.lower().strip(), canon)
         if key in _node_key:
@@ -354,7 +367,6 @@ def load_from_triplet_csv(
             e2_type = (row.get("e2_type") or "").strip().upper()
             relation = (row.get("relation_label") or "").strip().upper()
 
-            # Skip empty, non-entity, or no-relation rows
             if not e1_text or not e2_text:
                 continue
             if e1_type == "NOT_ENTITY" or e2_type == "NOT_ENTITY":
@@ -423,6 +435,7 @@ def load_graphs_from_path(
     - Directory with per-case ``{case_id}.csv`` triplet files (pipeline folder)
     - Single triplet CSV (columns: doc_id, e1_text, e1_type, e2_text, e2_type, relation_label)
     - JSON (internal mock, MACCROBAT, or gold_v2)
+    - JSONL (one case JSON object per line)
     """
     path = Path(source)
     if meta_by_case is None:
@@ -437,10 +450,13 @@ def load_graphs_from_path(
             f"Directory {path} must contain either (nodes.csv + edges.csv) or {{case_id}}.csv triplet files."
         )
 
-    if path.suffix.lower() == ".json":
+    suffix = path.suffix.lower()
+    if suffix == ".json":
         payload = json.loads(path.read_text(encoding="utf-8"))
         return load_from_json_payload(payload, meta_by_case=meta_by_case)
-    if path.suffix.lower() == ".csv" and _is_triplet_csv(path):
+    if suffix == ".jsonl":
+        return load_from_jsonl(path, meta_by_case=meta_by_case)
+    if suffix == ".csv" and _is_triplet_csv(path):
         return load_from_triplet_csv(path, meta_by_case=meta_by_case)
     raise ValueError(f"Unsupported graph source: {path}")
 
@@ -459,6 +475,12 @@ def discover_graph_sources() -> dict[str, Path]:
                 has_triplets = any(_is_triplet_csv(f) for f in child.glob("*.csv"))
                 if has_pair or has_triplets:
                     sources[f"Pipeline: {child.name}"] = child
+
+                for file in sorted(child.iterdir()):
+                    if file.is_file() and file.suffix.lower() == ".jsonl":
+                        sources[f"Pipeline: {child.name}/{file.name}"] = file
+            elif child.suffix.lower() == ".jsonl":
+                sources[f"Pipeline: {child.name}"] = child
             elif child.suffix.lower() == ".csv" and _is_triplet_csv(child):
                 sources[f"Triplet CSV: {child.name}"] = child
     return sources
