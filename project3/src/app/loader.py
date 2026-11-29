@@ -23,8 +23,10 @@ from pathlib import Path
 from typing import Any
 
 try:
+    from .consolidate import consolidate_maccrobat_graph, is_maccrobat_graph
     from .models import CaseGraph, KGEdge, KGNode
 except ImportError:
+    from consolidate import consolidate_maccrobat_graph, is_maccrobat_graph
     from models import CaseGraph, KGEdge, KGNode
 
 APP_DIR = Path(__file__).resolve().parent
@@ -202,6 +204,10 @@ def _case_from_dict(payload: dict[str, Any], fallback_id: str = "case_1") -> Cas
 
     nodes: dict[str, KGNode] = {}
     for idx, item in enumerate(raw_nodes, start=1):
+        if not isinstance(item, dict):
+            continue
+        if not (item.get("text") or item.get("mention") or item.get("name")):
+            continue
         node = _normalize_node(item, idx)
         nodes[node.id] = node
 
@@ -225,7 +231,11 @@ def _case_from_dict(payload: dict[str, Any], fallback_id: str = "case_1") -> Cas
         meta["case_text"] = payload["text"]
     if isinstance(overlap_groups, list):
         meta["overlap_groups"] = overlap_groups
-    return CaseGraph(case_id=cid, nodes=nodes, edges=edges, metadata=meta)
+        
+    graph = CaseGraph(case_id=cid, nodes=nodes, edges=edges, metadata=meta)
+    if is_maccrobat_graph(graph):
+        graph = consolidate_maccrobat_graph(graph)
+    return graph
 
 
 def _looks_like_single_case(payload: dict[str, Any]) -> bool:

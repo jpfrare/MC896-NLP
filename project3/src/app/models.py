@@ -56,15 +56,31 @@ class KGNode:
     attrs: dict[str, Any] = field(default_factory=dict)
 
     def display_text(self) -> str:
-        """Return text enriched with structured value/unit or trend if present."""
+        """Return text enriched with folded duration, modifiers, values, or trend."""
         out = self.text
+        duration = str(self.attrs.get("duration") or "").strip()
+        if duration and duration.lower() not in out.lower():
+            out = f"{duration} {out}"
+
+        details: list[str] = []
+        for m in self.attrs.get("modifiers") or []:
+            if str(m).lower() not in out.lower():
+                details.append(str(m))
+        for v in self.attrs.get("values") or []:
+            if str(v).lower() not in out.lower():
+                details.append(str(v))
+
         val = self.attrs.get("value")
         unit = self.attrs.get("unit")
         if val is not None and unit and str(val) not in out:
-            out = f"{out} ({val} {unit})".strip()
+            details.append(f"{val} {unit}")
+
         trend = str(self.attrs.get("trend") or "").strip().upper()
         if trend:
-            out = f"{out} ({_TREND_LABELS.get(trend, trend.lower())})"
+            details.append(_TREND_LABELS.get(trend, trend.lower()))
+
+        if details:
+            out = f"{out} ({', '.join(details)})"
         return out
 
 
@@ -109,12 +125,17 @@ class CaseGraph:
         ]
 
     def is_playable(self) -> bool:
-        """A case is playable if it has symptoms, procedures, and a diagnosis."""
-        return bool(
-            self.nodes_of_type("SYMPTOM")
-            and self.nodes_of_type("PROCEDURE")
-            and self.nodes_of_type("DIAGNOSIS")
-        )
+      """A case is playable if it has positive symptoms, procedures, and a positive diagnosis."""
+      def _pos(nodes: list[KGNode]) -> bool:
+          return any(
+              str(n.attrs.get("polarity", "")).strip().upper() not in {"NEG", "NEGATIVE", "ABSENT", "DENIED"}
+              for n in nodes
+          )
+      return bool(
+          _pos(self.nodes_of_type("SYMPTOM"))
+          and self.nodes_of_type("PROCEDURE")
+          and _pos(self.nodes_of_type("DIAGNOSIS"))
+      )
 
     def summary_stats(self) -> dict[str, int]:
         return {

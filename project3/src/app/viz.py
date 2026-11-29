@@ -35,8 +35,8 @@ _LAYER_ORDER: dict[str, int] = {
     "CONTEXT": 0,
     "SYMPTOM": 1,
     "HISTORY": 1,
-    "PROCEDURE": 1,
-    "FINDING": 2,
+    "PROCEDURE": 2,
+    "FINDING": 3,
     "VALUE": 3,
     "DIAGNOSIS": 4,
     "MEDICATION": 4,
@@ -82,6 +82,7 @@ def build_render_payload(
             "id": nid,
             "type": node.type,
             "text": node.display_text(),
+            "short_text": node.text,
             "color": NODE_COLORS.get(node.type, "#475569"),
             "status": status,
             "attrs": node.attrs,
@@ -244,6 +245,9 @@ function render() {{
   // Draw nodes
   DATA.nodes.forEach(n => {{
     const g = document.createElementNS("http://www.w3.org/2000/svg", "g");
+    const titleEl = document.createElementNS("http://www.w3.org/2000/svg", "title");
+    titleEl.textContent = n.text;
+    g.appendChild(titleEl);
     g.style.cursor = "pointer";
     const isMissed = n.status === "missed";
 
@@ -272,7 +276,7 @@ function render() {{
     lbl.setAttribute("text-anchor", "middle");
     lbl.setAttribute("fill", isMissed ? "#94a3b8" : "#f1f5f9");
     lbl.setAttribute("font-size", "10.5");
-    lbl.textContent = trunc(n.text, 24);
+    lbl.textContent = trunc(n.short_text || n.text, 22);
 
     g.addEventListener("mousedown", (ev) => {{
       ev.stopPropagation();
@@ -323,6 +327,13 @@ svg.addEventListener("wheel", (ev) => {{
   scale = Math.min(2.5, Math.max(0.45, scale * factor));
   render();
 }}, {{ passive: false }});
+
+if (DATA.nodes.length) {{
+  const maxY = Math.max(...DATA.nodes.map(n => n.y)) + 60;
+  if (maxY > 500) {{
+    scale = Math.max(0.45, 480 / maxY);
+  }}
+}}
 
 render();
 </script>

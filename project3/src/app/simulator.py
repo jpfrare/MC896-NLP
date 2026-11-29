@@ -199,7 +199,9 @@ def _collect_treatments(graph: CaseGraph) -> list[dict[str, Any]]:
             return
         seen.add(target.id)
         mod_ids, _ = _attached_modifiers(graph, target.id, allowed_types={"VALUE", "CONTEXT"})
-        doses = [graph.nodes[mid].display_text() for mid in mod_ids if mid in graph.nodes]
+        doses = [str(v) for v in (target.attrs.get("values") or [])]
+        doses.extend(graph.nodes[mid].display_text() for mid in mod_ids if mid in graph.nodes)
+        doses = list(dict.fromkeys(doses))
         treatments.append({
             "node_id": target.id,
             "text": target.text,
@@ -218,8 +220,8 @@ def _collect_treatments(graph: CaseGraph) -> list[dict[str, Any]]:
     # MACCROBAT-style fallback: MEDICATION and TREATMENT nodes without explicit TREATED_BY edges
     for ntype in ("MEDICATION", "TREATMENT"):
         for node in graph.nodes_of_type(ntype):
-            add_target(node)
-
+            if not _is_negated(node):
+                add_target(node)
     return treatments
 
 
@@ -401,7 +403,7 @@ def build_case_bundle(
         procedures_by_label=procedures_by_label,
         decoy_procedures=decoys,
         order_menu=order_menu,
-        diagnoses=graph.nodes_of_type("DIAGNOSIS"),
+        diagnoses=[d for d in graph.nodes_of_type("DIAGNOSIS") if not _is_negated(d)],
         treatments=_collect_treatments(graph),
         key_finding_ids=key_finding_ids,
     )
@@ -463,6 +465,9 @@ def order_procedure(state: SimulationState, bundle: CaseBundle, selected_label: 
                 for e in bundle.graph.edges
             )
         ]
+        proc_node = bundle.graph.nodes[entry.node_id]
+        folded_vals = [str(v) for v in (proc_node.attrs.get("values") or [])]
+        direct_vals = list(dict.fromkeys(folded_vals + direct_vals))
 
         result = {
             "status": "found",
