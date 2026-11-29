@@ -1,0 +1,119 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC3897989_01,mild right upper abdominal pain,mild right upper abdominal pain,SYMPTOM,urine,urine,PROCEDURE,TREATED_BY,and darkening
+PMC3897989_01,past medical history,Past medical history,PROCEDURE,atrial fibrillation,atrial fibrillation,DIAGNOSIS,SUPPORTS,revealed
+PMC3897989_01,physical examination,Physical examination,PROCEDURE,icteric sclera,icteric sclera,PROCEDURE,TREATED_BY,revealed
+PMC3897989_01,physical examination,Physical examination,PROCEDURE,skin,skin,PROCEDURE,TREATED_BY,revealed icteric sclera and
+PMC3897989_01,physical examination,Physical examination,PROCEDURE,mild upper abdominal tenderness,mild upper abdominal tenderness,SYMPTOM,SUPPORTS,"revealed icteric sclera and skin,"
+PMC3897989_01,icteric sclera,icteric sclera,PROCEDURE,arythmia,arythmia,PROCEDURE,TREATED_BY,"and skin, abdominal tenderness,"
+PMC3897989_01,icteric sclera,icteric sclera,PROCEDURE,irregular heart sound,irregular heart sound,DIAGNOSIS,SUPPORTS,"and skin, , arythmia,"
+PMC3897989_01,skin,skin,PROCEDURE,mild upper abdominal tenderness,mild upper abdominal tenderness,SYMPTOM,SUPPORTS,","
+PMC3897989_01,skin,skin,PROCEDURE,arythmia,arythmia,PROCEDURE,TREATED_BY,", mild upper abdominal tenderness,"
+PMC3897989_01,skin,skin,PROCEDURE,irregular heart sound,irregular heart sound,DIAGNOSIS,SUPPORTS,", mild upper , arythmia,"
+PMC3897989_01,mild upper abdominal tenderness,mild upper abdominal tenderness,SYMPTOM,arythmia,arythmia,PROCEDURE,TREATED_BY,","
+PMC3897989_01,mild upper abdominal tenderness,mild upper abdominal tenderness,SYMPTOM,pulse deficit,pulse deficit,PROCEDURE,TREATED_BY,", arythmia, heart sound and"
+PMC3897989_01,arythmia,arythmia,PROCEDURE,irregular heart sound,irregular heart sound,DIAGNOSIS,SUPPORTS,","
+PMC3897989_01,arythmia,arythmia,PROCEDURE,pulse deficit,pulse deficit,PROCEDURE,TREATED_BY,", irregular heart sound and"
+PMC3897989_01,irregular heart sound,irregular heart sound,DIAGNOSIS,pulse deficit,pulse deficit,PROCEDURE,TREATED_BY,and
+PMC3897989_01,the laboratory test data,The laboratory test data,PROCEDURE,the serum levels,the serum levels,FINDING,SUPPORTS,at admission showed that
+PMC3897989_01,the laboratory test data,The laboratory test data,PROCEDURE,(alt,(ALT,PROCEDURE,TREATED_BY,at admission showed of alanine transaminase
+PMC3897989_01,the serum levels,the serum levels,FINDING,(alt,(ALT,PROCEDURE,TREATED_BY,of alanine transaminase
+PMC3897989_01,the serum levels,the serum levels,FINDING,aspartate transaminase,aspartate transaminase,PROCEDURE,TREATED_BY,"of alanine transaminase ALT),"
+PMC3897989_01,the serum levels,the serum levels,FINDING,(ast,(AST,PROCEDURE,TREATED_BY,"of alanine transaminase , aspartate transaminase"
+PMC3897989_01,(alt,(ALT,PROCEDURE,aspartate transaminase,aspartate transaminase,PROCEDURE,TREATED_BY,"),"
+PMC3897989_01,(alt,(ALT,PROCEDURE,(ast,(AST,PROCEDURE,TREATED_BY,"), aspartate transaminase"
+PMC3897989_01,(alt,(ALT,PROCEDURE,(alp,(ALP,PROCEDURE,TREATED_BY,"), aspartate , alkaline phosphatase"
+PMC3897989_01,aspartate transaminase,aspartate transaminase,PROCEDURE,(ast,(AST,PROCEDURE,TREATED_BY,
+PMC3897989_01,aspartate transaminase,aspartate transaminase,PROCEDURE,(alp,(ALP,PROCEDURE,TREATED_BY,"(AST), alkaline phosphatase"
+PMC3897989_01,aspartate transaminase,aspartate transaminase,PROCEDURE,gamma-glutamyltransferase,gamma-glutamyltransferase,PROCEDURE,TREATED_BY,"(AST) ALP),"
+PMC3897989_01,(ast,(AST,PROCEDURE,(alp,(ALP,PROCEDURE,TREATED_BY,"), alkaline phosphatase"
+PMC3897989_01,(ast,(AST,PROCEDURE,gamma-glutamyltransferase,gamma-glutamyltransferase,PROCEDURE,TREATED_BY,"), alkaline ALP),"
+PMC3897989_01,(alp,(ALP,PROCEDURE,gamma-glutamyltransferase,gamma-glutamyltransferase,PROCEDURE,TREATED_BY,"),"
+PMC3897989_01,(alp,(ALP,PROCEDURE,total bilirubin,total bilirubin,FINDING,SUPPORTS,"), gamma-glutamyltransferase gamma-GT),"
+PMC3897989_01,(alp,(ALP,PROCEDURE,(tbil,(TBil,PROCEDURE,TREATED_BY,"), gamma-glutamyltransferase , total bilirubin"
+PMC3897989_01,gamma-glutamyltransferase,gamma-glutamyltransferase,PROCEDURE,total bilirubin,total bilirubin,FINDING,SUPPORTS,"(gamma-GT),"
+PMC3897989_01,gamma-glutamyltransferase,gamma-glutamyltransferase,PROCEDURE,(tbil,(TBil,PROCEDURE,TREATED_BY,"(gamma-GT), total bilirubin"
+PMC3897989_01,total bilirubin,total bilirubin,FINDING,(tbil,(TBil,PROCEDURE,TREATED_BY,
+PMC3897989_01,total bilirubin,total bilirubin,FINDING,(dbil,(DBil,PROCEDURE,TREATED_BY,(TBil) and direct bilirubin
+PMC3897989_01,(dbil,(DBil,PROCEDURE,(5-45 u/l,(5-45 U/L,PROCEDURE,TREATED_BY,) were elevated to 79 U/L
+PMC3897989_01,(5-45 u/l,(5-45 U/L,PROCEDURE,51 u/l,51 U/L,PROCEDURE,TREATED_BY,"),"
+PMC3897989_01,(5-45 u/l,(5-45 U/L,PROCEDURE,(5-35 u/l,(5-35 U/L,PROCEDURE,TREATED_BY,"), 51 U/L"
+PMC3897989_01,51 u/l,51 U/L,PROCEDURE,(5-35 u/l,(5-35 U/L,PROCEDURE,TREATED_BY,
+PMC3897989_01,51 u/l,51 U/L,PROCEDURE,540 u/l,540 U/L,PROCEDURE,TREATED_BY,"(5- U/L),"
+PMC3897989_01,51 u/l,51 U/L,PROCEDURE,(30-110 u/l,(30-110 U/L,VALUE,HAS_VALUE,"(5- , 540 U/L"
+PMC3897989_01,(5-35 u/l,(5-35 U/L,PROCEDURE,540 u/l,540 U/L,PROCEDURE,TREATED_BY,"),"
+PMC3897989_01,(5-35 u/l,(5-35 U/L,PROCEDURE,(30-110 u/l,(30-110 U/L,VALUE,HAS_VALUE,"), 540 U/L"
+PMC3897989_01,540 u/l,540 U/L,PROCEDURE,(30-110 u/l,(30-110 U/L,VALUE,HAS_VALUE,
+PMC3897989_01,540 u/l,540 U/L,PROCEDURE,197 u/l,197 U/L,PROCEDURE,TREATED_BY,"(30- U/L),"
+PMC3897989_01,540 u/l,540 U/L,PROCEDURE,(7-50 u/l,(7-50 U/L,VALUE,HAS_VALUE,"(30- , 197 U/L"
+PMC3897989_01,(30-110 u/l,(30-110 U/L,VALUE,197 u/l,197 U/L,PROCEDURE,TREATED_BY,"),"
+PMC3897989_01,(30-110 u/l,(30-110 U/L,VALUE,(7-50 u/l,(7-50 U/L,VALUE,HAS_VALUE,"), 197 U/L"
+PMC3897989_01,197 u/l,197 U/L,PROCEDURE,(7-50 u/l,(7-50 U/L,VALUE,HAS_VALUE,
+PMC3897989_01,197 u/l,197 U/L,PROCEDURE,408 mumol/l(0-20.5 mumol/l,408 mumol/L(0-20.5 mumol/L,VALUE,HAS_VALUE,"(7- U/L),"
+PMC3897989_01,(7-50 u/l,(7-50 U/L,VALUE,408 mumol/l(0-20.5 mumol/l,408 mumol/L(0-20.5 mumol/L,VALUE,HAS_VALUE,"),"
+PMC3897989_01,408 mumol/l(0-20.5 mumol/l,408 mumol/L(0-20.5 mumol/L,VALUE,(0-6.8 mumol/l,(0-6.8 mumol/L,PROCEDURE,TREATED_BY,) and 283.7 mumol/L
+PMC3897989_01,serum igg,Serum IgG,FINDING,igm,IgM,PROCEDURE,TREATED_BY,and
+PMC3897989_01,serum igg,Serum IgG,FINDING,(694-1620 mg/dl,(694-1620 mg/dL,VALUE,HAS_VALUE,"and IgM were 3,180 mg/dL"
+PMC3897989_01,igm,IgM,PROCEDURE,(694-1620 mg/dl,(694-1620 mg/dL,VALUE,HAS_VALUE,"were 3,180 mg/dL"
+PMC3897989_01,igm,IgM,PROCEDURE,344 mg/dl,344 mg/dL,VALUE,HAS_VALUE,"were 3,180 mg/dL mg/dL) and"
+PMC3897989_01,(694-1620 mg/dl,(694-1620 mg/dL,VALUE,344 mg/dl,344 mg/dL,VALUE,HAS_VALUE,) and
+PMC3897989_01,(694-1620 mg/dl,(694-1620 mg/dL,VALUE,(60-263 mg/dl,(60-263 mg/dL,VALUE,HAS_VALUE,) and 344 mg/dL
+PMC3897989_01,344 mg/dl,344 mg/dL,VALUE,(60-263 mg/dl,(60-263 mg/dL,VALUE,HAS_VALUE,
+PMC3897989_01,the titer,The titer,FINDING,(ana,(ANA,PROCEDURE,TREATED_BY,of antinuclear antibody
+PMC3897989_01,the patient,the patient,PATIENT,(ama,(AMA,PROCEDURE,UNDERWENT_PROCEDURE,was positive for antimitochondrial antibody
+PMC3897989_01,common tumor markers,Common tumor markers,FINDING,viral markers,viral markers,PROCEDURE,TREATED_BY,and
+PMC3897989_01,both computed tomography,Both computed tomography,PROCEDURE,(ct,(CT,PROCEDURE,TREATED_BY,
+PMC3897989_01,both computed tomography,Both computed tomography,PROCEDURE,magnetic resonance image,magnetic resonance image,PROCEDURE,TREATED_BY,(CT) and
+PMC3897989_01,both computed tomography,Both computed tomography,PROCEDURE,(mri,(MRI,PROCEDURE,TREATED_BY,(CT) magnetic resonance image
+PMC3897989_01,(ct,(CT,PROCEDURE,diffusive enlargement,diffusive enlargement,PROCEDURE,TREATED_BY,) and magnetic MRI) revealed
+PMC3897989_01,magnetic resonance image,magnetic resonance image,PROCEDURE,(mri,(MRI,PROCEDURE,TREATED_BY,
+PMC3897989_01,magnetic resonance image,magnetic resonance image,PROCEDURE,diffusive enlargement,diffusive enlargement,PROCEDURE,TREATED_BY,(MRI) revealed
+PMC3897989_01,(mri,(MRI,PROCEDURE,diffusive enlargement,diffusive enlargement,PROCEDURE,TREATED_BY,) revealed
+PMC3897989_01,other abnormalities,Other abnormalities,FINDING,significant dilation,significant dilation,PROCEDURE,TREATED_BY,included
+PMC3897989_01,significant dilation,significant dilation,PROCEDURE,diffusive thickening,diffusive thickening,FINDING,SUPPORTS,"of intra- and bile duct,"
+PMC3897989_01,diffusive thickening,diffusive thickening,FINDING,atrophy,atrophy,PROCEDURE,TREATED_BY,of the gallbladder wall and
+PMC3897989_01,cholangio-pancreatography,cholangio-pancreatography,PROCEDURE,(ercp,(ERCP,PROCEDURE,TREATED_BY,
+PMC3897989_01,cholangio-pancreatography,cholangio-pancreatography,PROCEDURE,similar findings,similar findings,PROCEDURE,TREATED_BY,"(ERCP) conducted, revealing"
+PMC3897989_01,(ercp,(ERCP,PROCEDURE,similar findings,similar findings,PROCEDURE,TREATED_BY,") was conducted, revealing"
+PMC3897989_01,test,Test,PROCEDURE,cea,CEA,PROCEDURE,TREATED_BY,of tumor markers the bile showed
+PMC3897989_01,cea,CEA,PROCEDURE,(0-5 ng/ml,(0-5 ng/mL,VALUE,HAS_VALUE,of 66.89 ng/mL
+PMC3897989_01,infection,Infection,PROCEDURE,meropenem,meropenem,PROCEDURE,TREATED_BY,was suspected and
+PMC3897989_01,infection,Infection,PROCEDURE,(0.5 g,(0.5 g,PROCEDURE,TREATED_BY,was suspected and meropenem
+PMC3897989_01,meropenem,meropenem,PROCEDURE,(0.5 g,(0.5 g,PROCEDURE,TREATED_BY,
+PMC3897989_01,the patient,the patient,PATIENT,(250 mg,(250 mg,VALUE,HAS_VALUE,was clinically diagnosed PBC and UDCA
+PMC3897989_01,the patient,the patient,PATIENT,the following examinations,the following examinations,PROCEDURE,UNDERWENT_PROCEDURE,"was also suspected from AIP,"
+PMC3897989_01,igg4,IgG4,PROCEDURE,(0.03-2 g/l,(0.03-2 g/L,PROCEDURE,TREATED_BY,was measured and be 44.36 g/L
+PMC3897989_01,ct-guided pancreatic biopsy,CT-guided pancreatic biopsy,PROCEDURE,histopathological evaluation,histopathological evaluation,PROCEDURE,TREATED_BY,"was performed, and"
+PMC3897989_01,ct-guided pancreatic biopsy,CT-guided pancreatic biopsy,PROCEDURE,dense lymphoplasmacytic infiltration,dense lymphoplasmacytic infiltration,PROCEDURE,TREATED_BY,"was performed, histopathological evaluation showed"
+PMC3897989_01,histopathological evaluation,histopathological evaluation,PROCEDURE,dense lymphoplasmacytic infiltration,dense lymphoplasmacytic infiltration,PROCEDURE,TREATED_BY,showed
+PMC3897989_01,histopathological evaluation,histopathological evaluation,PROCEDURE,fibrosis,fibrosis,PROCEDURE,TREATED_BY,showed dense lymphoplasmacytic infiltration and
+PMC3897989_01,igg4,IgG4,PROCEDURE,plasma cell,plasma cell,FINDING,SUPPORTS,+
+PMC3897989_01,steroid therapy,Steroid therapy,PROCEDURE,(mep,(MEP,PROCEDURE,TREATED_BY,with intravenous methylprednisolone
+PMC3897989_01,steroid therapy,Steroid therapy,PROCEDURE,(40 mg,(40 mg,VALUE,HAS_VALUE,with intravenous methylprednisolone (MEP)
+PMC3897989_01,(mep,(MEP,PROCEDURE,(40 mg,(40 mg,VALUE,HAS_VALUE,)
+PMC3897989_01,serum alp,Serum ALP,FINDING,tbil,TBil,PROCEDURE,TREATED_BY,", gamma-GP,"
+PMC3897989_01,serum alp,Serum ALP,FINDING,dbil,DBil,PROCEDURE,TREATED_BY,", gamma-GP, TBil and"
+PMC3897989_01,serum alp,Serum ALP,FINDING,steroid therapy,steroid therapy,PROCEDURE,TREATED_BY,", gamma-GP, DBil just before"
+PMC3897989_01,tbil,TBil,PROCEDURE,steroid therapy,steroid therapy,PROCEDURE,TREATED_BY,and DBil just before
+PMC3897989_01,dbil,DBil,PROCEDURE,steroid therapy,steroid therapy,PROCEDURE,TREATED_BY,just before
+PMC3897989_01,dbil,DBil,PROCEDURE,38 u/l,38 U/L,PROCEDURE,TREATED_BY,"just before steroid 376 U/L,"
+PMC3897989_01,steroid therapy,steroid therapy,PROCEDURE,38 u/l,38 U/L,PROCEDURE,TREATED_BY,"were 376 U/L,"
+PMC3897989_01,steroid therapy,steroid therapy,PROCEDURE,404.9 mumol/l,404.9 mumol/L,PROCEDURE,TREATED_BY,"were 376 U/L 38 U/L,"
+PMC3897989_01,steroid therapy,steroid therapy,PROCEDURE,289.2 mumol/l,289.2 mumol/L,PROCEDURE,TREATED_BY,were 376 U/L 404.9 mumol/L and
+PMC3897989_01,38 u/l,38 U/L,PROCEDURE,404.9 mumol/l,404.9 mumol/L,PROCEDURE,TREATED_BY,","
+PMC3897989_01,47 u/l,47 U/L,PROCEDURE,47 u/l,47 U/L,PROCEDURE,TREATED_BY,","
+PMC3897989_01,47 u/l,47 U/L,PROCEDURE,206.1 mumol/l,206.1 mumol/L,PROCEDURE,TREATED_BY,", 47 U/L,"
+PMC3897989_01,47 u/l,47 U/L,PROCEDURE,206.1 mumol/l,206.1 mumol/L,PROCEDURE,TREATED_BY,","
+PMC3897989_01,the serum liver enzymes,the serum liver enzymes,FINDING,bilirubin,bilirubin,PROCEDURE,TREATED_BY,and
+PMC3897989_01,the dose,the dose,FINDING,16 mg,16 mg,VALUE,HAS_VALUE,to 32 mg the morning and
+PMC3897989_01,16 mg,16 mg,VALUE,the laboratory values,the laboratory values,PROCEDURE,TREATED_BY,in the afternoon. And then
+PMC3897989_01,a repeat mri,A repeat MRI,PROCEDURE,remarkable reduction,remarkable reduction,PROCEDURE,TREATED_BY,showed
+PMC3897989_01,the igg,the IgG,FINDING,igm,IgM,PROCEDURE,TREATED_BY,and
+PMC3897989_01,134 u/l,134 U/L,PROCEDURE,82.8 mumol/l,82.8 mumol/L,PROCEDURE,TREATED_BY,","
+PMC3897989_01,the patient,the patient,PATIENT,red maculopapules,red maculopapules,PROCEDURE,UNDERWENT_PROCEDURE,developed
+PMC3897989_01,a chest x-ray,a chest X-ray,PROCEDURE,multiple nodules,multiple nodules,PROCEDURE,TREATED_BY,later showed
+PMC3897989_01,chest ct,Chest CT,PROCEDURE,multiple patchy shadows,multiple patchy shadows,PROCEDURE,TREATED_BY,displayed
+PMC3897989_01,ct-guided lung biopsy,CT-guided lung biopsy,PROCEDURE,neutrophil aggregation,neutrophil aggregation,PROCEDURE,TREATED_BY,showed
+PMC3897989_01,ct-guided lung biopsy,CT-guided lung biopsy,PROCEDURE,fibrous effusion,fibrous effusion,FINDING,SUPPORTS,showed neutrophil aggregation and
+PMC3897989_01,neutrophil aggregation,neutrophil aggregation,PROCEDURE,fibrous effusion,fibrous effusion,FINDING,SUPPORTS,and
+PMC3897989_01,thymosin,thymosin,PROCEDURE,the immune function,the immune function,FINDING,SUPPORTS,was injected twice week to restore
+PMC3897989_01,the liver function,The liver function,FINDING,immunological indices,immunological indices,PROCEDURE,TREATED_BY,and

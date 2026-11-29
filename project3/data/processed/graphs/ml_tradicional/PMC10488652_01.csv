@@ -1,0 +1,14 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC10488652_01,a mild self-limiting rash episode,a mild self-limiting rash episode,SYMPTOM,diarrhea,diarrhea,PROCEDURE,TREATED_BY,","
+PMC10488652_01,the patient,the patient,PATIENT,"mild pallor, icteric sclerae, supraclavicular and cervical adenopathies, synovitis","mild pallor, icteric sclerae, supraclavicular and cervical adenopathies, synovitis",SYMPTOM,HAS_SYMPTOM,had
+PMC10488652_01,the patient,The patient,PATIENT,a kidney biopsy,a kidney biopsy,PROCEDURE,UNDERWENT_PROCEDURE,"was anti-DNA negative,"
+PMC10488652_01,autoimmune hemolytic anemia,Autoimmune hemolytic anemia,PROCEDURE,a cold agglutinin titer,a cold agglutinin titer,PROCEDURE,TREATED_BY,was also confirmed laboratory data revealing
+PMC10488652_01,a cold agglutinin titer,a cold agglutinin titer,PROCEDURE,", hemoglobin 6.2 g/dl",", hemoglobin 6.2 g/dl",VALUE,HAS_VALUE,Positive dilution 1/128 at 4 C
+PMC10488652_01,", hemoglobin 6.2 g/dl",", hemoglobin 6.2 g/dl",VALUE,18.1%,18.1%,PROCEDURE,TREATED_BY,", hematocrit"
+PMC10488652_01,", hemoglobin 6.2 g/dl",", hemoglobin 6.2 g/dl",VALUE,monospecific direct antiglobulin,monospecific direct antiglobulin,PROCEDURE,TREATED_BY,", hematocrit 18.1% and"
+PMC10488652_01,the three cell lines,the three cell lines,FINDING,hematological recovery,hematological recovery,PROCEDURE,TREATED_BY,showed clinical improvement and
+PMC10488652_01,clinical improvement,clinical improvement,FINDING,hematological recovery,hematological recovery,PROCEDURE,TREATED_BY,and
+PMC10488652_01,renal function,Renal function,PROCEDURE,any other complications,any other complications,PROCEDURE,TREATED_BY,remained stable and did not present
+PMC10488652_01,the patient,The patient,PATIENT,outpatient treatment,outpatient treatment,PROCEDURE,UNDERWENT_PROCEDURE,was discharged from hospital after receiving
+PMC10488652_01,outpatient treatment,outpatient treatment,PROCEDURE,", hydroxychloroquine",", hydroxychloroquine",PROCEDURE,TREATED_BY,with prednisone at mg daily orally
+PMC10488652_01,she,She,PATIENT,steady progress,steady progress,PROCEDURE,UNDERWENT_PROCEDURE,made

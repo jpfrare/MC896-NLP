@@ -1,0 +1,41 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC6343374_01,a 6-day-old twin male infant weighing,A 6-day-old twin male infant weighing,PATIENT,2760 g,2760 g,PROCEDURE,UNDERWENT_PROCEDURE,
+PMC6343374_01,vsd,VSD,DIAGNOSIS,blood flow,blood flow,PROCEDURE,TREATED_BY,was closed with patch to reroute
+PMC6343374_01,the subclavian artery,the subclavian artery,FINDING,main pa trunk,main PA trunk,PROCEDURE,TREATED_BY,and the descending the homograft augmented
+PMC6343374_01,the descending aorta,the descending aorta,FINDING,main pa trunk,main PA trunk,PROCEDURE,TREATED_BY,were sewn to the homograft augmented
+PMC6343374_01,main pa trunk,main PA trunk,PROCEDURE,potential bronchial obstruction,potential bronchial obstruction,DIAGNOSIS,SUPPORTS,rather than the aorta to avoid
+PMC6343374_01,progressive worsening,progressive worsening,PROCEDURE,(peak pg 70 mmhg,(peak PG 70 mmHg,VALUE,HAS_VALUE,of pressure gradient proximal right PA
+PMC6343374_01,the patient's postoperative course,The patient's postoperative course,PATIENT,prolonged intubation,prolonged intubation,PROCEDURE,UNDERWENT_PROCEDURE,"was complicated with , which required"
+PMC6343374_01,the patient,The patient,PATIENT,54-day hospital,54-day hospital,VALUE,HAS_VALUE,was discharged from the hospital after
+PMC6343374_01,mild truncal valve regurgitation,mild truncal valve regurgitation,FINDING,excellent cardiac function,excellent cardiac function,PROCEDURE,TREATED_BY,", and mild homograft regurgitation and"
+PMC6343374_01,mild homograft regurgitation,mild homograft regurgitation,SYMPTOM,excellent cardiac function,excellent cardiac function,PROCEDURE,TREATED_BY,and
+PMC6343374_01,the previous study,The previous study,PROCEDURE,12.5% early deaths,12.5% early deaths,VALUE,HAS_VALUE,about patients with TAC-IAA showed
+PMC6343374_01,tac-iaa,TAC-IAA,PROCEDURE,large main pa truncal segment,large main PA truncal segment,FINDING,SUPPORTS,has
+PMC6343374_01,the both pulmonary arteries,the both pulmonary arteries,DIAGNOSIS,this main pa segment,this main PA segment,PROCEDURE,TREATED_BY,"were excised, patched, then"
+PMC6343374_01,this main pa segment,this main PA segment,PROCEDURE,a good conduit,a good conduit,PROCEDURE,TREATED_BY,becomes
+PMC6343374_01,augmentation technique,augmentation technique,PROCEDURE,direct anastomosis,direct anastomosis,PROCEDURE,TREATED_BY,rather than
+PMC6343374_01,augmentation technique,augmentation technique,PROCEDURE,possible bronchial compression,possible bronchial compression,PROCEDURE,TREATED_BY,rather than direct aorta to avoid
+PMC6343374_01,direct anastomosis,direct anastomosis,PROCEDURE,possible bronchial compression,possible bronchial compression,PROCEDURE,TREATED_BY,to the ascending aorta to avoid
+PMC6343374_01,the patient,the patient,PATIENT,proximal pa stenosis,proximal PA stenosis,PROCEDURE,UNDERWENT_PROCEDURE,developed
+PMC6343374_01,proximal pa stenosis,proximal PA stenosis,PROCEDURE,a balloon dilatation,a balloon dilatation,FINDING,SUPPORTS,", which was line and required"
+PMC6343374_01,stent insertion,stent insertion,PROCEDURE,his symptom,his symptom,PROCEDURE,TREATED_BY,might relief
+PMC6343374_01,stent insertion,stent insertion,PROCEDURE,self-expandable stent,self-expandable stent,PROCEDURE,TREATED_BY,might relief his symptom and
+PMC6343374_01,stent insertion,stent insertion,PROCEDURE,(5 mm x 20 mm,(5 mm x 20 mm,VALUE,HAS_VALUE,might relief his and self-expandable stent
+PMC6343374_01,his symptom,his symptom,PROCEDURE,(5 mm x 20 mm,(5 mm x 20 mm,VALUE,HAS_VALUE,and self-expandable stent
+PMC6343374_01,self-expandable stent,self-expandable stent,PROCEDURE,(5 mm x 20 mm,(5 mm x 20 mm,VALUE,HAS_VALUE,
+PMC6343374_01,follow-up intravascular ultrasound analysis,Follow-up intravascular ultrasound analysis,PROCEDURE,the minimum stent area,the minimum stent area,FINDING,SUPPORTS,showed that
+PMC6343374_01,these benefits,these benefits,PROCEDURE,a problem,a problem,PROCEDURE,TREATED_BY,created
+PMC6343374_01,bronchial compression,bronchial compression,PROCEDURE,[figure,[Figure,PROCEDURE,TREATED_BY,due to the with progressive worsening
+PMC6343374_01,this patient,this patient,PATIENT,bronchomalacia,bronchomalacia,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC6343374_01,this patient,this patient,PATIENT,prolonged mechanical ventilation,prolonged mechanical ventilation,PROCEDURE,UNDERWENT_PROCEDURE,"had bronchomalacia, which required"
+PMC6343374_01,bronchomalacia,bronchomalacia,PROCEDURE,prolonged mechanical ventilation,prolonged mechanical ventilation,PROCEDURE,TREATED_BY,", which required"
+PMC6343374_01,the patient,the patient,PATIENT,bronchomalacia,bronchomalacia,PROCEDURE,UNDERWENT_PROCEDURE,has
+PMC6343374_01,stent insertion,Stent insertion,PROCEDURE,priority,priority,PROCEDURE,TREATED_BY,may have
+PMC6343374_01,the authors,The authors,FINDING,they,they,PROCEDURE,TREATED_BY,certify that
+PMC6343374_01,the patients,The patients,PATIENT,their names,their names,PROCEDURE,UNDERWENT_PROCEDURE,understand that
+PMC6343374_01,the patients,The patients,PATIENT,initials,initials,PROCEDURE,UNDERWENT_PROCEDURE,understand that their names and
+PMC6343374_01,their names,their names,PROCEDURE,efforts,efforts,PROCEDURE,TREATED_BY,and initials will published and due
+PMC6343374_01,initials,initials,PROCEDURE,efforts,efforts,PROCEDURE,TREATED_BY,will not be published and due
+PMC6343374_01,efforts,efforts,PROCEDURE,their identity,their identity,PROCEDURE,TREATED_BY,will be made to conceal
+PMC6343374_01,efforts,efforts,PROCEDURE,anonymity,anonymity,PROCEDURE,TREATED_BY,"will be made identity, but"
+PMC6343374_01,their identity,their identity,PROCEDURE,anonymity,anonymity,PROCEDURE,TREATED_BY,", but"

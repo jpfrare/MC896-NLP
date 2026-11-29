@@ -1,0 +1,122 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC10106591_01,a 44-year-old female patient,A 44-year-old female patient,PATIENT,(er,(ER,PROCEDURE,UNDERWENT_PROCEDURE,presented to the emergency room
+PMC10106591_01,she,She,PATIENT,the chest pain,the chest pain,SYMPTOM,HAS_SYMPTOM,reported that
+PMC10106591_01,she,She,PATIENT,that,that,PROCEDURE,UNDERWENT_PROCEDURE,reported that the chest pain
+PMC10106591_01,she,She,PATIENT,she,she,PATIENT,HAS_SYMPTOM,reported that the 2 weeks before
+PMC10106591_01,the chest pain,the chest pain,SYMPTOM,that,that,PROCEDURE,TREATED_BY,
+PMC10106591_01,that,that,PROCEDURE,the er,the ER,FINDING,SUPPORTS,started 2 weeks before she attended
+PMC10106591_01,that,that,PROCEDURE,intermittent retrosternal pain,intermittent retrosternal pain,SYMPTOM,SUPPORTS,started 2 weeks the ER involved
+PMC10106591_01,she,she,PATIENT,the er,the ER,FINDING,HAS_SYMPTOM,attended
+PMC10106591_01,she,she,PATIENT,intermittent retrosternal pain,intermittent retrosternal pain,SYMPTOM,HAS_SYMPTOM,attended the ER involved
+PMC10106591_01,her medical history,Her medical history,PROCEDURE,hypertension,hypertension,DIAGNOSIS,SUPPORTS,included
+PMC10106591_01,her medical history,Her medical history,PROCEDURE,noncompliance,noncompliance,PROCEDURE,TREATED_BY,included hypertension for 7 years and
+PMC10106591_01,hypertension,hypertension,DIAGNOSIS,noncompliance,noncompliance,PROCEDURE,TREATED_BY,for 7 years and
+PMC10106591_01,hypertension,hypertension,DIAGNOSIS,150 mg/day,150 mg/day,VALUE,HAS_VALUE,"for 7 years (irbesartan,"
+PMC10106591_01,noncompliance,noncompliance,PROCEDURE,150 mg/day,150 mg/day,VALUE,HAS_VALUE,"with antihypertensives (irbesartan,"
+PMC10106591_01,she,She,PATIENT,abnormal glucose tolerance,abnormal glucose tolerance,PROCEDURE,UNDERWENT_PROCEDURE,also reported
+PMC10106591_01,physical examination,Physical examination,PROCEDURE,vitals,vitals,PROCEDURE,TREATED_BY,upon admission revealed that
+PMC10106591_01,vitals,vitals,PROCEDURE,(1 mm hg,(1 mm Hg,VALUE,HAS_VALUE,were all within pressure 105/51 mmHg
+PMC10106591_01,(1 mm hg,(1 mm Hg,VALUE,0.133 kpa,0.133 kPa,PROCEDURE,TREATED_BY,=
+PMC10106591_01,(1 mm hg,(1 mm Hg,VALUE,(hr,(HR,PROCEDURE,TREATED_BY,"= 0.133 kPa , heart rate"
+PMC10106591_01,0.133 kpa,0.133 kPa,PROCEDURE,(hr,(HR,PROCEDURE,TREATED_BY,"), heart rate"
+PMC10106591_01,0.133 kpa,0.133 kPa,PROCEDURE,respiratory rate,respiratory rate,FINDING,SUPPORTS,"), heart 56 beats/min,"
+PMC10106591_01,(hr,(HR,PROCEDURE,respiratory rate,respiratory rate,FINDING,SUPPORTS,") 56 beats/min,"
+PMC10106591_01,respiratory rate,respiratory rate,FINDING,(room air,(room air,PROCEDURE,TREATED_BY,"20 /min, at 99%"
+PMC10106591_01,cardiac and pulmonary examination,Cardiac and pulmonary examination,DIAGNOSIS,normal heart,normal heart,FINDING,SUPPORTS,revealed
+PMC10106591_01,the abdomen,The abdomen,PROCEDURE,nontender,nontender,PROCEDURE,TREATED_BY,was soft and
+PMC10106591_01,the electrocardiogram,The electrocardiogram,FINDING,(ecg,(ECG,PROCEDURE,TREATED_BY,
+PMC10106591_01,(ecg,(ECG,PROCEDURE,normal sinus rhythm,normal sinus rhythm,FINDING,SUPPORTS,) performed at rest showed
+PMC10106591_01,normal sinus rhythm,normal sinus rhythm,FINDING,(figure 1a,(Figure 1A,PROCEDURE,TREATED_BY,with no significant ST-T changes
+PMC10106591_01,normal sinus rhythm,normal sinus rhythm,FINDING,echocardiography,echocardiography,PROCEDURE,TREATED_BY,with no significant 1A);
+PMC10106591_01,(figure 1a,(Figure 1A,PROCEDURE,echocardiography,echocardiography,PROCEDURE,TREATED_BY,);
+PMC10106591_01,(figure 1a,(Figure 1A,PROCEDURE,a mildly thickened ventricular septum,a mildly thickened ventricular septum,PROCEDURE,TREATED_BY,); echocardiography the ER showed
+PMC10106591_01,echocardiography,echocardiography,PROCEDURE,a mildly thickened ventricular septum,a mildly thickened ventricular septum,PROCEDURE,TREATED_BY,completed in the ER showed
+PMC10106591_01,normal range,normal range,FINDING,55%-75%,55%-75%,PROCEDURE,TREATED_BY,:
+PMC10106591_01,er laboratory tests,ER laboratory tests,PROCEDURE,normal troponin,normal troponin,FINDING,SUPPORTS,indicated
+PMC10106591_01,normal troponin,normal troponin,FINDING,0-0.04 ng/ml,0-0.04 ng/mL,VALUE,HAS_VALUE,"I of 0.016 normal range,"
+PMC10106591_01,0-5.0 ng/ml,0-5.0 ng/mL,VALUE,myoglobin,myoglobin,PROCEDURE,TREATED_BY,"), and"
+PMC10106591_01,myoglobin,myoglobin,PROCEDURE,0-70.0 ng/ml,0-70.0 ng/mL,VALUE,HAS_VALUE,"of 14.1 ng/mL normal range,"
+PMC10106591_01,acute coronary syndrome,acute coronary syndrome,SYMPTOM,(acs,(ACS,PROCEDURE,TREATED_BY,
+PMC10106591_01,acute coronary syndrome,acute coronary syndrome,SYMPTOM,a loading dose,a loading dose,PROCEDURE,TREATED_BY,"(ACS) be excluded,"
+PMC10106591_01,(acs,(ACS,PROCEDURE,a loading dose,a loading dose,PROCEDURE,TREATED_BY,") cannot be excluded,"
+PMC10106591_01,a loading dose,a loading dose,PROCEDURE,(300 mg,(300 mg,VALUE,HAS_VALUE,of aspirin
+PMC10106591_01,a loading dose,a loading dose,PROCEDURE,clopidogrel,clopidogrel,PROCEDURE,TREATED_BY,of aspirin ( mg) +
+PMC10106591_01,a loading dose,a loading dose,PROCEDURE,(300 mg,(300 mg,VALUE,HAS_VALUE,of aspirin ( ) + clopidogrel
+PMC10106591_01,(300 mg,(300 mg,VALUE,clopidogrel,clopidogrel,PROCEDURE,TREATED_BY,) +
+PMC10106591_01,(300 mg,(300 mg,VALUE,(300 mg,(300 mg,VALUE,HAS_VALUE,) + clopidogrel
+PMC10106591_01,(300 mg,(300 mg,VALUE,coronary angiography,coronary angiography,PROCEDURE,TREATED_BY,) + clopidogrel was prescribed and
+PMC10106591_01,clopidogrel,clopidogrel,PROCEDURE,(300 mg,(300 mg,VALUE,HAS_VALUE,
+PMC10106591_01,clopidogrel,clopidogrel,PROCEDURE,coronary angiography,coronary angiography,PROCEDURE,TREATED_BY,(300 mg was prescribed and
+PMC10106591_01,clopidogrel,clopidogrel,PROCEDURE,(cag,(CAG,PROCEDURE,TREATED_BY,(300 mg and coronary angiography
+PMC10106591_01,(300 mg,(300 mg,VALUE,coronary angiography,coronary angiography,PROCEDURE,TREATED_BY,) was prescribed and
+PMC10106591_01,(300 mg,(300 mg,VALUE,(cag,(CAG,PROCEDURE,TREATED_BY,) was prescribed and coronary angiography
+PMC10106591_01,coronary angiography,coronary angiography,PROCEDURE,(cag,(CAG,PROCEDURE,TREATED_BY,
+PMC10106591_01,the patient,The patient,PATIENT,(ccu,(CCU,PROCEDURE,UNDERWENT_PROCEDURE,was then admitted cardiac care unit
+PMC10106591_01,her chest pain,her chest pain,SYMPTOM,ecg,ECG,PROCEDURE,TREATED_BY,"recurred, and monitoring"
+PMC10106591_01,her chest pain,her chest pain,SYMPTOM,st-segment elevation,ST-segment elevation,PROCEDURE,TREATED_BY,"recurred, and monitoring ECG revealed"
+PMC10106591_01,ecg,ECG,PROCEDURE,st-segment elevation,ST-segment elevation,PROCEDURE,TREATED_BY,revealed
+PMC10106591_01,ecg,ECG,PROCEDURE,av-b,AV-B,PROCEDURE,TREATED_BY,revealed ST-segment elevation II and complete
+PMC10106591_01,st-segment elevation,ST-segment elevation,PROCEDURE,av-b,AV-B,PROCEDURE,TREATED_BY,in lead II and complete
+PMC10106591_01,ecg,ECG,PROCEDURE,chest pain,chest pain,SYMPTOM,SUPPORTS,(near normal when
+PMC10106591_01,she,She,PATIENT,cag,CAG,PROCEDURE,UNDERWENT_PROCEDURE,received
+PMC10106591_01,normal left main branch,normal left main branch,FINDING,20%-30% stenosis,20%-30% stenosis,VALUE,HAS_VALUE,","
+PMC10106591_01,(lad,(LAD,PROCEDURE,30% stenosis,30% stenosis,VALUE,HAS_VALUE,"),"
+PMC10106591_01,(lad,(LAD,PROCEDURE,(d1,(D1,PROCEDURE,TREATED_BY,"), 30 first diagonal branch"
+PMC10106591_01,30% stenosis,30% stenosis,VALUE,(d1,(D1,PROCEDURE,TREATED_BY,at the first diagonal branch
+PMC10106591_01,(lcx,(LCX,PROCEDURE,20% stenosis,20% stenosis,VALUE,HAS_VALUE,"), and"
+PMC10106591_01,20% stenosis,20% stenosis,VALUE,(rca,(RCA,PROCEDURE,TREATED_BY,at the middle right coronary artery
+PMC10106591_01,(rca,(RCA,PROCEDURE,(figures,(Figures,PROCEDURE,TREATED_BY,)
+PMC10106591_01,(rca,(RCA,PROCEDURE,supplementary videos,Supplementary Videos,PROCEDURE,TREATED_BY,") (Figures ,F,"
+PMC10106591_01,(figures,(Figures,PROCEDURE,supplementary videos,Supplementary Videos,PROCEDURE,TREATED_BY,"2D,E,F,"
+PMC10106591_01,routine lab work,Routine lab work,PROCEDURE,white blood cell count,white blood cell count,FINDING,SUPPORTS,during hospitalization revealed that
+PMC10106591_01,routine lab work,Routine lab work,PROCEDURE,lipids,lipids,PROCEDURE,TREATED_BY,"during hospitalization revealed cell count,"
+PMC10106591_01,white blood cell count,white blood cell count,FINDING,lipids,lipids,PROCEDURE,TREATED_BY,","
+PMC10106591_01,white blood cell count,white blood cell count,FINDING,liver function,liver function,PROCEDURE,TREATED_BY,", lipids,"
+PMC10106591_01,white blood cell count,white blood cell count,FINDING,renal function,renal function,PROCEDURE,TREATED_BY,", lipids, liver function,"
+PMC10106591_01,lipids,lipids,PROCEDURE,liver function,liver function,PROCEDURE,TREATED_BY,","
+PMC10106591_01,lipids,lipids,PROCEDURE,renal function,renal function,PROCEDURE,TREATED_BY,", liver function,"
+PMC10106591_01,lipids,lipids,PROCEDURE,glycosylated hemoglobin,glycosylated hemoglobin,FINDING,SUPPORTS,", liver function renal function,"
+PMC10106591_01,lipids,lipids,PROCEDURE,electrolytes,electrolytes,PROCEDURE,TREATED_BY,", liver function glycosylated hemoglobin,"
+PMC10106591_01,liver function,liver function,PROCEDURE,renal function,renal function,PROCEDURE,TREATED_BY,","
+PMC10106591_01,liver function,liver function,PROCEDURE,glycosylated hemoglobin,glycosylated hemoglobin,FINDING,SUPPORTS,", renal function,"
+PMC10106591_01,liver function,liver function,PROCEDURE,electrolytes,electrolytes,PROCEDURE,TREATED_BY,", renal function glycosylated hemoglobin,"
+PMC10106591_01,liver function,liver function,PROCEDURE,thyroid function,thyroid function,PROCEDURE,TREATED_BY,", renal function , electrolytes,"
+PMC10106591_01,renal function,renal function,PROCEDURE,glycosylated hemoglobin,glycosylated hemoglobin,FINDING,SUPPORTS,","
+PMC10106591_01,renal function,renal function,PROCEDURE,electrolytes,electrolytes,PROCEDURE,TREATED_BY,", glycosylated hemoglobin,"
+PMC10106591_01,renal function,renal function,PROCEDURE,thyroid function,thyroid function,PROCEDURE,TREATED_BY,", glycosylated hemoglobin, electrolytes,"
+PMC10106591_01,renal function,renal function,PROCEDURE,coagulation function,coagulation function,PROCEDURE,TREATED_BY,", glycosylated hemoglobin thyroid function,"
+PMC10106591_01,glycosylated hemoglobin,glycosylated hemoglobin,FINDING,electrolytes,electrolytes,PROCEDURE,TREATED_BY,","
+PMC10106591_01,glycosylated hemoglobin,glycosylated hemoglobin,FINDING,thyroid function,thyroid function,PROCEDURE,TREATED_BY,", electrolytes,"
+PMC10106591_01,glycosylated hemoglobin,glycosylated hemoglobin,FINDING,coagulation function,coagulation function,PROCEDURE,TREATED_BY,", electrolytes, thyroid function,"
+PMC10106591_01,electrolytes,electrolytes,PROCEDURE,thyroid function,thyroid function,PROCEDURE,TREATED_BY,","
+PMC10106591_01,electrolytes,electrolytes,PROCEDURE,coagulation function,coagulation function,PROCEDURE,TREATED_BY,", thyroid function,"
+PMC10106591_01,electrolytes,electrolytes,PROCEDURE,erythrocyte sedimentation rate,erythrocyte sedimentation rate,FINDING,SUPPORTS,", thyroid function coagulation function,"
+PMC10106591_01,thyroid function,thyroid function,PROCEDURE,coagulation function,coagulation function,PROCEDURE,TREATED_BY,","
+PMC10106591_01,thyroid function,thyroid function,PROCEDURE,erythrocyte sedimentation rate,erythrocyte sedimentation rate,FINDING,SUPPORTS,", coagulation function,"
+PMC10106591_01,thyroid function,thyroid function,PROCEDURE,d-dimers,D-dimers,PROCEDURE,TREATED_BY,", coagulation function sedimentation rate,"
+PMC10106591_01,thyroid function,thyroid function,PROCEDURE,cytokines,cytokines,PROCEDURE,TREATED_BY,", coagulation function , D-dimers,"
+PMC10106591_01,coagulation function,coagulation function,PROCEDURE,erythrocyte sedimentation rate,erythrocyte sedimentation rate,FINDING,SUPPORTS,","
+PMC10106591_01,coagulation function,coagulation function,PROCEDURE,d-dimers,D-dimers,PROCEDURE,TREATED_BY,", erythrocyte sedimentation rate,"
+PMC10106591_01,coagulation function,coagulation function,PROCEDURE,cytokines,cytokines,PROCEDURE,TREATED_BY,", erythrocyte sedimentation , D-dimers,"
+PMC10106591_01,coagulation function,coagulation function,PROCEDURE,urinalysis,urinalysis,PROCEDURE,TREATED_BY,", erythrocyte sedimentation cytokines, and"
+PMC10106591_01,erythrocyte sedimentation rate,erythrocyte sedimentation rate,FINDING,d-dimers,D-dimers,PROCEDURE,TREATED_BY,","
+PMC10106591_01,erythrocyte sedimentation rate,erythrocyte sedimentation rate,FINDING,cytokines,cytokines,PROCEDURE,TREATED_BY,", D-dimers,"
+PMC10106591_01,erythrocyte sedimentation rate,erythrocyte sedimentation rate,FINDING,urinalysis,urinalysis,PROCEDURE,TREATED_BY,", D-dimers, cytokines, and"
+PMC10106591_01,d-dimers,D-dimers,PROCEDURE,cytokines,cytokines,PROCEDURE,TREATED_BY,","
+PMC10106591_01,repeated troponin,Repeated troponin,PROCEDURE,(0.031 ng/ml,(0.031 ng/mL,VALUE,HAS_VALUE,
+PMC10106591_01,repeated troponin,Repeated troponin,PROCEDURE,ecg,ECG,PROCEDURE,TREATED_BY,(0.031 ng/mL) and
+PMC10106591_01,(0.031 ng/ml,(0.031 ng/mL,VALUE,ecg,ECG,PROCEDURE,TREATED_BY,) and
+PMC10106591_01,the patient,The patient,PATIENT,diltiazem sustained-release capsules,diltiazem sustained-release capsules,PROCEDURE,UNDERWENT_PROCEDURE,was then prescribed
+PMC10106591_01,the patient,The patient,PATIENT,twice per day,twice per day,VALUE,HAS_VALUE,"was then prescribed 90 mg,"
+PMC10106591_01,diltiazem sustained-release capsules,diltiazem sustained-release capsules,PROCEDURE,twice per day,twice per day,VALUE,HAS_VALUE,"(90 mg,"
+PMC10106591_01,diltiazem sustained-release capsules,diltiazem sustained-release capsules,PROCEDURE,an antiplatelet medication,an antiplatelet medication,PROCEDURE,TREATED_BY,"(90 mg day),"
+PMC10106591_01,twice per day,twice per day,VALUE,an antiplatelet medication,an antiplatelet medication,PROCEDURE,TREATED_BY,"),"
+PMC10106591_01,twice per day,twice per day,VALUE,100 mg,100 mg,VALUE,HAS_VALUE,"), an (aspirin,"
+PMC10106591_01,an antiplatelet medication,an antiplatelet medication,PROCEDURE,100 mg,100 mg,VALUE,HAS_VALUE,"(aspirin,"
+PMC10106591_01,100 mg,100 mg,VALUE,lipid-regulating medication,lipid-regulating medication,PROCEDURE,TREATED_BY,"per day), and"
+PMC10106591_01,100 mg,100 mg,VALUE,20 mg,20 mg,VALUE,HAS_VALUE,"per day) (atorvastatin,"
+PMC10106591_01,lipid-regulating medication,lipid-regulating medication,PROCEDURE,20 mg,20 mg,VALUE,HAS_VALUE,"(atorvastatin,"
+PMC10106591_01,myocardial ischemia,myocardial ischemia,PROCEDURE,discomfort,discomfort,PROCEDURE,TREATED_BY,", the patient chest pain or"
+PMC10106591_01,the patient,the patient,PATIENT,chest pain,chest pain,SYMPTOM,HAS_SYMPTOM,no longer had
+PMC10106591_01,the patient,the patient,PATIENT,discomfort,discomfort,PROCEDURE,UNDERWENT_PROCEDURE,no longer had chest pain or
+PMC10106591_01,chest pain,chest pain,SYMPTOM,discomfort,discomfort,PROCEDURE,TREATED_BY,or

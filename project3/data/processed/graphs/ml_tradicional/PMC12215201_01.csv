@@ -1,0 +1,41 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC12215201_01,swollen abdomen,swollen abdomen,PROCEDURE,appetite,appetite,PROCEDURE,TREATED_BY,", decreased"
+PMC12215201_01,pain,pain,SYMPTOM,medical attention,medical attention,PROCEDURE,TREATED_BY,in his abdomen him to seek
+PMC12215201_01,him,him,PATIENT,medical attention,medical attention,PROCEDURE,UNDERWENT_PROCEDURE,to seek
+PMC12215201_01,the patient,The patient,PATIENT,any medical care,any medical care,PROCEDURE,UNDERWENT_PROCEDURE,never sought
+PMC12215201_01,his social history,His social history,PROCEDURE,smoking tobacco,smoking tobacco,PROCEDURE,TREATED_BY,"was negative for alcohol consumption,"
+PMC12215201_01,the patient,the patient,PATIENT,in no acute distress,in no acute distress,SYMPTOM,HAS_SYMPTOM,"was afebrile, stable, and"
+PMC12215201_01,physical examination,Physical examination,PROCEDURE,a diffusely tender,a diffusely tender,PROCEDURE,TREATED_BY,revealed
+PMC12215201_01,physical examination,Physical examination,PROCEDURE,abdomen,abdomen,PROCEDURE,TREATED_BY,revealed a diffusely tender and distended
+PMC12215201_01,physical examination,Physical examination,PROCEDURE,dullness,dullness,PROCEDURE,TREATED_BY,revealed a diffusely abdomen with shifting
+PMC12215201_01,a diffusely tender,a diffusely tender,PROCEDURE,dullness,dullness,PROCEDURE,TREATED_BY,and distended abdomen with shifting
+PMC12215201_01,laboratory results,Laboratory results,PROCEDURE,hemoglobin,hemoglobin,FINDING,SUPPORTS,showed
+PMC12215201_01,laboratory results,Laboratory results,PROCEDURE,platelet count,platelet count,FINDING,SUPPORTS,"showed hemoglobin 6.1 g/dL,"
+PMC12215201_01,platelet count,platelet count,FINDING,alkaline phosphatase,alkaline phosphatase,PROCEDURE,TREATED_BY,"63 x 103/mm3 3.2 mg/dL,"
+PMC12215201_01,alkaline phosphatase,alkaline phosphatase,PROCEDURE,ast 305 iu/l,AST 305 IU/L,PROCEDURE,TREATED_BY,"315 IU/L,"
+PMC12215201_01,multiple solid masses,multiple solid masses,PROCEDURE,2.5 x 2.7 x 2.1 cm,2.5 x 2.7 x 2.1 cm,VALUE,HAS_VALUE,in the liver extensive one measuring
+PMC12215201_01,the patient,The patient,PATIENT,red blood cells,red blood cells,FINDING,HAS_SYMPTOM,received packed
+PMC12215201_01,the patient,The patient,PATIENT,anemia,anemia,PROCEDURE,UNDERWENT_PROCEDURE,received packed red platelets for worsening
+PMC12215201_01,red blood cells,red blood cells,FINDING,anemia,anemia,PROCEDURE,TREATED_BY,and platelets for worsening
+PMC12215201_01,red blood cells,red blood cells,FINDING,thrombocytopenia,thrombocytopenia,PROCEDURE,TREATED_BY,and platelets for worsening anemia and
+PMC12215201_01,red blood cells,red blood cells,FINDING,during his hospital,during his hospital,PROCEDURE,TREATED_BY,"and platelets for , respectively,"
+PMC12215201_01,thrombocytopenia,thrombocytopenia,PROCEDURE,during his hospital,during his hospital,PROCEDURE,TREATED_BY,", respectively,"
+PMC12215201_01,the patient,The patient,PATIENT,paracentesis,paracentesis,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC12215201_01,the ascitic fluid protein,The ascitic fluid protein,FINDING,2 g/dl,2 g/dL,VALUE,HAS_VALUE,was 1 g/dL and
+PMC12215201_01,2 g/dl,2 g/dL,VALUE,(saag,(SAAG,PROCEDURE,TREATED_BY,with serum ascitic albumin gradient
+PMC12215201_01,the possible primary,the possible primary,FINDING,a colonoscopy,a colonoscopy,PROCEDURE,TREATED_BY,","
+PMC12215201_01,esophagogastroduodenoscopy,Esophagogastroduodenoscopy,PROCEDURE,multiple erythematous nodular lesions,multiple erythematous nodular lesions,FINDING,SUPPORTS,demonstrated
+PMC12215201_01,video capsule endoscopy,Video capsule endoscopy,PROCEDURE,numerous metastatic lesions,numerous metastatic lesions,FINDING,SUPPORTS,showed
+PMC12215201_01,the patient,The patient,PATIENT,more platelet transfusions,more platelet transfusions,PROCEDURE,UNDERWENT_PROCEDURE,received
+PMC12215201_01,the patient,The patient,PATIENT,thrombocytopenia,thrombocytopenia,PROCEDURE,UNDERWENT_PROCEDURE,received more platelet transfusions for worsening
+PMC12215201_01,more platelet transfusions,more platelet transfusions,PROCEDURE,thrombocytopenia,thrombocytopenia,PROCEDURE,TREATED_BY,for worsening
+PMC12215201_01,the patient,The patient,PATIENT,liver biopsy,liver biopsy,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC12215201_01,the patient,The patient,PATIENT,small aggregates,small aggregates,DIAGNOSIS,HAS_SYMPTOM,"underwent liver biopsy, which showed"
+PMC12215201_01,the patient,The patient,PATIENT,vascular channels,vascular channels,PROCEDURE,UNDERWENT_PROCEDURE,underwent liver biopsy aggregates of anastomosing
+PMC12215201_01,liver biopsy,liver biopsy,PROCEDURE,small aggregates,small aggregates,DIAGNOSIS,SUPPORTS,", which showed"
+PMC12215201_01,liver biopsy,liver biopsy,PROCEDURE,vascular channels,vascular channels,PROCEDURE,TREATED_BY,", which showed aggregates of anastomosing"
+PMC12215201_01,small aggregates,small aggregates,DIAGNOSIS,vascular channels,vascular channels,PROCEDURE,TREATED_BY,of anastomosing
+PMC12215201_01,the patient,The patient,PATIENT,pleurx catheter placement,Pleurx catheter placement,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC12215201_01,the patient,the patient,PATIENT,intravascular coagulation,intravascular coagulation,PROCEDURE,UNDERWENT_PROCEDURE,developed disseminated
+PMC12215201_01,the patient,the patient,PATIENT,a cardiac arrest,a cardiac arrest,PROCEDURE,UNDERWENT_PROCEDURE,developed disseminated intravascular complication and suffered
+PMC12215201_01,intravascular coagulation,intravascular coagulation,PROCEDURE,a cardiac arrest,a cardiac arrest,PROCEDURE,TREATED_BY,as a complication and suffered

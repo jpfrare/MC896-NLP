@@ -1,0 +1,41 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC12832199_01,she,She,PATIENT,multiple episodes,multiple episodes,PROCEDURE,UNDERWENT_PROCEDURE,had experienced
+PMC12832199_01,she,She,PATIENT,a significant medical history,a significant medical history,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC12832199_01,she,she,PATIENT,a left hemicolectomy,a left hemicolectomy,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC12832199_01,she,she,PATIENT,recurrent stoma prolapse,recurrent stoma prolapse,SYMPTOM,HAS_SYMPTOM,experienced
+PMC12832199_01,she,she,PATIENT,colonic resections,colonic resections,PROCEDURE,UNDERWENT_PROCEDURE,"experienced recurrent stoma , which required"
+PMC12832199_01,she,she,PATIENT,stoma revisions,stoma revisions,PROCEDURE,UNDERWENT_PROCEDURE,experienced recurrent stoma colonic resections and
+PMC12832199_01,recurrent stoma prolapse,recurrent stoma prolapse,SYMPTOM,colonic resections,colonic resections,PROCEDURE,TREATED_BY,", which required"
+PMC12832199_01,recurrent stoma prolapse,recurrent stoma prolapse,SYMPTOM,stoma revisions,stoma revisions,PROCEDURE,TREATED_BY,", which required colonic resections and"
+PMC12832199_01,laboratory investigations,Laboratory investigations,PROCEDURE,leukocytosis,leukocytosis,PROCEDURE,TREATED_BY,revealed
+PMC12832199_01,9.6 g/dl,9.6 g/dL,VALUE,(2.8 g/dl,(2.8 g/dL,VALUE,HAS_VALUE,"), hypoalbuminemia"
+PMC12832199_01,(2.8 g/dl,(2.8 g/dL,VALUE,2.2 mg/dl,2.2 mg/dL,VALUE,HAS_VALUE,"), and (creatinine,"
+PMC12832199_01,the hernial orifice,The hernial orifice,FINDING,6.5 cm,6.5 cm,VALUE,HAS_VALUE,measured
+PMC12832199_01,the hernial orifice,The hernial orifice,FINDING,5.5 cm,5.5 cm,VALUE,HAS_VALUE,measured 6.5 cm craniocaudal direction and
+PMC12832199_01,6.5 cm,6.5 cm,VALUE,5.5 cm,5.5 cm,VALUE,HAS_VALUE,in the craniocaudal direction and
+PMC12832199_01,the tube,The tube,PROCEDURE,a large amount,a large amount,FINDING,SUPPORTS,initially drained
+PMC12832199_01,the tube,The tube,PROCEDURE,the output,the output,FINDING,SUPPORTS,"initially drained a fluid, but"
+PMC12832199_01,clinical stability,clinical stability,PROCEDURE,elective parastomal hernia repair,elective parastomal hernia repair,PROCEDURE,TREATED_BY,","
+PMC12832199_01,given her history,Given her history,PROCEDURE,further colonic resection,further colonic resection,PROCEDURE,TREATED_BY,"of multiple colonic stoma prolapse,"
+PMC12832199_01,relocation,relocation,PROCEDURE,excessive shortening,excessive shortening,PROCEDURE,TREATED_BY,of the stoma would have risked
+PMC12832199_01,the laparoscopic sugarbaker technique,the laparoscopic Sugarbaker technique,PROCEDURE,the most appropriate option,the most appropriate option,FINDING,SUPPORTS,was deemed
+PMC12832199_01,the most appropriate option,the most appropriate option,FINDING,stoma prolapse,stoma prolapse,PROCEDURE,TREATED_BY,to prevent both parastomal herniation and
+PMC12832199_01,both recurrent parastomal herniation,both recurrent parastomal herniation,SYMPTOM,stoma prolapse,stoma prolapse,PROCEDURE,TREATED_BY,and
+PMC12832199_01,the patient,The patient,PATIENT,laparoscopic sugarbaker repair,laparoscopic Sugarbaker repair,PROCEDURE,UNDERWENT_PROCEDURE,subsequently underwent
+PMC12832199_01,reduction,Reduction,PROCEDURE,the left gastrocolic ligament,the left gastrocolic ligament,FINDING,SUPPORTS,"of the incarcerated ; therefore,"
+PMC12832199_01,the left gastrocolic ligament,the left gastrocolic ligament,FINDING,reduction,reduction,PROCEDURE,TREATED_BY,adjacent to the divided to facilitate
+PMC12832199_01,a safe distance,a safe distance,PROCEDURE,further traction,further traction,PROCEDURE,TREATED_BY,from the stoma and prevent
+PMC12832199_01,the defect,The defect,FINDING,a running barbed suture,a running barbed suture,PROCEDURE,TREATED_BY,was closed using
+PMC12832199_01,the defect,The defect,FINDING,potential space,potential space,PROCEDURE,TREATED_BY,was closed using suture to eliminate
+PMC12832199_01,a running barbed suture,a running barbed suture,PROCEDURE,potential space,potential space,PROCEDURE,TREATED_BY,to eliminate
+PMC12832199_01,excessive tension,excessive tension,PROCEDURE,mesenteric perfusion,mesenteric perfusion,FINDING,SUPPORTS,to preserve
+PMC12832199_01,laparoscopic sugarbaker repair,laparoscopic Sugarbaker repair,PROCEDURE,an intraperitoneal mesh,an intraperitoneal mesh,PROCEDURE,TREATED_BY,was performed using
+PMC12832199_01,laparoscopic sugarbaker repair,laparoscopic Sugarbaker repair,PROCEDURE,5 cm,5 cm,VALUE,HAS_VALUE,was performed using tailored to achieve
+PMC12832199_01,an intraperitoneal mesh,an intraperitoneal mesh,PROCEDURE,5 cm,5 cm,VALUE,HAS_VALUE,tailored to achieve
+PMC12832199_01,endoscopy,Endoscopy,PROCEDURE,chronic gastritis,chronic gastritis,DIAGNOSIS,SUPPORTS,performed on day 27 revealed
+PMC12832199_01,endoscopy,Endoscopy,PROCEDURE,linear duodenal ulceration,linear duodenal ulceration,PROCEDURE,TREATED_BY,performed on day chronic gastritis and
+PMC12832199_01,chronic gastritis,chronic gastritis,DIAGNOSIS,linear duodenal ulceration,linear duodenal ulceration,PROCEDURE,TREATED_BY,and
+PMC12832199_01,the gastric body,The gastric body,DIAGNOSIS,antrum,antrum,PROCEDURE,TREATED_BY,and
+PMC12832199_01,antrum,antrum,PROCEDURE,impaired distension,impaired distension,SYMPTOM,SUPPORTS,also showed
+PMC12832199_01,the mesh,the mesh,FINDING,itself,itself,PROCEDURE,TREATED_BY,
+PMC12832199_01,itself,itself,PROCEDURE,the proximal colon,the proximal colon,FINDING,SUPPORTS,"was not clearly visualized,"

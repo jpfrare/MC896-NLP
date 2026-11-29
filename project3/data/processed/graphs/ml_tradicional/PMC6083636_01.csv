@@ -1,0 +1,7 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC6083636_01,external physical examination,external physical examination,PROCEDURE,obvious signs,obvious signs,PROCEDURE,TREATED_BY,did not reveal
+PMC6083636_01,parents,Parents,PROCEDURE,glasses,glasses,PROCEDURE,TREATED_BY,reported that
+PMC6083636_01,cycloplegic refraction,Cycloplegic refraction,PROCEDURE,(cicloplegicedol 10 mg/ml,(Cicloplegicedol 10 mg/ml,VALUE,HAS_VALUE,
+PMC6083636_01,cycloplegic refraction,Cycloplegic refraction,PROCEDURE,(re,(RE,PROCEDURE,TREATED_BY,(Cicloplegicedol 10 the right eye
+PMC6083636_01,(cicloplegicedol 10 mg/ml,(Cicloplegicedol 10 mg/ml,VALUE,(re,(RE,PROCEDURE,TREATED_BY,) in the right eye
+PMC6083636_01,(re,(RE,PROCEDURE,in the left eye (le) plano/-3.50,in the left eye (LE) plano/-3.50,PROCEDURE,TREATED_BY,) was plano/-2.50 x 10 and

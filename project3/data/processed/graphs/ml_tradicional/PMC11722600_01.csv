@@ -1,0 +1,38 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC11722600_01,she,She,PATIENT,no fever,no fever,SYMPTOM,HAS_SYMPTOM,had
+PMC11722600_01,she,She,PATIENT,genitourinary symptoms,genitourinary symptoms,PROCEDURE,UNDERWENT_PROCEDURE,had no fever or
+PMC11722600_01,no fever,no fever,SYMPTOM,genitourinary symptoms,genitourinary symptoms,PROCEDURE,TREATED_BY,or
+PMC11722600_01,physical examination,Physical examination,PROCEDURE,abdominal pain,abdominal pain,SYMPTOM,SUPPORTS,revealed
+PMC11722600_01,mcburney's point,McBurney's point,PROCEDURE,the obturator sign,the obturator sign,FINDING,SUPPORTS,was positive and
+PMC11722600_01,laboratory results,Laboratory results,PROCEDURE,white blood cells,white blood cells,FINDING,SUPPORTS,showed
+PMC11722600_01,white blood cells,white blood cells,FINDING,"3800-10,000/mm3","3800-10,000/mm3",VALUE,HAS_VALUE,at 8800/mm3 ( (NR)
+PMC11722600_01,"3800-10,000/mm3","3800-10,000/mm3",VALUE,(crp,(CRP,PROCEDURE,TREATED_BY,"), C-reactive protein"
+PMC11722600_01,"3800-10,000/mm3","3800-10,000/mm3",VALUE,(nr <5 mg/l,(NR <5 mg/L,VALUE,HAS_VALUE,"), C-reactive at 55 mg/L"
+PMC11722600_01,c-reactive protein,C-reactive protein,FINDING,(crp,(CRP,PROCEDURE,TREATED_BY,
+PMC11722600_01,c-reactive protein,C-reactive protein,FINDING,(nr <5 mg/l,(NR <5 mg/L,VALUE,HAS_VALUE,(CRP) at 55 mg/L
+PMC11722600_01,(crp,(CRP,PROCEDURE,(nr <5 mg/l,(NR <5 mg/L,VALUE,HAS_VALUE,) at 55 mg/L
+PMC11722600_01,(nr <5 mg/l,(NR <5 mg/L,VALUE,(nr,(NR,PROCEDURE,TREATED_BY,"), erythrocyte at 29 mm/h"
+PMC11722600_01,(nr <5 mg/l,(NR <5 mg/L,VALUE,3-20 mm/h,3-20 mm/h,VALUE,HAS_VALUE,"), erythrocyte mm/h (NR"
+PMC11722600_01,(nr,(NR,PROCEDURE,3-20 mm/h,3-20 mm/h,VALUE,HAS_VALUE,
+PMC11722600_01,abdominal and pelvic ultrasound,Abdominal and pelvic ultrasound,SYMPTOM,(pod,(POD,PROCEDURE,TREATED_BY,showed only free Pouch of Douglas
+PMC11722600_01,only free fluid,only free fluid,FINDING,(pod,(POD,PROCEDURE,TREATED_BY,in the Pouch of Douglas
+PMC11722600_01,abdominal ct,Abdominal CT,SYMPTOM,image 1b,Image 1B,PROCEDURE,TREATED_BY,"with intravenous contrast Image 1A,"
+PMC11722600_01,image 1b,Image 1B,PROCEDURE,an enlarged cecal appendix,an enlarged cecal appendix,PROCEDURE,TREATED_BY,) revealed
+PMC11722600_01,image 1b,Image 1B,PROCEDURE,8 mm,8 mm,VALUE,HAS_VALUE,) revealed an cecal appendix measuring
+PMC11722600_01,an enlarged cecal appendix,an enlarged cecal appendix,PROCEDURE,8 mm,8 mm,VALUE,HAS_VALUE,measuring
+PMC11722600_01,laparoscopic exploration,Laparoscopic exploration,PROCEDURE,phlegmonous appendicitis,phlegmonous appendicitis,PROCEDURE,TREATED_BY,"was decided, which revealed"
+PMC11722600_01,phlegmonous appendicitis,phlegmonous appendicitis,PROCEDURE,the appendix,the appendix,FINDING,SUPPORTS,"without peritonitis, showing"
+PMC11722600_01,a laparoscopic appendectomy,A laparoscopic appendectomy,PROCEDURE,gynecology,gynecology,PROCEDURE,TREATED_BY,"was performed successfully, and"
+PMC11722600_01,the patient,The patient,PATIENT,an uneventful postoperative course,an uneventful postoperative course,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC11722600_01,histopathology,Histopathology,PROCEDURE,the presence,the presence,FINDING,SUPPORTS,of the appendix describes
+PMC11722600_01,a hallmark,a hallmark,PROCEDURE,that,that,PROCEDURE,TREATED_BY,of endometriosis; of recent bleeding
+PMC11722600_01,a hallmark,a hallmark,PROCEDURE,active involvement,active involvement,PROCEDURE,TREATED_BY,of endometriosis; bleeding that suggests
+PMC11722600_01,that,that,PROCEDURE,active involvement,active involvement,PROCEDURE,TREATED_BY,suggests
+PMC11722600_01,hemorrhage,hemorrhage,FINDING,endometrial stroma,endometrial stroma,PROCEDURE,TREATED_BY,from ectopic endometrial it also described
+PMC11722600_01,endometrial stroma,endometrial stroma,PROCEDURE,(image,(Image,PROCEDURE,TREATED_BY,within the muscular layer
+PMC11722600_01,endometrial stroma,endometrial stroma,PROCEDURE,image,Image,PROCEDURE,TREATED_BY,"within the muscular Image 2,"
+PMC11722600_01,(image,(Image,PROCEDURE,image,Image,PROCEDURE,TREATED_BY,"2,"
+PMC11722600_01,(image,(Image,PROCEDURE,image,Image,PROCEDURE,TREATED_BY,"2, Image 3,"
+PMC11722600_01,image,Image,PROCEDURE,image,Image,PROCEDURE,TREATED_BY,"3,"
+PMC11722600_01,the fallopian tube histology,The fallopian tube histology,PROCEDURE,endometrial glands,endometrial glands,PROCEDURE,TREATED_BY,showed
+PMC11722600_01,the fallopian tube histology,The fallopian tube histology,PROCEDURE,stroma,stroma,PROCEDURE,TREATED_BY,showed endometrial glands and

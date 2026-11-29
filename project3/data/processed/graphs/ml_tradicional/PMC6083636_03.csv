@@ -1,0 +1,7 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC6083636_03,cover-test,Cover-test,PROCEDURE,an intermittent exotropia,an intermittent exotropia,PROCEDURE,TREATED_BY,at near showed
+PMC6083636_03,cover-test,Cover-test,PROCEDURE,that,that,PROCEDURE,TREATED_BY,at near showed an intermittent exotropia
+PMC6083636_03,an intermittent exotropia,an intermittent exotropia,PROCEDURE,that,that,PROCEDURE,TREATED_BY,
+PMC6083636_03,an intermittent exotropia,an intermittent exotropia,PROCEDURE,horizontal nystagmus,horizontal nystagmus,PROCEDURE,TREATED_BY,that is shown Figure 1;
+PMC6083636_03,that,that,PROCEDURE,horizontal nystagmus,horizontal nystagmus,PROCEDURE,TREATED_BY,is shown in Figure 1;
+PMC6083636_03,a good evidence,A good evidence,PROCEDURE,nystagmus,nystagmus,PROCEDURE,TREATED_BY,that

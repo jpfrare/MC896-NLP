@@ -1,0 +1,37 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC7086412_01,a 34-year-old gravida,A 34-year-old gravida,PATIENT,abortus one,abortus one,VALUE,HAS_VALUE,"two,"
+PMC7086412_01,a 34-year-old gravida,A 34-year-old gravida,PATIENT,para,para,PROCEDURE,UNDERWENT_PROCEDURE,"two, abortus one,"
+PMC7086412_01,abortus one,abortus one,VALUE,para,para,PROCEDURE,TREATED_BY,","
+PMC7086412_01,three days,three days,VALUE,gestational age,gestational age,PROCEDURE,TREATED_BY,estimated
+PMC7086412_01,who,who,PROCEDURE,her pregnancy,her pregnancy,PROCEDURE,TREATED_BY,had been managing
+PMC7086412_01,(hemoglobin a1c,(hemoglobin A1c,FINDING,serial blood glucose monitoring,serial blood glucose monitoring,PROCEDURE,TREATED_BY,") was performed pregnant, and"
+PMC7086412_01,partial thromboplastin time,partial thromboplastin time,FINDING,thyroid stimulating hormone,thyroid stimulating hormone,PROCEDURE,TREATED_BY,", fibrinogen level hemoglobin A1c,"
+PMC7086412_01,fibrinogen level,fibrinogen level,FINDING,thyroid stimulating hormone,thyroid stimulating hormone,PROCEDURE,TREATED_BY,", hemoglobin A1c,"
+PMC7086412_01,hemoglobin a1c,hemoglobin A1c,FINDING,thyroid stimulating hormone,thyroid stimulating hormone,PROCEDURE,TREATED_BY,","
+PMC7086412_01,hemoglobin a1c,hemoglobin A1c,FINDING,kleihauer-betke,Kleihauer-Betke,PROCEDURE,TREATED_BY,", thyroid stimulating drug screen,"
+PMC7086412_01,thyroid stimulating hormone,thyroid stimulating hormone,PROCEDURE,urine drug screen,urine drug screen,DIAGNOSIS,SUPPORTS,","
+PMC7086412_01,thyroid stimulating hormone,thyroid stimulating hormone,PROCEDURE,kleihauer-betke,Kleihauer-Betke,PROCEDURE,TREATED_BY,", urine drug screen,"
+PMC7086412_01,thyroid stimulating hormone,thyroid stimulating hormone,PROCEDURE,rapid plasma reagin,rapid plasma reagin,PROCEDURE,TREATED_BY,", urine drug , Kleihauer-Betke,"
+PMC7086412_01,urine drug screen,urine drug screen,DIAGNOSIS,kleihauer-betke,Kleihauer-Betke,PROCEDURE,TREATED_BY,","
+PMC7086412_01,urine drug screen,urine drug screen,DIAGNOSIS,rapid plasma reagin,rapid plasma reagin,PROCEDURE,TREATED_BY,", Kleihauer-Betke,"
+PMC7086412_01,kleihauer-betke,Kleihauer-Betke,PROCEDURE,rapid plasma reagin,rapid plasma reagin,PROCEDURE,TREATED_BY,","
+PMC7086412_01,kleihauer-betke,Kleihauer-Betke,PROCEDURE,parvovirus b19 antibodies,parvovirus B19 antibodies,FINDING,SUPPORTS,", rapid plasma reagin,"
+PMC7086412_01,kleihauer-betke,Kleihauer-Betke,PROCEDURE,cytomegalovirus antibodies,cytomegalovirus antibodies,FINDING,SUPPORTS,", rapid plasma B19 antibodies,"
+PMC7086412_01,rapid plasma reagin,rapid plasma reagin,PROCEDURE,parvovirus b19 antibodies,parvovirus B19 antibodies,FINDING,SUPPORTS,","
+PMC7086412_01,rapid plasma reagin,rapid plasma reagin,PROCEDURE,cytomegalovirus antibodies,cytomegalovirus antibodies,FINDING,SUPPORTS,", parvovirus B19 antibodies,"
+PMC7086412_01,rapid plasma reagin,rapid plasma reagin,PROCEDURE,lupus anticoagulant antibodies,lupus anticoagulant antibodies,FINDING,SUPPORTS,", parvovirus B19 cytomegalovirus antibodies,"
+PMC7086412_01,lupus anticoagulant antibodies,lupus anticoagulant antibodies,FINDING,factor v leiden mutation,factor V Leiden mutation,PROCEDURE,TREATED_BY,", beta-2 glycoprotein anticardiolipin antibodies,"
+PMC7086412_01,beta-2 glycoprotein antibodies,beta-2 glycoprotein antibodies,FINDING,factor v leiden mutation,factor V Leiden mutation,PROCEDURE,TREATED_BY,", anticardiolipin antibodies,"
+PMC7086412_01,beta-2 glycoprotein antibodies,beta-2 glycoprotein antibodies,FINDING,prothrombin gene mutation g20210a,prothrombin gene mutation G20210A,PROCEDURE,TREATED_BY,", anticardiolipin antibodies mutation, and"
+PMC7086412_01,anticardiolipin antibodies,anticardiolipin antibodies,FINDING,factor v leiden mutation,factor V Leiden mutation,PROCEDURE,TREATED_BY,","
+PMC7086412_01,anticardiolipin antibodies,anticardiolipin antibodies,FINDING,prothrombin gene mutation g20210a,prothrombin gene mutation G20210A,PROCEDURE,TREATED_BY,", factor V mutation, and"
+PMC7086412_01,no prepregnancy hemoglobin a1c,No prepregnancy hemoglobin A1c,FINDING,random glucose values,random glucose values,PROCEDURE,TREATED_BY,or
+PMC7086412_01,the patient,The patient,PATIENT,an induction,an induction,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC7086412_01,she,She,PATIENT,criteria,criteria,PROCEDURE,UNDERWENT_PROCEDURE,met
+PMC7086412_01,she,She,PATIENT,dilation,dilation,PROCEDURE,UNDERWENT_PROCEDURE,progressed to complete
+PMC7086412_01,she,She,PATIENT,0 station,0 station,PROCEDURE,UNDERWENT_PROCEDURE,progressed to complete dilation and
+PMC7086412_01,the patient,the patient,PATIENT,assistance,assistance,PROCEDURE,UNDERWENT_PROCEDURE,requested
+PMC7086412_01,forceps,Forceps,PROCEDURE,the fetal head,the fetal head,FINDING,SUPPORTS,were applied and successful in delivering
+PMC7086412_01,mcroberts,McRoberts,PROCEDURE,the dystocia,the dystocia,FINDING,SUPPORTS,maneuver with suprapubic did not relieve
+PMC7086412_01,the rubin ii,The Rubin II,FINDING,wood's screw maneuvers,Wood's Screw maneuvers,PROCEDURE,TREATED_BY,and
+PMC7086412_01,these maneuvers,These maneuvers,PROCEDURE,as the fetal head,as the fetal head,FINDING,SUPPORTS,were not repeated the delivery room

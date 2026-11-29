@@ -1,0 +1,43 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC10521634_01,the patient,the patient,PATIENT,(up to 7 stools/day,(up to 7 stools/day,VALUE,HAS_VALUE,was readmitted for bloody diarrhea
+PMC10521634_01,the colonoscopy,The colonoscopy,PROCEDURE,extensive colitis,extensive colitis,PROCEDURE,TREATED_BY,showed
+PMC10521634_01,laboratory findings,Laboratory findings,PROCEDURE,a hemoglobin (hb) level,a hemoglobin (Hb) level,FINDING,SUPPORTS,showed
+PMC10521634_01,laboratory findings,Laboratory findings,PROCEDURE,a platelet count,a platelet count,FINDING,SUPPORTS,"showed a hemoglobin of 11.5g/dl,"
+PMC10521634_01,any infections,any infections,PROCEDURE,300 mg,300 mg,VALUE,HAS_VALUE,and VDZ
+PMC10521634_01,vdz,VDZ,PROCEDURE,300 mg,300 mg,VALUE,HAS_VALUE,
+PMC10521634_01,venous thrombosis prophylaxis,Venous thrombosis prophylaxis,DIAGNOSIS,(lmwh,(LMWH,PROCEDURE,TREATED_BY,was also started molecular weight heparin
+PMC10521634_01,mild thrombocytosis,mild thrombocytosis,SYMPTOM,ferritin,ferritin,PROCEDURE,TREATED_BY,", and normal Hb,"
+PMC10521634_01,mild thrombocytosis,mild thrombocytosis,SYMPTOM,crp,CRP,PROCEDURE,TREATED_BY,", and normal , ferritin,"
+PMC10521634_01,normal hb,normal Hb,FINDING,ferritin,ferritin,PROCEDURE,TREATED_BY,","
+PMC10521634_01,normal hb,normal Hb,FINDING,crp,CRP,PROCEDURE,TREATED_BY,", ferritin,"
+PMC10521634_01,ferritin,ferritin,PROCEDURE,crp,CRP,PROCEDURE,TREATED_BY,","
+PMC10521634_01,ferritin,ferritin,PROCEDURE,albumin levels,albumin levels,FINDING,SUPPORTS,", CRP, FC, and"
+PMC10521634_01,crp,CRP,PROCEDURE,albumin levels,albumin levels,FINDING,SUPPORTS,", FC, and"
+PMC10521634_01,a colonoscopy,A colonoscopy,PROCEDURE,erythema,erythema,PROCEDURE,TREATED_BY,is performed showing
+PMC10521634_01,a colonoscopy,A colonoscopy,PROCEDURE,a large amount,a large amount,FINDING,SUPPORTS,is performed showing erythema and
+PMC10521634_01,erythema,erythema,PROCEDURE,a large amount,a large amount,FINDING,SUPPORTS,and
+PMC10521634_01,a ct scan,a CT scan,PROCEDURE,active diffuse arterial,active diffuse arterial,FINDING,SUPPORTS,is performed showing
+PMC10521634_01,the histopathology report,The histopathology report,FINDING,malignancy,malignancy,PROCEDURE,TREATED_BY,of the resected did not identify
+PMC10521634_01,the histopathology report,The histopathology report,FINDING,dysplasia,dysplasia,PROCEDURE,TREATED_BY,of the resected identify malignancy or
+PMC10521634_01,malignancy,malignancy,PROCEDURE,dysplasia,dysplasia,PROCEDURE,TREATED_BY,or
+PMC10521634_01,malignancy,malignancy,PROCEDURE,severe and continuous active disease,severe and continuous active disease,DIAGNOSIS,SUPPORTS,"or dysplasia, but it showed"
+PMC10521634_01,dysplasia,dysplasia,PROCEDURE,severe and continuous active disease,severe and continuous active disease,DIAGNOSIS,SUPPORTS,", but it showed"
+PMC10521634_01,the patient,the patient,PATIENT,minor rectal bleeding,minor rectal bleeding,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC10521634_01,the patient,the patient,PATIENT,without any hemodynamic repercussions,without any hemodynamic repercussions,PROCEDURE,UNDERWENT_PROCEDURE,"had minor rectal bleeding, but"
+PMC10521634_01,minor rectal bleeding,minor rectal bleeding,PROCEDURE,without any hemodynamic repercussions,without any hemodynamic repercussions,PROCEDURE,TREATED_BY,", but"
+PMC10521634_01,the clinical outcome,The clinical outcome,FINDING,ifx-b therapy,IFX-B therapy,PROCEDURE,TREATED_BY,"was favorable, discharged and continued"
+PMC10521634_01,the patient,the patient,PATIENT,ifx-b therapy,IFX-B therapy,PROCEDURE,UNDERWENT_PROCEDURE,was discharged and continued
+PMC10521634_01,three months,Three months,VALUE,a septic complication,a septic complication,PROCEDURE,TREATED_BY,into IFX-B treatment the patient developed
+PMC10521634_01,the patient,the patient,PATIENT,a septic complication,a septic complication,PROCEDURE,UNDERWENT_PROCEDURE,developed
+PMC10521634_01,the patient,the patient,PATIENT,an abdominal abscess,an abdominal abscess,SYMPTOM,HAS_SYMPTOM,"developed a septic complication,"
+PMC10521634_01,a septic complication,a septic complication,PROCEDURE,an abdominal abscess,an abdominal abscess,SYMPTOM,SUPPORTS,","
+PMC10521634_01,the patient,The patient,PATIENT,a ct scan,a CT scan,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC10521634_01,the endoscopy report,The endoscopy report,PROCEDURE,mayo 2 lesions,Mayo 2 lesions,FINDING,SUPPORTS,showed
+PMC10521634_01,the endoscopy report,The endoscopy report,PROCEDURE,active disease,active disease,DIAGNOSIS,SUPPORTS,"showed Mayo 2 lesions, confirming"
+PMC10521634_01,the dosing interval,the dosing interval,FINDING,azathioprine,azathioprine,PROCEDURE,TREATED_BY,for IFX-B to weeks and add
+PMC10521634_01,the dosing interval,the dosing interval,FINDING,(aza,(AZA,PROCEDURE,TREATED_BY,for IFX-B to and add azathioprine
+PMC10521634_01,azathioprine,azathioprine,PROCEDURE,(aza,(AZA,PROCEDURE,TREATED_BY,
+PMC10521634_01,24 weeks,24 weeks,VALUE,(inf-b+aza,(INF-B+AZA,PROCEDURE,TREATED_BY,into combo treatment
+PMC10521634_01,(inf-b+aza,(INF-B+AZA,PROCEDURE,the surgical team,the surgical team,PROCEDURE,TREATED_BY,"), endoscopic was achieved allowing"
+PMC10521634_01,the surgical team,the surgical team,PROCEDURE,a restorative procedure,a restorative procedure,PROCEDURE,TREATED_BY,to perform
+PMC10521634_01,the surgical team,the surgical team,PROCEDURE,anastomosis,anastomosis,PROCEDURE,TREATED_BY,to perform a restorative procedure and

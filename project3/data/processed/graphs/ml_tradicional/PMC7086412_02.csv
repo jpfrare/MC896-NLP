@@ -1,0 +1,21 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC7086412_02,a 31-year-old gravida,A 31-year-old gravida,PATIENT,one,one,VALUE,HAS_VALUE,
+PMC7086412_02,a 31-year-old gravida,A 31-year-old gravida,PATIENT,para,para,PROCEDURE,UNDERWENT_PROCEDURE,"one,"
+PMC7086412_02,one,one,VALUE,para,para,PROCEDURE,TREATED_BY,","
+PMC7086412_02,one day,one day,VALUE,gestational age,gestational age,PROCEDURE,TREATED_BY,estimated
+PMC7086412_02,she,She,PATIENT,an intrauterine fetal demise,an intrauterine fetal demise,PROCEDURE,UNDERWENT_PROCEDURE,was found to have
+PMC7086412_02,she,she,PATIENT,a hemoglobin a1c measurement,a hemoglobin A1c measurement,FINDING,HAS_SYMPTOM,had undergone
+PMC7086412_02,she,she,PATIENT,50-gram glucose tolerance test,50-gram glucose tolerance test,PROCEDURE,UNDERWENT_PROCEDURE,had undergone a A1c measurement and
+PMC7086412_02,a hemoglobin a1c measurement,a hemoglobin A1c measurement,FINDING,50-gram glucose tolerance test,50-gram glucose tolerance test,PROCEDURE,TREATED_BY,and
+PMC7086412_02,50-gram glucose tolerance test,50-gram glucose tolerance test,PROCEDURE,gestational age,gestational age,PROCEDURE,TREATED_BY,at her first (nine weeks
+PMC7086412_02,her hemoglobin a1c,Her hemoglobin A1c,FINDING,her early gtt,her early GTT,PROCEDURE,TREATED_BY,"was nondiagnostic ( ), but"
+PMC7086412_02,she,She,PATIENT,a repeat three-hour gtt,a repeat three-hour GTT,PROCEDURE,UNDERWENT_PROCEDURE,was advised to undergo
+PMC7086412_02,the patient,The patient,PATIENT,an induction,an induction,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC7086412_02,she,She,PATIENT,criteria,criteria,PROCEDURE,UNDERWENT_PROCEDURE,met
+PMC7086412_02,she,She,PATIENT,dilation,dilation,PROCEDURE,UNDERWENT_PROCEDURE,progressed to complete
+PMC7086412_02,mcroberts,McRoberts,PROCEDURE,the dystocia,the dystocia,FINDING,SUPPORTS,maneuver with suprapubic did not relieve
+PMC7086412_02,the rubin ii,The Rubin II,FINDING,wood's screw maneuvers,Wood's Screw maneuvers,PROCEDURE,TREATED_BY,and
+PMC7086412_02,the patient,The patient,PATIENT,the shoulder,the shoulder,FINDING,HAS_SYMPTOM,was rotated into Gaskin position but
+PMC7086412_02,the patient,The patient,PATIENT,suprapubic pressure,suprapubic pressure,DIAGNOSIS,HAS_SYMPTOM,was turned back McRoberts position where
+PMC7086412_02,a posterior axilla sling,A posterior axilla sling,PROCEDURE,a pediatric feeding tube,a pediatric feeding tube,PROCEDURE,TREATED_BY,was placed using
+PMC7086412_02,traction,Traction,PROCEDURE,the posterior shoulder,the posterior shoulder,FINDING,SUPPORTS,on the sling successful in delivering

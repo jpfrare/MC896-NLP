@@ -1,0 +1,41 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC10405809_01,a 55-year-old female,A 55-year-old female,PATIENT,10 kg weight,10 kg weight,VALUE,HAS_VALUE,presented with progressive solids and lost
+PMC10405809_01,she,She,PATIENT,pain,pain,SYMPTOM,HAS_SYMPTOM,had heartburn and epigastric burning
+PMC10405809_01,pain,pain,SYMPTOM,over-the-counter acid-suppressive medications,over-the-counter acid-suppressive medications,PROCEDURE,TREATED_BY,during the past which she took
+PMC10405809_01,she,she,PATIENT,over-the-counter acid-suppressive medications,over-the-counter acid-suppressive medications,PROCEDURE,UNDERWENT_PROCEDURE,took
+PMC10405809_01,she,She,PATIENT,a history,a history,PROCEDURE,UNDERWENT_PROCEDURE,denied
+PMC10405809_01,she,She,PATIENT,a caustic substance,a caustic substance,PROCEDURE,UNDERWENT_PROCEDURE,denied a history of ingesting
+PMC10405809_01,she,She,PATIENT,radiotherapy,radiotherapy,PROCEDURE,UNDERWENT_PROCEDURE,"denied a history caustic substance,"
+PMC10405809_01,a history,a history,PROCEDURE,a caustic substance,a caustic substance,PROCEDURE,TREATED_BY,of ingesting
+PMC10405809_01,a history,a history,PROCEDURE,radiotherapy,radiotherapy,PROCEDURE,TREATED_BY,"of ingesting a caustic substance,"
+PMC10405809_01,a history,a history,PROCEDURE,atopy,atopy,PROCEDURE,TREATED_BY,"of ingesting a , radiotherapy,"
+PMC10405809_01,a caustic substance,a caustic substance,PROCEDURE,radiotherapy,radiotherapy,PROCEDURE,TREATED_BY,","
+PMC10405809_01,a caustic substance,a caustic substance,PROCEDURE,atopy,atopy,PROCEDURE,TREATED_BY,", radiotherapy,"
+PMC10405809_01,radiotherapy,radiotherapy,PROCEDURE,atopy,atopy,PROCEDURE,TREATED_BY,","
+PMC10405809_01,none,None,PROCEDURE,any gastrointestinal disease,any gastrointestinal disease,DIAGNOSIS,SUPPORTS,of her family members had
+PMC10405809_01,she,She,PATIENT,a smoker,a smoker,PROCEDURE,UNDERWENT_PROCEDURE,was neither an alcoholic nor
+PMC10405809_01,she,She,PATIENT,significant lymph node enlargement,significant lymph node enlargement,PROCEDURE,UNDERWENT_PROCEDURE,did not have
+PMC10405809_01,blood investigations,Blood investigations,PROCEDURE,hemoglobin,hemoglobin,FINDING,SUPPORTS,showed
+PMC10405809_01,blood investigations,Blood investigations,PROCEDURE,total leukocyte,total leukocyte,FINDING,SUPPORTS,"showed hemoglobin 8.8 gm/dL,"
+PMC10405809_01,hemoglobin,hemoglobin,FINDING,platelet,platelet,PROCEDURE,TREATED_BY,"8.8 gm/dL, x 109/L,"
+PMC10405809_01,total leukocyte,total leukocyte,FINDING,platelet,platelet,PROCEDURE,TREATED_BY,"count 6.4 x 109/L,"
+PMC10405809_01,platelet,platelet,PROCEDURE,serum ferritin 8.1 microg/l. peripheral smear,serum ferritin 8.1 microg/L. Peripheral smear,FINDING,SUPPORTS,"counts 510 x 109/L, and"
+PMC10405809_01,serum ferritin 8.1 microg/l. peripheral smear,serum ferritin 8.1 microg/L. Peripheral smear,FINDING,microcytic,microcytic,PROCEDURE,TREATED_BY,showed
+PMC10405809_01,microcytic,microcytic,PROCEDURE,hypochromic red blood cells,hypochromic red blood cells,FINDING,SUPPORTS,and
+PMC10405809_01,gastroesophageal reflux disease,gastroesophageal reflux disease,DIAGNOSIS,(gerd,(GERD,PROCEDURE,TREATED_BY,
+PMC10405809_01,kjd,KJD,PROCEDURE,a homogenous circumferential wall thickening,a homogenous circumferential wall thickening,FINDING,SUPPORTS,and showed
+PMC10405809_01,profound weight loss,profound weight loss,SYMPTOM,anemia,anemia,PROCEDURE,TREATED_BY,and
+PMC10405809_01,profound weight loss,profound weight loss,SYMPTOM,suspicion,suspicion,PROCEDURE,TREATED_BY,and anemia raised
+PMC10405809_01,anemia,anemia,PROCEDURE,suspicion,suspicion,PROCEDURE,TREATED_BY,raised
+PMC10405809_01,anemia,anemia,PROCEDURE,the long duration,the long duration,FINDING,SUPPORTS,"raised suspicion of malignancy,"
+PMC10405809_01,suspicion,suspicion,PROCEDURE,the long duration,the long duration,FINDING,SUPPORTS,"of malignancy,"
+PMC10405809_01,suspicion,suspicion,PROCEDURE,benign ct scan characteristics,benign CT scan characteristics,PROCEDURE,TREATED_BY,"of malignancy, of symptoms,"
+PMC10405809_01,the long duration,the long duration,FINDING,benign ct scan characteristics,benign CT scan characteristics,PROCEDURE,TREATED_BY,"of symptoms,"
+PMC10405809_01,the long duration,the long duration,FINDING,biopsy,biopsy,PROCEDURE,TREATED_BY,"of symptoms, characteristics, and"
+PMC10405809_01,benign ct scan characteristics,benign CT scan characteristics,PROCEDURE,peptic stricture,peptic stricture,PROCEDURE,TREATED_BY,", and biopsy stricture site confirmed"
+PMC10405809_01,biopsy,biopsy,PROCEDURE,peptic stricture,peptic stricture,PROCEDURE,TREATED_BY,from the stricture site confirmed
+PMC10405809_01,the patient,The patient,PATIENT,three cre balloon dilatation sessions,three CRE balloon dilatation sessions,FINDING,HAS_SYMPTOM,underwent
+PMC10405809_01,she,she,PATIENT,7 kg weight,7 kg weight,SYMPTOM,HAS_SYMPTOM,gained
+PMC10405809_01,she,she,PATIENT,feeds,feeds,PROCEDURE,UNDERWENT_PROCEDURE,"gained 7 kg , could take"
+PMC10405809_01,7 kg weight,7 kg weight,SYMPTOM,feeds,feeds,PROCEDURE,TREATED_BY,", could take"
+PMC10405809_01,7 kg weight,7 kg weight,SYMPTOM,her repeat hemoglobin,her repeat hemoglobin,PROCEDURE,TREATED_BY,", could take normally, and"

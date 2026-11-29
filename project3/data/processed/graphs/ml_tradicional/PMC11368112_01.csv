@@ -1,0 +1,76 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC11368112_01,a 35-year-old male,A 35-year-old male,PATIENT,fever,fever,SYMPTOM,HAS_SYMPTOM,with a 2-day chest tightness and
+PMC11368112_01,his medical history,His medical history,PROCEDURE,lower extremity venous thrombosis,lower extremity venous thrombosis,DIAGNOSIS,SUPPORTS,included
+PMC11368112_01,his medical history,His medical history,PROCEDURE,pulmonary nodules,pulmonary nodules,DIAGNOSIS,SUPPORTS,"included lower extremity venous thrombosis,"
+PMC11368112_01,his medical history,His medical history,PROCEDURE,cardiac surgery,cardiac surgery,PROCEDURE,TREATED_BY,"included lower extremity pulmonary nodules,"
+PMC11368112_01,lower extremity venous thrombosis,lower extremity venous thrombosis,DIAGNOSIS,pulmonary nodules,pulmonary nodules,DIAGNOSIS,TREATED_BY,","
+PMC11368112_01,lower extremity venous thrombosis,lower extremity venous thrombosis,DIAGNOSIS,cardiac surgery,cardiac surgery,PROCEDURE,TREATED_BY,", pulmonary nodules,"
+PMC11368112_01,lower extremity venous thrombosis,lower extremity venous thrombosis,DIAGNOSIS,hypertension,hypertension,DIAGNOSIS,TREATED_BY,", pulmonary nodules surgery, and"
+PMC11368112_01,pulmonary nodules,pulmonary nodules,DIAGNOSIS,cardiac surgery,cardiac surgery,PROCEDURE,TREATED_BY,","
+PMC11368112_01,pulmonary nodules,pulmonary nodules,DIAGNOSIS,hypertension,hypertension,DIAGNOSIS,TREATED_BY,", cardiac surgery, and"
+PMC11368112_01,cardiac surgery,cardiac surgery,PROCEDURE,hypertension,hypertension,DIAGNOSIS,SUPPORTS,", and"
+PMC11368112_01,his physical examination,His physical examination,PROCEDURE,a temperature,a temperature,FINDING,SUPPORTS,revealed
+PMC11368112_01,the laboratory results,The laboratory results,PROCEDURE,wbc,WBC,PROCEDURE,TREATED_BY,were as follows:
+PMC11368112_01,the laboratory results,The laboratory results,PROCEDURE,12.65 x 109/l,12.65 x 109/L,VALUE,HAS_VALUE,"were as follows: WBC,"
+PMC11368112_01,the laboratory results,The laboratory results,PROCEDURE,neutrophils,neutrophils,PROCEDURE,TREATED_BY,were as follows x 109/L;
+PMC11368112_01,wbc,WBC,PROCEDURE,12.65 x 109/l,12.65 x 109/L,VALUE,HAS_VALUE,","
+PMC11368112_01,wbc,WBC,PROCEDURE,neutrophils,neutrophils,PROCEDURE,TREATED_BY,", 12.65 x 109/L;"
+PMC11368112_01,wbc,WBC,PROCEDURE,85%,85%,PROCEDURE,TREATED_BY,", 12.65 x ; neutrophils,"
+PMC11368112_01,wbc,WBC,PROCEDURE,crp,CRP,PROCEDURE,TREATED_BY,", 12.65 x 85%;"
+PMC11368112_01,12.65 x 109/l,12.65 x 109/L,VALUE,neutrophils,neutrophils,PROCEDURE,TREATED_BY,;
+PMC11368112_01,12.65 x 109/l,12.65 x 109/L,VALUE,85%,85%,PROCEDURE,TREATED_BY,"; neutrophils,"
+PMC11368112_01,12.65 x 109/l,12.65 x 109/L,VALUE,crp,CRP,PROCEDURE,TREATED_BY,"; neutrophils, 85%;"
+PMC11368112_01,12.65 x 109/l,12.65 x 109/L,VALUE,65 mg/l,65 mg/L,VALUE,HAS_VALUE,"; neutrophils, ; CRP,"
+PMC11368112_01,neutrophils,neutrophils,PROCEDURE,85%,85%,PROCEDURE,TREATED_BY,","
+PMC11368112_01,neutrophils,neutrophils,PROCEDURE,crp,CRP,PROCEDURE,TREATED_BY,", 85%;"
+PMC11368112_01,neutrophils,neutrophils,PROCEDURE,65 mg/l,65 mg/L,VALUE,HAS_VALUE,", 85%; CRP,"
+PMC11368112_01,neutrophils,neutrophils,PROCEDURE,esr,ESR,PROCEDURE,TREATED_BY,", 85% 65 mg/L;"
+PMC11368112_01,85%,85%,PROCEDURE,crp,CRP,PROCEDURE,TREATED_BY,;
+PMC11368112_01,85%,85%,PROCEDURE,65 mg/l,65 mg/L,VALUE,HAS_VALUE,"; CRP,"
+PMC11368112_01,85%,85%,PROCEDURE,esr,ESR,PROCEDURE,TREATED_BY,"; CRP, 65 mg/L;"
+PMC11368112_01,85%,85%,PROCEDURE,55 mm/h,55 mm/h,VALUE,HAS_VALUE,"; CRP, ; ESR,"
+PMC11368112_01,crp,CRP,PROCEDURE,65 mg/l,65 mg/L,VALUE,HAS_VALUE,","
+PMC11368112_01,crp,CRP,PROCEDURE,esr,ESR,PROCEDURE,TREATED_BY,", 65 mg/L;"
+PMC11368112_01,crp,CRP,PROCEDURE,55 mm/h,55 mm/h,VALUE,HAS_VALUE,", 65 mg/L; ESR,"
+PMC11368112_01,crp,CRP,PROCEDURE,d-dimer,D-dimer,PROCEDURE,TREATED_BY,", 65 mg/L mm/h; and"
+PMC11368112_01,65 mg/l,65 mg/L,VALUE,esr,ESR,PROCEDURE,TREATED_BY,;
+PMC11368112_01,65 mg/l,65 mg/L,VALUE,55 mm/h,55 mm/h,VALUE,HAS_VALUE,"; ESR,"
+PMC11368112_01,65 mg/l,65 mg/L,VALUE,d-dimer,D-dimer,PROCEDURE,TREATED_BY,"; ESR, mm/h; and"
+PMC11368112_01,65 mg/l,65 mg/L,VALUE,26.12 mg/l. venous ultrasound,26.12 mg/L. Venous ultrasound,VALUE,HAS_VALUE,"; ESR, and D-dimer,"
+PMC11368112_01,esr,ESR,PROCEDURE,55 mm/h,55 mm/h,VALUE,HAS_VALUE,","
+PMC11368112_01,esr,ESR,PROCEDURE,d-dimer,D-dimer,PROCEDURE,TREATED_BY,", 55 mm/h; and"
+PMC11368112_01,esr,ESR,PROCEDURE,26.12 mg/l. venous ultrasound,26.12 mg/L. Venous ultrasound,VALUE,HAS_VALUE,", 55 mm/h and D-dimer,"
+PMC11368112_01,55 mm/h,55 mm/h,VALUE,d-dimer,D-dimer,PROCEDURE,TREATED_BY,; and
+PMC11368112_01,55 mm/h,55 mm/h,VALUE,26.12 mg/l. venous ultrasound,26.12 mg/L. Venous ultrasound,VALUE,HAS_VALUE,"; and D-dimer,"
+PMC11368112_01,d-dimer,D-dimer,PROCEDURE,26.12 mg/l. venous ultrasound,26.12 mg/L. Venous ultrasound,VALUE,HAS_VALUE,","
+PMC11368112_01,d-dimer,D-dimer,PROCEDURE,thrombosis,thrombosis,DIAGNOSIS,SUPPORTS,", 26.12 mg/L. Venous ultrasound revealed"
+PMC11368112_01,ecg,ECG,PROCEDURE,sinus tachycardia,sinus tachycardia,PROCEDURE,TREATED_BY,indicated
+PMC11368112_01,pulmonary cta,Pulmonary CTA,DIAGNOSIS,embolism,embolism,PROCEDURE,TREATED_BY,indicated
+PMC11368112_01,his fever,his fever,SYMPTOM,a peak,a peak,PROCEDURE,TREATED_BY,"persisted, reaching"
+PMC11368112_01,the patient,The patient,PATIENT,a similar high fever,a similar high fever,SYMPTOM,HAS_SYMPTOM,reported experiencing
+PMC11368112_01,surgery,surgery,PROCEDURE,an intracardiac mass,an intracardiac mass,FINDING,SUPPORTS,to remove
+PMC11368112_01,intraoperative findings,Intraoperative findings,PROCEDURE,a 3 x 3 cm cystic mass,a 3 x 3 cm cystic mass,VALUE,HAS_VALUE,revealed
+PMC11368112_01,intraoperative findings,Intraoperative findings,PROCEDURE,yellow cloudy,yellow cloudy,PROCEDURE,TREATED_BY,revealed a 3 cystic mass containing
+PMC11368112_01,a 3 x 3 cm cystic mass,a 3 x 3 cm cystic mass,VALUE,yellow cloudy,yellow cloudy,PROCEDURE,TREATED_BY,containing
+PMC11368112_01,yellow cloudy,yellow cloudy,PROCEDURE,fluid,fluid,FINDING,SUPPORTS,
+PMC11368112_01,intraoperative cryopathologic analysis,Intraoperative cryopathologic analysis,PROCEDURE,inflammatory exudation,inflammatory exudation,PROCEDURE,TREATED_BY,indicated
+PMC11368112_01,inflammatory exudation,inflammatory exudation,PROCEDURE,(figure 2b,(Figure 2b,PROCEDURE,TREATED_BY,with necrotic tissue of inflammatory cells
+PMC11368112_01,physical examination,Physical examination,PROCEDURE,multiple ulcers,multiple ulcers,PROCEDURE,TREATED_BY,revealed
+PMC11368112_01,examination,Examination,PROCEDURE,multiple ulcers,multiple ulcers,PROCEDURE,TREATED_BY,of the oropharynx indicated
+PMC11368112_01,the patient,the patient,PATIENT,a skin biopsy,a skin biopsy,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC11368112_01,the patient,the patient,PATIENT,epidermal ulceration,epidermal ulceration,PROCEDURE,UNDERWENT_PROCEDURE,"underwent a skin , which revealed"
+PMC11368112_01,a skin biopsy,a skin biopsy,PROCEDURE,epidermal ulceration,epidermal ulceration,PROCEDURE,TREATED_BY,", which revealed"
+PMC11368112_01,a skin biopsy,a skin biopsy,PROCEDURE,(figure 2c,(Figure 2c,PROCEDURE,TREATED_BY,", which revealed ulceration with lipofuscinosis"
+PMC11368112_01,rheumatology,rheumatology,PROCEDURE,cardiac microvascular surgery,cardiac microvascular surgery,PROCEDURE,TREATED_BY,","
+PMC11368112_01,rheumatology,rheumatology,PROCEDURE,pathology,pathology,PROCEDURE,TREATED_BY,", cardiac microvascular surgery,"
+PMC11368112_01,rheumatology,rheumatology,PROCEDURE,dermatology,dermatology,PROCEDURE,TREATED_BY,", cardiac microvascular , pathology,"
+PMC11368112_01,rheumatology,rheumatology,PROCEDURE,vascular surgery,vascular surgery,PROCEDURE,TREATED_BY,", cardiac microvascular , dermatology,"
+PMC11368112_01,cardiac microvascular surgery,cardiac microvascular surgery,PROCEDURE,pathology,pathology,PROCEDURE,TREATED_BY,","
+PMC11368112_01,cardiac microvascular surgery,cardiac microvascular surgery,PROCEDURE,dermatology,dermatology,PROCEDURE,TREATED_BY,", pathology,"
+PMC11368112_01,cardiac microvascular surgery,cardiac microvascular surgery,PROCEDURE,vascular surgery,vascular surgery,PROCEDURE,TREATED_BY,", pathology, dermatology,"
+PMC11368112_01,pathology,pathology,PROCEDURE,dermatology,dermatology,PROCEDURE,TREATED_BY,","
+PMC11368112_01,pathology,pathology,PROCEDURE,vascular surgery,vascular surgery,PROCEDURE,TREATED_BY,", dermatology,"
+PMC11368112_01,dermatology,dermatology,PROCEDURE,vascular surgery,vascular surgery,PROCEDURE,TREATED_BY,","
+PMC11368112_01,ultrasonography,ultrasonography,PROCEDURE,(icbd,(ICBD,PROCEDURE,TREATED_BY,", based on Behcet's Disease"
+PMC11368112_01,the patient's temperature,The patient's temperature,PATIENT,treatment,treatment,PROCEDURE,UNDERWENT_PROCEDURE,normalized rapidly after starting
+PMC11368112_01,the patient's temperature,The patient's temperature,PATIENT,crp,CRP,PROCEDURE,UNDERWENT_PROCEDURE,normalized rapidly after with ESR and

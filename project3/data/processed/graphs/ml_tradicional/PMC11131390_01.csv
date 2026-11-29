@@ -1,0 +1,40 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC11131390_01,thyroid function tests,thyroid function tests,PROCEDURE,mild overt hyperthyroidism,mild overt hyperthyroidism,SYMPTOM,SUPPORTS,revealing
+PMC11131390_01,thyroid function tests,thyroid function tests,PROCEDURE,tsh,TSH,PROCEDURE,TREATED_BY,revealing mild overt hyperthyroidism:
+PMC11131390_01,thyroid function tests,thyroid function tests,PROCEDURE,0.01 microiu/l,0.01 microIU/L,PROCEDURE,TREATED_BY,revealing mild overt : TSH =
+PMC11131390_01,thyroid function tests,thyroid function tests,PROCEDURE,(normal 0.27-4.2 microiu/l,(Normal 0.27-4.2 microIU/L,FINDING,SUPPORTS,revealing mild overt = 0.01 microIU/L
+PMC11131390_01,mild overt hyperthyroidism,mild overt hyperthyroidism,SYMPTOM,tsh,TSH,PROCEDURE,TREATED_BY,:
+PMC11131390_01,mild overt hyperthyroidism,mild overt hyperthyroidism,SYMPTOM,0.01 microiu/l,0.01 microIU/L,PROCEDURE,TREATED_BY,: TSH =
+PMC11131390_01,tsh,TSH,PROCEDURE,0.01 microiu/l,0.01 microIU/L,PROCEDURE,TREATED_BY,=
+PMC11131390_01,tsh,TSH,PROCEDURE,(normal 0.27-4.2 microiu/l,(Normal 0.27-4.2 microIU/L,FINDING,SUPPORTS,= 0.01 microIU/L
+PMC11131390_01,0.01 microiu/l,0.01 microIU/L,PROCEDURE,(normal 0.27-4.2 microiu/l,(Normal 0.27-4.2 microIU/L,FINDING,SUPPORTS,
+PMC11131390_01,(normal 0.27-4.2 microiu/l,(Normal 0.27-4.2 microIU/L,FINDING,3.7 ng/dl,3.7 ng/dL,VALUE,HAS_VALUE,"), free T4 ="
+PMC11131390_01,(normal 0.27-4.2 microiu/l,(Normal 0.27-4.2 microIU/L,FINDING,(normal 0.93-1.7 ng/dl,(Normal 0.93-1.7 ng/dL,VALUE,HAS_VALUE,"), free = 3.7 ng/dL"
+PMC11131390_01,3.7 ng/dl,3.7 ng/dL,VALUE,(normal 0.93-1.7 ng/dl,(Normal 0.93-1.7 ng/dL,VALUE,HAS_VALUE,
+PMC11131390_01,serological investigations,Serological investigations,PROCEDURE,trabs,TRAbs,PROCEDURE,TREATED_BY,were consistent with of GD:
+PMC11131390_01,serological investigations,Serological investigations,PROCEDURE,16.3 iu/l,16.3 IU/L,PROCEDURE,TREATED_BY,were consistent with : TRAbs =
+PMC11131390_01,trabs,TRAbs,PROCEDURE,16.3 iu/l,16.3 IU/L,PROCEDURE,TREATED_BY,=
+PMC11131390_01,trabs,TRAbs,PROCEDURE,tpo antibodies,TPO antibodies,FINDING,SUPPORTS,"= 16.3 IU/L IU/L),"
+PMC11131390_01,16.3 iu/l,16.3 IU/L,PROCEDURE,tpo antibodies,TPO antibodies,FINDING,SUPPORTS,"(Normal < IU/L),"
+PMC11131390_01,16.3 iu/l,16.3 IU/L,PROCEDURE,268 (normal <34 iu/ml,268 (Normal <34 IU/mL,VALUE,HAS_VALUE,(Normal < TPO antibodies =
+PMC11131390_01,tpo antibodies,TPO antibodies,FINDING,268 (normal <34 iu/ml,268 (Normal <34 IU/mL,VALUE,HAS_VALUE,=
+PMC11131390_01,268 (normal <34 iu/ml,268 (Normal <34 IU/mL,VALUE,(tg,(Tg,PROCEDURE,TREATED_BY,"), and thyroglobulin"
+PMC11131390_01,medical treatment,medical treatment,PROCEDURE,(cbz,(CBZ,PROCEDURE,TREATED_BY,in the form of carbimazole
+PMC11131390_01,(cbz,(CBZ,PROCEDURE,that methimazole,that methimazole,PROCEDURE,TREATED_BY,") 20 mg/day, given"
+PMC11131390_01,low normal free t4,low normal free T4,FINDING,free t3,free T3,PROCEDURE,TREATED_BY,and
+PMC11131390_01,the patient,the patient,PATIENT,smoking,smoking,PROCEDURE,UNDERWENT_PROCEDURE,decided to quit
+PMC11131390_01,smoking,smoking,PROCEDURE,that,that,PROCEDURE,TREATED_BY,
+PMC11131390_01,the patient,the patient,PATIENT,free t4,free T4,PROCEDURE,UNDERWENT_PROCEDURE,"was euthyroid with 3.3 microIU/L,"
+PMC11131390_01,free t4,free T4,PROCEDURE,1.17 ng/dl,1.17 ng/dL,VALUE,HAS_VALUE,=
+PMC11131390_01,free t4,free T4,PROCEDURE,trabs,TRAbs,PROCEDURE,TREATED_BY,"= 1.17 ng/dL, and"
+PMC11131390_01,1.17 ng/dl,1.17 ng/dL,VALUE,trabs,TRAbs,PROCEDURE,TREATED_BY,", and"
+PMC11131390_01,cbz,CBZ,PROCEDURE,(67-71 kg,(67-71 kg,VALUE,HAS_VALUE,", the patient kg weight gain"
+PMC11131390_01,the patient,the patient,PATIENT,(67-71 kg,(67-71 kg,VALUE,HAS_VALUE,presented with 4 kg weight gain
+PMC11131390_01,(67-71 kg,(67-71 kg,VALUE,tsh,TSH,PROCEDURE,TREATED_BY,") and severe biochemical hypothyroidism,"
+PMC11131390_01,tsh,TSH,PROCEDURE,0.35 ng/dl,0.35 ng/dL,VALUE,HAS_VALUE,= 73.5 microIU/L free T4 =
+PMC11131390_01,0.35 ng/dl,0.35 ng/dL,VALUE,tsh,TSH,PROCEDURE,TREATED_BY,", which was repeatedly confirmed,"
+PMC11131390_01,tsh,TSH,PROCEDURE,0.66 ng/dl.,0.66 ng/dL.,VALUE,HAS_VALUE,= 48.9 microIU/L free T4 =
+PMC11131390_01,(66 years,(66 years,PATIENT,(71 kg,(71 kg,VALUE,HAS_VALUE,) and body weight
+PMC11131390_01,(66 years,(66 years,PATIENT,the patient,the patient,PATIENT,HAS_SYMPTOM,") and body kg),"
+PMC11131390_01,the patient,the patient,PATIENT,75 microg/day,75 microg/day,VALUE,HAS_VALUE,was started on form of levothyroxine
+PMC11131390_01,the dose,the dose,FINDING,a target tsh,a target TSH,PROCEDURE,TREATED_BY,was later titrated to achieve

@@ -1,0 +1,53 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC7519975_01,computed tomography,Computed tomography,PROCEDURE,(ct,(CT,PROCEDURE,TREATED_BY,
+PMC7519975_01,computed tomography,Computed tomography,PROCEDURE,several loops,several loops,PROCEDURE,TREATED_BY,(CT) the abdomen revealed
+PMC7519975_01,(ct,(CT,PROCEDURE,several loops,several loops,PROCEDURE,TREATED_BY,) of the abdomen revealed
+PMC7519975_01,ct head,CT head,PROCEDURE,areas,areas,FINDING,SUPPORTS,revealed
+PMC7519975_01,ct head,CT head,PROCEDURE,the brain stem,the brain stem,FINDING,SUPPORTS,revealed areas of infarct seen involving
+PMC7519975_01,the brain stem,the brain stem,FINDING,moderate enlargement,moderate enlargement,PROCEDURE,TREATED_BY,as well as cerebellar hemispheres and
+PMC7519975_01,the cerebellar hemispheres,the cerebellar hemispheres,FINDING,moderate enlargement,moderate enlargement,PROCEDURE,TREATED_BY,and
+PMC7519975_01,moderate enlargement,moderate enlargement,PROCEDURE,(figures,(Figures,PROCEDURE,TREATED_BY,of the ventricular left-sided intraventricular hemorrhage
+PMC7519975_01,the patient,The patient,PATIENT,externalization,externalization,PROCEDURE,UNDERWENT_PROCEDURE,subsequently underwent
+PMC7519975_01,general surgery,general surgery,PROCEDURE,who,who,PROCEDURE,TREATED_BY,was consulted
+PMC7519975_01,general surgery,general surgery,PROCEDURE,an explorative laparotomy,an explorative laparotomy,PROCEDURE,TREATED_BY,was consulted who decided to perform
+PMC7519975_01,who,who,PROCEDURE,an explorative laparotomy,an explorative laparotomy,PROCEDURE,TREATED_BY,decided to perform
+PMC7519975_01,preoperative records,Preoperative records,PROCEDURE,arterial blood pressure,arterial blood pressure,FINDING,SUPPORTS,showed that her mean
+PMC7519975_01,her,her,PATIENT,arterial blood pressure,arterial blood pressure,FINDING,HAS_SYMPTOM,mean
+PMC7519975_01,the temperature,the temperature,FINDING,oxygen saturation,oxygen saturation,PROCEDURE,TREATED_BY,"was 98.4 F, and"
+PMC7519975_01,her preoperative electrocardiogram,Her preoperative electrocardiogram,PROCEDURE,(ecg,(ECG,PROCEDURE,TREATED_BY,
+PMC7519975_01,her preoperative electrocardiogram,Her preoperative electrocardiogram,PROCEDURE,normal sinus rhythm,normal sinus rhythm,FINDING,SUPPORTS,(ECG) showed
+PMC7519975_01,(ecg,(ECG,PROCEDURE,normal sinus rhythm,normal sinus rhythm,FINDING,SUPPORTS,) showed
+PMC7519975_01,international normalized ratio,international normalized ratio,PROCEDURE,serum sodium,serum sodium,FINDING,SUPPORTS,"1.2,"
+PMC7519975_01,international normalized ratio,international normalized ratio,PROCEDURE,serum potassium,serum potassium,FINDING,SUPPORTS,"1.2, serum 148 meq/liter,"
+PMC7519975_01,the revised cardiac risk index,The Revised Cardiac Risk Index,FINDING,(rcri,(RCRI,PROCEDURE,TREATED_BY,
+PMC7519975_01,the revised cardiac risk index,The Revised Cardiac Risk Index,FINDING,(class iv risk,(class IV risk,PROCEDURE,TREATED_BY,(RCRI) was 3 points
+PMC7519975_01,(rcri,(RCRI,PROCEDURE,(class iv risk,(class IV risk,PROCEDURE,TREATED_BY,) for preoperative was 3 points
+PMC7519975_01,an extensive discussion,an extensive discussion,PROCEDURE,who,who,PROCEDURE,TREATED_BY,was done with next of kin
+PMC7519975_01,immediate cardiopulmonary resuscitative (cpr) efforts,Immediate cardiopulmonary resuscitative (CPR) efforts,PROCEDURE,(acls,(ACLS,PROCEDURE,TREATED_BY,were initiated as cardiovascular life support
+PMC7519975_01,high-quality chest compressions,High-quality chest compressions,SYMPTOM,epinephrine injection,epinephrine injection,PROCEDURE,TREATED_BY,and
+PMC7519975_01,high-quality chest compressions,High-quality chest compressions,SYMPTOM,every 3 minutes,every 3 minutes,PROCEDURE,TREATED_BY,and epinephrine injection were administered
+PMC7519975_01,epinephrine injection,epinephrine injection,PROCEDURE,every 3 minutes,every 3 minutes,PROCEDURE,TREATED_BY,were administered
+PMC7519975_01,the patient,The patient,PATIENT,an advanced airway,an advanced airway,PROCEDURE,UNDERWENT_PROCEDURE,already had
+PMC7519975_01,appropriate peripheral intravenous lines,appropriate peripheral intravenous lines,PROCEDURE,triple lumen central venous catheter,triple lumen central venous catheter,SYMPTOM,SUPPORTS,","
+PMC7519975_01,appropriate peripheral intravenous lines,appropriate peripheral intravenous lines,PROCEDURE,that,that,PROCEDURE,TREATED_BY,", triple lumen and arterial line"
+PMC7519975_01,triple lumen central venous catheter,triple lumen central venous catheter,SYMPTOM,arterial line,arterial line,PROCEDURE,TREATED_BY,", and"
+PMC7519975_01,triple lumen central venous catheter,triple lumen central venous catheter,SYMPTOM,that,that,PROCEDURE,TREATED_BY,", and arterial line"
+PMC7519975_01,arterial line,arterial line,PROCEDURE,that,that,PROCEDURE,TREATED_BY,
+PMC7519975_01,the patient,The patient,PATIENT,a shockable rhythm,a shockable rhythm,PROCEDURE,UNDERWENT_PROCEDURE,did not have
+PMC7519975_01,the patient,the patient,PATIENT,any signs,any signs,PROCEDURE,UNDERWENT_PROCEDURE,did not have
+PMC7519975_01,any signs,any signs,PROCEDURE,(rosc,(ROSC,PROCEDURE,TREATED_BY,of the return of spontaneous circulation
+PMC7519975_01,the patient,the patient,PATIENT,all resuscitation efforts,all resuscitation efforts,PROCEDURE,UNDERWENT_PROCEDURE,was pronounced dead and
+PMC7519975_01,the patient,the patient,PATIENT,spontaneous circulation,spontaneous circulation,PROCEDURE,UNDERWENT_PROCEDURE,"dead,"
+PMC7519975_01,the patient,the patient,PATIENT,breathing,breathing,PROCEDURE,UNDERWENT_PROCEDURE,"dead, spontaneous circulation and"
+PMC7519975_01,spontaneous circulation,spontaneous circulation,PROCEDURE,(or,(OR,PROCEDURE,TREATED_BY,and breathing were the operating room
+PMC7519975_01,breathing,breathing,PROCEDURE,(or,(OR,PROCEDURE,TREATED_BY,were noted by the operating room
+PMC7519975_01,the patient's mean arterial blood pressure,The patient's mean arterial blood pressure,FINDING,without any vasopressor agents,without any vasopressor agents,PROCEDURE,TREATED_BY,was noted to be 60 mmHg
+PMC7519975_01,without any vasopressor agents,without any vasopressor agents,PROCEDURE,heart rate,heart rate,FINDING,SUPPORTS,and
+PMC7519975_01,she,She,PATIENT,an oxygen saturation,an oxygen saturation,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC7519975_01,surgery,Surgery,PROCEDURE,reexploration,reexploration,PROCEDURE,TREATED_BY,was immediately resumed the patient underwent
+PMC7519975_01,the patient,the patient,PATIENT,reexploration,reexploration,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC7519975_01,the patient,The patient,PATIENT,infarcted distal ileum,infarcted distal ileum,PROCEDURE,UNDERWENT_PROCEDURE,was found to have
+PMC7519975_01,the patient,The patient,PATIENT,colon,colon,PROCEDURE,UNDERWENT_PROCEDURE,was found to ileum and right
+PMC7519975_01,infarcted distal ileum,infarcted distal ileum,PROCEDURE,colon,colon,PROCEDURE,TREATED_BY,and right
+PMC7519975_01,colon,colon,PROCEDURE,vp shunt,VP shunt,PROCEDURE,TREATED_BY,secondary to scarred inflammatory response involving
+PMC7519975_01,the patient,the patient,PATIENT,comfort care,comfort care,PROCEDURE,UNDERWENT_PROCEDURE,was provided

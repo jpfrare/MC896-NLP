@@ -1,0 +1,50 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC11345641_01,her menstrual cycles,her menstrual cycles,PROCEDURE,her flow,her flow,PROCEDURE,TREATED_BY,"have lengthened, and"
+PMC11345641_01,she,She,PATIENT,abdominal pain,abdominal pain,SYMPTOM,HAS_SYMPTOM,has experienced
+PMC11345641_01,she,She,PATIENT,noticeable abdominal enlargement,noticeable abdominal enlargement,SYMPTOM,HAS_SYMPTOM,has experienced abdominal pain and
+PMC11345641_01,all serum tumor markers,All serum tumor markers,FINDING,(ca12,(CA12,PROCEDURE,TREATED_BY,", including carbohydrate 12-5"
+PMC11345641_01,(ca12,(CA12,PROCEDURE,(afp,(AFP,PROCEDURE,TREATED_BY,"-5) 9, alpha-fetoprotein"
+PMC11345641_01,(afp,(AFP,PROCEDURE,(he4,(HE4,PROCEDURE,TREATED_BY,"), human epididymis protein 4"
+PMC11345641_01,mri imaging,MRI imaging,PROCEDURE,two quasi-circular masses,two quasi-circular masses,VALUE,HAS_VALUE,displayed
+PMC11345641_01,the mri,The MRI,FINDING,degeneration,degeneration,PROCEDURE,TREATED_BY,suggested
+PMC11345641_01,the mri,The MRI,FINDING,a cellular leiomyoma,a cellular leiomyoma,PROCEDURE,TREATED_BY,"suggested degeneration of , possibly indicating"
+PMC11345641_01,degeneration,degeneration,PROCEDURE,a cellular leiomyoma,a cellular leiomyoma,PROCEDURE,TREATED_BY,"of the leiomyomas, possibly indicating"
+PMC11345641_01,degeneration,degeneration,PROCEDURE,( figure,( Figure,PROCEDURE,TREATED_BY,of the leiomyomas a cellular leiomyoma
+PMC11345641_01,a cellular leiomyoma,a cellular leiomyoma,PROCEDURE,( figure,( Figure,PROCEDURE,TREATED_BY,
+PMC11345641_01,an endometrial biopsy,An endometrial biopsy,PROCEDURE,a secretory-responsive endometrium,a secretory-responsive endometrium,PROCEDURE,TREATED_BY,"was performed, which indicated"
+PMC11345641_01,a total laparoscopic hysterectomy,a total laparoscopic hysterectomy,PROCEDURE,bilateral salpingectomy,bilateral salpingectomy,FINDING,SUPPORTS,and
+PMC11345641_01,microscopic examination post-surgery,Microscopic examination post-surgery,PROCEDURE,the mass,the mass,FINDING,SUPPORTS,revealed
+PMC11345641_01,(0-1/10 hpf,(0-1/10 HPF,VALUE,( figure,( Figure,PROCEDURE,TREATED_BY,)
+PMC11345641_01,a month post-operation,A month post-operation,VALUE,transabdominal ultrasonography,transabdominal ultrasonography,PROCEDURE,TREATED_BY,","
+PMC11345641_01,transabdominal ultrasonography,transabdominal ultrasonography,PROCEDURE,no abnormalities,no abnormalities,FINDING,SUPPORTS,showed
+PMC11345641_01,she,she,PATIENT,abdominal distension,abdominal distension,SYMPTOM,HAS_SYMPTOM,developed
+PMC11345641_01,repeat ultrasonography,Repeat ultrasonography,PROCEDURE,several heterogeneous masses,several heterogeneous masses,PROCEDURE,TREATED_BY,identified
+PMC11345641_01,further mri,Further MRI,PROCEDURE,multiple abnormal signal shadows,multiple abnormal signal shadows,PROCEDURE,TREATED_BY,revealed
+PMC11345641_01,further mri,Further MRI,PROCEDURE,the vaginal stump,the vaginal stump,FINDING,SUPPORTS,revealed multiple abnormal signal shadows involving
+PMC11345641_01,multiple abnormal signal shadows,multiple abnormal signal shadows,PROCEDURE,the vaginal stump,the vaginal stump,FINDING,SUPPORTS,involving
+PMC11345641_01,the vaginal stump,the vaginal stump,FINDING,intestinal space,intestinal space,PROCEDURE,TREATED_BY,", right lower , mesentery,"
+PMC11345641_01,intestinal space,intestinal space,PROCEDURE,pelvic cavity,pelvic cavity,PROCEDURE,TREATED_BY,","
+PMC11345641_01,intestinal space,intestinal space,PROCEDURE,areas,areas,FINDING,SUPPORTS,", pelvic cavity, and"
+PMC11345641_01,pelvic cavity,pelvic cavity,PROCEDURE,areas,areas,FINDING,SUPPORTS,", and"
+PMC11345641_01,the subcutaneous fat,the subcutaneous fat,FINDING,( figure,( Figure,PROCEDURE,TREATED_BY,
+PMC11345641_01,physical examination,Physical examination,PROCEDURE,significant abdominal distention,significant abdominal distention,SYMPTOM,SUPPORTS,revealed
+PMC11345641_01,significant abdominal distention,significant abdominal distention,SYMPTOM,three fingers,three fingers,PROCEDURE,TREATED_BY,with a large palpable mass extending
+PMC11345641_01,three fingers,three fingers,PROCEDURE,limited mobility,limited mobility,PROCEDURE,TREATED_BY,above the umbilicus and showing
+PMC11345641_01,a firm,A firm,PROCEDURE,mass,mass,FINDING,SUPPORTS,", cystic"
+PMC11345641_01,a firm,A firm,PROCEDURE,approximately 5 cm,approximately 5 cm,VALUE,HAS_VALUE,", cystic mass"
+PMC11345641_01,mass,mass,FINDING,approximately 5 cm,approximately 5 cm,VALUE,HAS_VALUE,
+PMC11345641_01,the tumor,The tumor,FINDING,parts,parts,PROCEDURE,TREATED_BY,encased
+PMC11345641_01,additional tumors,Additional tumors,PROCEDURE,3 cm,3 cm,VALUE,HAS_VALUE,up to
+PMC11345641_01,3 cm,3 cm,VALUE,colon,colon,PROCEDURE,TREATED_BY,in diameter were intestine and descending
+PMC11345641_01,colon,colon,PROCEDURE,larger tumors,larger tumors,FINDING,SUPPORTS,", and"
+PMC11345641_01,colon,colon,PROCEDURE,to 7 cm,to 7 cm,VALUE,HAS_VALUE,", and larger tumors up"
+PMC11345641_01,larger tumors,larger tumors,FINDING,to 7 cm,to 7 cm,VALUE,HAS_VALUE,up
+PMC11345641_01,enlarged retroperitoneal lymph nodes,Enlarged retroperitoneal lymph nodes,PROCEDURE,4 cm,4 cm,VALUE,HAS_VALUE,"were noted, the largest measuring"
+PMC11345641_01,the patient's family,the patient's family,PATIENT,the impossibility,the impossibility,FINDING,HAS_SYMPTOM,of the challenging intraoperative conditions and
+PMC11345641_01,the impossibility,the impossibility,FINDING,a palliative approach,a palliative approach,PROCEDURE,TREATED_BY,"of complete cytoreductive surgery, recommending"
+PMC11345641_01,a palliative approach,a palliative approach,PROCEDURE,they,They,PROCEDURE,TREATED_BY,instead.
+PMC11345641_01,microscopic analysis,Microscopic analysis,PROCEDURE,undifferentiated sarcomas,undifferentiated sarcomas,PROCEDURE,TREATED_BY,confirmed
+PMC11345641_01,the patient,the patient,PATIENT,pleural effusion,pleural effusion,FINDING,HAS_SYMPTOM,experienced
+PMC11345641_01,the patient,the patient,PATIENT,poor incision healing,poor incision healing,PROCEDURE,UNDERWENT_PROCEDURE,"experienced pleural effusion hydronephrosis, and"
+PMC11345641_01,pleural effusion,pleural effusion,FINDING,poor incision healing,poor incision healing,PROCEDURE,TREATED_BY,", right hydronephrosis, and"
+PMC11345641_01,the patient,the patient,PATIENT,treatment,treatment,PROCEDURE,UNDERWENT_PROCEDURE,chose to discontinue

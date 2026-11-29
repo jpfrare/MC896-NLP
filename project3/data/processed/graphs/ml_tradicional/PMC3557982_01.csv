@@ -1,0 +1,40 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC3557982_01,respiratory viral cultures,Respiratory viral cultures,PROCEDURE,a cytopathic effect,a cytopathic effect,PROCEDURE,TREATED_BY,revealed
+PMC3557982_01,a cytopathic effect,a cytopathic effect,PROCEDURE,adenovirus,adenovirus,PROCEDURE,TREATED_BY,"after 6 days incubation, and"
+PMC3557982_01,canada,Canada,PROCEDURE,its serotype,its serotype,PROCEDURE,TREATED_BY,", to determine"
+PMC3557982_01,its serotype,its serotype,PROCEDURE,the infecting strain,the infecting strain,FINDING,SUPPORTS,by partial hexon as described;
+PMC3557982_01,postmortem examination,Postmortem examination,PROCEDURE,"dark purple, heavy lungs","dark purple, heavy lungs",PROCEDURE,TREATED_BY,of the patient revealed
+PMC3557982_01,"1,593 g","1,593 g",PROCEDURE,(reference range,(reference range,PROCEDURE,TREATED_BY,"and the left 1,268 g"
+PMC3557982_01,examination,Examination,PROCEDURE,diffuse alveolar damage,diffuse alveolar damage,FINDING,SUPPORTS,by microscopy showed
+PMC3557982_01,examination,Examination,PROCEDURE,fibrinohemorrhagic changes,fibrinohemorrhagic changes,PROCEDURE,TREATED_BY,"by microscopy showed alveolar damage,"
+PMC3557982_01,examination,Examination,PROCEDURE,areas,areas,FINDING,SUPPORTS,"by microscopy showed fibrinohemorrhagic changes,"
+PMC3557982_01,diffuse alveolar damage,diffuse alveolar damage,FINDING,fibrinohemorrhagic changes,fibrinohemorrhagic changes,PROCEDURE,TREATED_BY,","
+PMC3557982_01,diffuse alveolar damage,diffuse alveolar damage,FINDING,cellular debris,cellular debris,PROCEDURE,TREATED_BY,", fibrinohemorrhagic changes necrosis, and"
+PMC3557982_01,fibrinohemorrhagic changes,fibrinohemorrhagic changes,PROCEDURE,areas,areas,FINDING,SUPPORTS,","
+PMC3557982_01,fibrinohemorrhagic changes,fibrinohemorrhagic changes,PROCEDURE,cellular debris,cellular debris,PROCEDURE,TREATED_BY,", areas of necrosis, and"
+PMC3557982_01,areas,areas,FINDING,cellular debris,cellular debris,PROCEDURE,TREATED_BY,"of necrosis, and"
+PMC3557982_01,immunohistochemistry,Immunohistochemistry,PROCEDURE,(anti-adenovirus antibody,(Anti-Adenovirus Antibody,FINDING,SUPPORTS,
+PMC3557982_01,immunohistochemistry,Immunohistochemistry,PROCEDURE,clone,clone,PROCEDURE,TREATED_BY,"(Anti-Adenovirus Antibody,"
+PMC3557982_01,immunohistochemistry,Immunohistochemistry,PROCEDURE,; millipore,; Millipore,PROCEDURE,TREATED_BY,(Anti-Adenovirus Antibody 20/11 | MAB8052
+PMC3557982_01,(anti-adenovirus antibody,(Anti-Adenovirus Antibody,FINDING,clone,clone,PROCEDURE,TREATED_BY,","
+PMC3557982_01,(anti-adenovirus antibody,(Anti-Adenovirus Antibody,FINDING,; millipore,; Millipore,PROCEDURE,TREATED_BY,", clone 20/11 | MAB8052"
+PMC3557982_01,clone,clone,PROCEDURE,; millipore,; Millipore,PROCEDURE,TREATED_BY,20/11 | MAB8052
+PMC3557982_01,clone,clone,PROCEDURE,few epithelial cells,few epithelial cells,FINDING,SUPPORTS,20/11 | MAB8052 for adenovirus showed
+PMC3557982_01,; millipore,; Millipore,PROCEDURE,few epithelial cells,few epithelial cells,FINDING,SUPPORTS,) for adenovirus showed
+PMC3557982_01,; millipore,; Millipore,PROCEDURE,cytoplasmic granular and nuclear positivity,cytoplasmic granular and nuclear positivity,DIAGNOSIS,SUPPORTS,) for adenovirus cells which had
+PMC3557982_01,once hadv-14,Once HAdV-14,PROCEDURE,a retrospective study,a retrospective study,PROCEDURE,TREATED_BY,"had been isolated, we conducted"
+PMC3557982_01,centre hospitalier universitaire,Centre hospitalier universitaire,PROCEDURE,dr-georges-l.-dumont,Dr-Georges-L.-Dumont,PROCEDURE,TREATED_BY,
+PMC3557982_01,centre hospitalier universitaire,Centre hospitalier universitaire,PROCEDURE,(moncton,(Moncton,PROCEDURE,TREATED_BY,Dr-Georges-L.-Dumont
+PMC3557982_01,centre hospitalier universitaire,Centre hospitalier universitaire,PROCEDURE,canada,Canada,PROCEDURE,TREATED_BY,"Dr-Georges-L.-Dumont (Moncton New Brunswick,"
+PMC3557982_01,dr-georges-l.-dumont,Dr-Georges-L.-Dumont,PROCEDURE,(moncton,(Moncton,PROCEDURE,TREATED_BY,
+PMC3557982_01,dr-georges-l.-dumont,Dr-Georges-L.-Dumont,PROCEDURE,canada,Canada,PROCEDURE,TREATED_BY,"(Moncton, New Brunswick,"
+PMC3557982_01,(moncton,(Moncton,PROCEDURE,canada,Canada,PROCEDURE,TREATED_BY,", New Brunswick,"
+PMC3557982_01,canada,Canada,PROCEDURE,that,that,PROCEDURE,TREATED_BY,"), to other HAdV-14 cases"
+PMC3557982_01,that,that,PROCEDURE,2011-august,2011-August,PROCEDURE,TREATED_BY,"might have occurred March 21,"
+PMC3557982_01,the 3 cases,The 3 cases,FINDING,hospitalization,hospitalization,PROCEDURE,TREATED_BY,"of HAdV-14 infection severe, requiring"
+PMC3557982_01,the young boy,the young boy,PATIENT,man,man,PROCEDURE,UNDERWENT_PROCEDURE,and
+PMC3557982_01,man,man,PROCEDURE,who,who,PROCEDURE,TREATED_BY,lived within a the female patient
+PMC3557982_01,the clinical outcome,The clinical outcome,FINDING,clinical data,clinical data,PROCEDURE,TREATED_BY,for these cases with previously reported
+PMC3557982_01,phylogenetic analysis,phylogenetic analysis,PROCEDURE,the presence,the presence,FINDING,SUPPORTS,and
+PMC3557982_01,phylogenetic analysis,phylogenetic analysis,PROCEDURE,these isolates,these isolates,PROCEDURE,TREATED_BY,and the presence deletion suggested that
+PMC3557982_01,the presence,the presence,FINDING,these isolates,these isolates,PROCEDURE,TREATED_BY,of the 6-nt deletion suggested that

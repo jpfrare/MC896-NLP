@@ -1,0 +1,18 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC6083636_02,slit-lamp examination,Slit-lamp examination,PROCEDURE,the fundus examination,the fundus examination,PROCEDURE,TREATED_BY,"of the anterior unremarkable, but"
+PMC6083636_02,the fundus examination,the fundus examination,PROCEDURE,a blunt foveal reflex,a blunt foveal reflex,PROCEDURE,TREATED_BY,revealed
+PMC6083636_02,(inl,(INL,PROCEDURE,(gcl,(GCL,PROCEDURE,TREATED_BY,) and ganglion cell
+PMC6083636_02,(gcl,(GCL,PROCEDURE,the anatomical fovea,the anatomical fovea,FINDING,SUPPORTS,") layers, continuous band crossing"
+PMC6083636_02,our patient,Our patient,PATIENT,a significantly thicker macula,a significantly thicker macula,PROCEDURE,UNDERWENT_PROCEDURE,showed
+PMC6083636_02,the retinal thickness,the retinal thickness,FINDING,272 mum,272 mum,PROCEDURE,TREATED_BY,of our case 270 mum and
+PMC6083636_02,the patient's images,The patient's images,PATIENT,(figure,(Figure,PROCEDURE,UNDERWENT_PROCEDURE,
+PMC6083636_02,the patient's images,The patient's images,PATIENT,top panel,top panel,PROCEDURE,UNDERWENT_PROCEDURE,"(Figure 3,"
+PMC6083636_02,the patient's images,The patient's images,PATIENT,a poorly defined foveal zone,a poorly defined foveal zone,PROCEDURE,UNDERWENT_PROCEDURE,(Figure 3 panel) show
+PMC6083636_02,(figure,(Figure,PROCEDURE,top panel,top panel,PROCEDURE,TREATED_BY,"3,"
+PMC6083636_02,(figure,(Figure,PROCEDURE,a poorly defined foveal zone,a poorly defined foveal zone,PROCEDURE,TREATED_BY,"3, top panel) show"
+PMC6083636_02,top panel,top panel,PROCEDURE,a poorly defined foveal zone,a poorly defined foveal zone,PROCEDURE,TREATED_BY,) show
+PMC6083636_02,a poorly defined foveal zone,a poorly defined foveal zone,PROCEDURE,vascular branches,vascular branches,PROCEDURE,TREATED_BY,in the left as well as
+PMC6083636_02,a poorly defined foveal zone,a poorly defined foveal zone,PROCEDURE,the location,the location,FINDING,SUPPORTS,in the left vascular branches crossing
+PMC6083636_02,vascular branches,vascular branches,PROCEDURE,the location,the location,FINDING,SUPPORTS,crossing
+PMC6083636_02,both eyes,both eyes,PROCEDURE,similar morphological properties,similar morphological properties,PROCEDURE,TREATED_BY,of our case have
+PMC6083636_02,four multiple raster cuts,Four multiple raster cuts,PROCEDURE,evidence,evidence,PROCEDURE,TREATED_BY,through the anatomical centre clearly show

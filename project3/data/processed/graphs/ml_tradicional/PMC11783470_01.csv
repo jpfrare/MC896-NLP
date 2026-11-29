@@ -1,0 +1,50 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC11783470_01,patient,Patient,PATIENT,menorrhagia or family history,menorrhagia or family history,PROCEDURE,UNDERWENT_PROCEDURE,denied
+PMC11783470_01,she,She,PATIENT,dysphagia,dysphagia,PROCEDURE,UNDERWENT_PROCEDURE,denied
+PMC11783470_01,she,She,PATIENT,odynophagia,odynophagia,PROCEDURE,UNDERWENT_PROCEDURE,"denied dysphagia,"
+PMC11783470_01,she,She,PATIENT,heartburn,heartburn,PROCEDURE,UNDERWENT_PROCEDURE,"denied dysphagia, odynophagia,"
+PMC11783470_01,she,She,PATIENT,nausea,nausea,PROCEDURE,UNDERWENT_PROCEDURE,"denied dysphagia, , heartburn,"
+PMC11783470_01,she,She,PATIENT,vomiting,vomiting,PROCEDURE,UNDERWENT_PROCEDURE,"denied dysphagia, , nausea,"
+PMC11783470_01,dysphagia,dysphagia,PROCEDURE,odynophagia,odynophagia,PROCEDURE,TREATED_BY,","
+PMC11783470_01,dysphagia,dysphagia,PROCEDURE,heartburn,heartburn,PROCEDURE,TREATED_BY,", odynophagia,"
+PMC11783470_01,dysphagia,dysphagia,PROCEDURE,nausea,nausea,PROCEDURE,TREATED_BY,", odynophagia, heartburn,"
+PMC11783470_01,dysphagia,dysphagia,PROCEDURE,vomiting,vomiting,PROCEDURE,TREATED_BY,", odynophagia, , nausea,"
+PMC11783470_01,dysphagia,dysphagia,PROCEDURE,abdominal pain,abdominal pain,SYMPTOM,SUPPORTS,", odynophagia, , vomiting,"
+PMC11783470_01,odynophagia,odynophagia,PROCEDURE,heartburn,heartburn,PROCEDURE,TREATED_BY,","
+PMC11783470_01,odynophagia,odynophagia,PROCEDURE,nausea,nausea,PROCEDURE,TREATED_BY,", heartburn,"
+PMC11783470_01,odynophagia,odynophagia,PROCEDURE,vomiting,vomiting,PROCEDURE,TREATED_BY,", heartburn, nausea,"
+PMC11783470_01,odynophagia,odynophagia,PROCEDURE,abdominal pain,abdominal pain,SYMPTOM,SUPPORTS,", heartburn, , vomiting,"
+PMC11783470_01,odynophagia,odynophagia,PROCEDURE,altered bowel habits,altered bowel habits,PROCEDURE,TREATED_BY,", heartburn, abdominal pain,"
+PMC11783470_01,heartburn,heartburn,PROCEDURE,nausea,nausea,PROCEDURE,TREATED_BY,","
+PMC11783470_01,heartburn,heartburn,PROCEDURE,vomiting,vomiting,PROCEDURE,TREATED_BY,", nausea,"
+PMC11783470_01,heartburn,heartburn,PROCEDURE,abdominal pain,abdominal pain,SYMPTOM,SUPPORTS,", nausea, vomiting,"
+PMC11783470_01,heartburn,heartburn,PROCEDURE,altered bowel habits,altered bowel habits,PROCEDURE,TREATED_BY,", nausea, abdominal pain,"
+PMC11783470_01,nausea,nausea,PROCEDURE,vomiting,vomiting,PROCEDURE,TREATED_BY,","
+PMC11783470_01,nausea,nausea,PROCEDURE,abdominal pain,abdominal pain,SYMPTOM,SUPPORTS,", vomiting,"
+PMC11783470_01,nausea,nausea,PROCEDURE,altered bowel habits,altered bowel habits,PROCEDURE,TREATED_BY,", vomiting, abdominal pain,"
+PMC11783470_01,vomiting,vomiting,PROCEDURE,abdominal pain,abdominal pain,SYMPTOM,SUPPORTS,","
+PMC11783470_01,vomiting,vomiting,PROCEDURE,altered bowel habits,altered bowel habits,PROCEDURE,TREATED_BY,", abdominal pain,"
+PMC11783470_01,vomiting,vomiting,PROCEDURE,hematochezia,hematochezia,PROCEDURE,TREATED_BY,", abdominal pain , melena,"
+PMC11783470_01,abdominal pain,abdominal pain,SYMPTOM,altered bowel habits,altered bowel habits,PROCEDURE,TREATED_BY,","
+PMC11783470_01,abdominal pain,abdominal pain,SYMPTOM,hematochezia,hematochezia,PROCEDURE,TREATED_BY,", altered bowel , melena,"
+PMC11783470_01,altered bowel habits,altered bowel habits,PROCEDURE,hematochezia,hematochezia,PROCEDURE,TREATED_BY,", melena,"
+PMC11783470_01,laboratory data,Laboratory data,PROCEDURE,12.8%,12.8%,VALUE,HAS_VALUE,": hemoglobin 11.5 , transferrin saturation"
+PMC11783470_01,12.8%,12.8%,VALUE,76 mcg/dl.,76 mcg/dL.,VALUE,HAS_VALUE,", ferritin 200 , and iron"
+PMC11783470_01,20%,20%,VALUE,esophagogastroduodenoscopy,esophagogastroduodenoscopy,PROCEDURE,TREATED_BY,was in favor the patient underwent
+PMC11783470_01,the patient,the patient,PATIENT,esophagogastroduodenoscopy,esophagogastroduodenoscopy,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC11783470_01,the patient,the patient,PATIENT,(egd,(EGD,PROCEDURE,UNDERWENT_PROCEDURE,underwent esophagogastroduodenoscopy
+PMC11783470_01,the patient,the patient,PATIENT,colonoscopy,colonoscopy,PROCEDURE,UNDERWENT_PROCEDURE,underwent esophagogastroduodenoscopy (EGD) and
+PMC11783470_01,esophagogastroduodenoscopy,esophagogastroduodenoscopy,PROCEDURE,(egd,(EGD,PROCEDURE,TREATED_BY,
+PMC11783470_01,a 7-mm fundic lesion,A 7-mm fundic lesion,VALUE,2 hemostatic clips,2 hemostatic clips,PROCEDURE,TREATED_BY,was identified during was biopsied and
+PMC11783470_01,the lesion,the lesion,FINDING,2 hemostatic clips,2 hemostatic clips,PROCEDURE,TREATED_BY,was biopsied and
+PMC11783470_01,2 hemostatic clips,2 hemostatic clips,PROCEDURE,(image,(Image,PROCEDURE,TREATED_BY,were placed due the biopsy site
+PMC11783470_01,duodenal biopsies,duodenal biopsies,PROCEDURE,features,features,PROCEDURE,TREATED_BY,did not show
+PMC11783470_01,duodenal biopsies,duodenal biopsies,PROCEDURE,ileocolonoscopy,ileocolonoscopy,PROCEDURE,TREATED_BY,"did not show disease, and"
+PMC11783470_01,features,features,PROCEDURE,ileocolonoscopy,ileocolonoscopy,PROCEDURE,TREATED_BY,"of celiac disease, and"
+PMC11783470_01,features,features,PROCEDURE,any bleeding source,any bleeding source,PROCEDURE,TREATED_BY,of celiac disease did not identify
+PMC11783470_01,ileocolonoscopy,ileocolonoscopy,PROCEDURE,any bleeding source,any bleeding source,PROCEDURE,TREATED_BY,did not identify
+PMC11783470_01,patient,Patient,PATIENT,repeat egd,repeat EGD,PROCEDURE,UNDERWENT_PROCEDURE,underwent
+PMC11783470_01,patient,Patient,PATIENT,endoscopic resection,endoscopic resection,PROCEDURE,UNDERWENT_PROCEDURE,underwent repeat EGD and
+PMC11783470_01,the excised specimen,The excised specimen,FINDING,(image,(Image,PROCEDURE,TREATED_BY,was consistent with diagnosis of OGA
+PMC11783470_01,video capsule,video capsule,PROCEDURE,small intestinal causes,small intestinal causes,DIAGNOSIS,SUPPORTS,endoscopy to exclude
+PMC11783470_01,patient,Patient,PATIENT,repeat egd,repeat EGD,PROCEDURE,UNDERWENT_PROCEDURE,underwent

@@ -1,0 +1,18 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC4310058_01,the patient,The patient,PATIENT,the indentation,the indentation,FINDING,HAS_SYMPTOM,had first noted
+PMC4310058_01,the patient,The patient,PATIENT,occasional headaches,occasional headaches,SYMPTOM,HAS_SYMPTOM,described having
+PMC4310058_01,occasional headaches,occasional headaches,SYMPTOM,other neurological symptoms,other neurological symptoms,PROCEDURE,TREATED_BY,", but had local tenderness or"
+PMC4310058_01,the patient,the patient,PATIENT,a palpable defect,a palpable defect,PROCEDURE,UNDERWENT_PROCEDURE,was noted to have
+PMC4310058_01,the patient,the patient,PATIENT,indentation,indentation,PROCEDURE,UNDERWENT_PROCEDURE,was noted to palpable defect and
+PMC4310058_01,the first study,The first study,PROCEDURE,a skull defect,a skull defect,PROCEDURE,TREATED_BY,", from 2 prior, showed"
+PMC4310058_01,a skull defect,a skull defect,PROCEDURE,[figure 1a,[Figure 1a,PROCEDURE,TREATED_BY,in the right parietal bone
+PMC4310058_01,(ct,(CT,PROCEDURE,progressive erosion,progressive erosion,PROCEDURE,TREATED_BY,) scans showed
+PMC4310058_01,a magnetic resonance imaging,A magnetic resonance imaging,PROCEDURE,(mri,(MRI,PROCEDURE,TREATED_BY,
+PMC4310058_01,a magnetic resonance imaging,A magnetic resonance imaging,PROCEDURE,the localization,the localization,FINDING,SUPPORTS,(MRI) obtained and confirmed
+PMC4310058_01,(mri,(MRI,PROCEDURE,the localization,the localization,FINDING,SUPPORTS,) was obtained and confirmed
+PMC4310058_01,the overlying tissue,The overlying tissue,FINDING,approximately 5 cm,approximately 5 cm,VALUE,HAS_VALUE,"was grossly abnormal, measuring"
+PMC4310058_01,the abnormal bone,The abnormal bone,FINDING,a mesh titanium plate,a mesh titanium plate,PROCEDURE,TREATED_BY,was then removed and
+PMC4310058_01,a mesh titanium plate,a mesh titanium plate,PROCEDURE,the cranial defect,the cranial defect,FINDING,SUPPORTS,was used to replace
+PMC4310058_01,the patient,The patient,PATIENT,the operation,the operation,FINDING,HAS_SYMPTOM,tolerated
+PMC4310058_01,angulated spicules,Angulated spicules,PROCEDURE,osteoblastic rimming,osteoblastic rimming,PROCEDURE,TREATED_BY,of bone were of which lacked
+PMC4310058_01,osteoblastic rimming,osteoblastic rimming,PROCEDURE,others,others,PROCEDURE,TREATED_BY,while

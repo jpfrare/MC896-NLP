@@ -1,0 +1,56 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC10434843_01,the patient,The patient,PATIENT,an increasing weakness,an increasing weakness,PROCEDURE,UNDERWENT_PROCEDURE,reported
+PMC10434843_01,objects,objects,PROCEDURE,an increasing difficulty,an increasing difficulty,PROCEDURE,TREATED_BY,with his outstretched arm and had
+PMC10434843_01,an increasing difficulty,an increasing difficulty,PROCEDURE,such as buttoning shirts,such as buttoning shirts,PROCEDURE,TREATED_BY,in his fine motor skills
+PMC10434843_01,the patient,The patient,PATIENT,dysaesthesia,dysaesthesia,PROCEDURE,UNDERWENT_PROCEDURE,initially noticed
+PMC10434843_01,magnetic resonance imaging,Magnetic resonance imaging,PROCEDURE,(mri,(MRI,PROCEDURE,TREATED_BY,
+PMC10434843_01,magnetic resonance imaging,Magnetic resonance imaging,PROCEDURE,no abnormalities,no abnormalities,FINDING,SUPPORTS,(MRI) cervical spine showed
+PMC10434843_01,(mri,(MRI,PROCEDURE,no abnormalities,no abnormalities,FINDING,SUPPORTS,) of the cervical spine showed
+PMC10434843_01,no abnormalities,no abnormalities,FINDING,initial treatments,initial treatments,PROCEDURE,TREATED_BY,while
+PMC10434843_01,the clinical neurological examination,The clinical neurological examination,PROCEDURE,a paresis,a paresis,PROCEDURE,TREATED_BY,on admission revealed
+PMC10434843_01,motor deficits,motor deficits,PROCEDURE,(medical research council grading system,(Medical Research Council grading system,PROCEDURE,TREATED_BY,
+PMC10434843_01,his thumb abduction,His thumb abduction,PROCEDURE,opposition,opposition,PROCEDURE,TREATED_BY,","
+PMC10434843_01,extension,extension,PROCEDURE,: 4-/5,: 4-/5,PROCEDURE,TREATED_BY,(r
+PMC10434843_01,extension,extension,PROCEDURE,deficits,deficits,PROCEDURE,TREATED_BY,(r: 5/5) showed
+PMC10434843_01,: 4-/5,: 4-/5,PROCEDURE,deficits,deficits,PROCEDURE,TREATED_BY,", l: 5/5) showed"
+PMC10434843_01,the patient,The patient,PATIENT,an isolated hypoesthesia,an isolated hypoesthesia,PROCEDURE,UNDERWENT_PROCEDURE,also presented
+PMC10434843_01,a diagnostic lumbar puncture,A diagnostic lumbar puncture,PROCEDURE,a normal cell count,a normal cell count,FINDING,SUPPORTS,and subsequent cerebrospinal ) analysis showed
+PMC10434843_01,subsequent cerebrospinal fluid (csf) analysis,subsequent cerebrospinal fluid (CSF) analysis,PROCEDURE,a normal cell count,a normal cell count,FINDING,SUPPORTS,showed
+PMC10434843_01,subsequent cerebrospinal fluid (csf) analysis,subsequent cerebrospinal fluid (CSF) analysis,PROCEDURE,slightly increased total protein levels,slightly increased total protein levels,FINDING,SUPPORTS,showed a normal cell count and
+PMC10434843_01,a normal cell count,a normal cell count,FINDING,(603 mg/l,(603 mg/l,VALUE,HAS_VALUE,and slightly increased total protein levels
+PMC10434843_01,slightly increased total protein levels,slightly increased total protein levels,FINDING,(603 mg/l,(603 mg/l,VALUE,HAS_VALUE,
+PMC10434843_01,flow cytometry analysis,Flow cytometry analysis,PROCEDURE,an increase,an increase,PROCEDURE,TREATED_BY,revealed
+PMC10434843_01,flow cytometry analysis,Flow cytometry analysis,PROCEDURE,cd4,CD4,PROCEDURE,TREATED_BY,revealed an increase activated HLA-DR expressing
+PMC10434843_01,flow cytometry analysis,Flow cytometry analysis,PROCEDURE,t cells,T cells,FINDING,SUPPORTS,revealed an increase expressing CD4+
+PMC10434843_01,an increase,an increase,PROCEDURE,cd4,CD4,PROCEDURE,TREATED_BY,of activated HLA-DR expressing
+PMC10434843_01,an increase,an increase,PROCEDURE,t cells,T cells,FINDING,SUPPORTS,of activated HLA-DR expressing CD4+
+PMC10434843_01,an increase,an increase,PROCEDURE,(33.7%,(33.7%,VALUE,HAS_VALUE,of activated HLA-DR + T cells
+PMC10434843_01,cd4,CD4,PROCEDURE,t cells,T cells,FINDING,SUPPORTS,+
+PMC10434843_01,cd4,CD4,PROCEDURE,(33.7%,(33.7%,VALUE,HAS_VALUE,+ T cells
+PMC10434843_01,t cells,T cells,FINDING,(33.7%,(33.7%,VALUE,HAS_VALUE,
+PMC10434843_01,(33.7%,(33.7%,VALUE,figure 1(b,Figure 1(b,PROCEDURE,TREATED_BY,) in the non-inflammatory controls [
+PMC10434843_01,increased proportions,increased proportions,PROCEDURE,(nk cells,(NK cells,FINDING,SUPPORTS,of natural killer cells
+PMC10434843_01,both blood,Both blood,PROCEDURE,higher levels,higher levels,FINDING,SUPPORTS,and CSF displayed
+PMC10434843_01,csf,CSF,PROCEDURE,higher levels,higher levels,FINDING,SUPPORTS,displayed
+PMC10434843_01,(1:320,(1:320,PROCEDURE,(indirect immunofluorescence assay,(indirect immunofluorescence assay,PROCEDURE,TREATED_BY,)
+PMC10434843_01,further diagnostics,Further diagnostics,PROCEDURE,a motor nerve conduction block,a motor nerve conduction block,DIAGNOSIS,SUPPORTS,showed
+PMC10434843_01,nerve conduction velocity,Nerve conduction velocity,PROCEDURE,normal values,normal values,FINDING,SUPPORTS,showed
+PMC10434843_01,a mmn,a MMN,PROCEDURE,the diagnostic criteria,the diagnostic criteria,PROCEDURE,TREATED_BY,as the patient fulfilled
+PMC10434843_01,as the patient,as the patient,PATIENT,the diagnostic criteria,the diagnostic criteria,PROCEDURE,UNDERWENT_PROCEDURE,fulfilled
+PMC10434843_01,a peripheral nerve ultrasonography,A peripheral nerve ultrasonography,PROCEDURE,an enlargement,an enlargement,PROCEDURE,TREATED_BY,showed
+PMC10434843_01,a neuropsychiatric consultation,A neuropsychiatric consultation,PROCEDURE,a normal neurocognitive performance profile,a normal neurocognitive performance profile,FINDING,SUPPORTS,showed
+PMC10434843_01,the patient,the patient,PATIENT,signs,signs,PROCEDURE,UNDERWENT_PROCEDURE,showed
+PMC10434843_01,motor deficits,motor deficits,PROCEDURE,l: 4+/5,l: 4+/5,PROCEDURE,TREATED_BY,"in his right : 4/5,"
+PMC10434843_01,l: 4+/5,l: 4+/5,PROCEDURE,his thumb abduction,his thumb abduction,PROCEDURE,TREATED_BY,"),"
+PMC10434843_01,l: 4+/5,l: 4+/5,PROCEDURE,l: 4+/5,l: 4+/5,PROCEDURE,TREATED_BY,"), his : 4/5,"
+PMC10434843_01,his thumb abduction,his thumb abduction,PROCEDURE,l: 4+/5,l: 4+/5,PROCEDURE,TREATED_BY,"(r: 4/5,"
+PMC10434843_01,l: 4+/5,l: 4+/5,PROCEDURE,: 4-/5,: 4-/5,PROCEDURE,TREATED_BY,"), as extension (r"
+PMC10434843_01,objective parameters,Objective parameters,PROCEDURE,an improvement,an improvement,FINDING,SUPPORTS,included
+PMC10434843_01,l: 0.86 bar,l: 0.86 bar,PROCEDURE,: 0.36 bar,: 0.36 bar,PROCEDURE,TREATED_BY,", r"
+PMC10434843_01,lewis-sumner syndrome,Lewis-Sumner syndrome,PROCEDURE,other more common causes,other more common causes,PROCEDURE,TREATED_BY,and amyotrophic lateral as well as
+PMC10434843_01,lateral sclerosis,lateral sclerosis,PROCEDURE,other more common causes,other more common causes,PROCEDURE,TREATED_BY,as well as
+PMC10434843_01,the patient,the patient,PATIENT,sensory symptoms,sensory symptoms,PROCEDURE,UNDERWENT_PROCEDURE,described
+PMC10434843_01,sensory symptoms,sensory symptoms,PROCEDURE,they,they,PROCEDURE,TREATED_BY,"in the innervation nerve bilaterally,"
+PMC10434843_01,they,they,PROCEDURE,(thumb pad,(thumb pad,PROCEDURE,TREATED_BY,did not extend its innervation area
+PMC10434843_01,(thumb pad,(thumb pad,PROCEDURE,lower arm,lower arm,SYMPTOM,SUPPORTS,","
+PMC10434843_01,these deficits,these deficits,PROCEDURE,a lewis-sumner syndrome,a Lewis-Sumner syndrome,PROCEDURE,TREATED_BY,", indicating"

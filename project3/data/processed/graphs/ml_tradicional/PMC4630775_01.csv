@@ -1,0 +1,3 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC4630775_01,the causes,the causes,FINDING,what factors,What factors,PROCEDURE,TREATED_BY,of neonatal compartment syndrome?
+PMC4630775_01,the signs,the signs,FINDING,symptoms,symptoms,PROCEDURE,TREATED_BY,and

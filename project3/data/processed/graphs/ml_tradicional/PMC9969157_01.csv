@@ -1,0 +1,45 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC9969157_01,neonatal resuscitation,Neonatal resuscitation,PROCEDURE,the appearance,the Appearance,FINDING,SUPPORTS,was unremarkable and
+PMC9969157_01,neonatal resuscitation,Neonatal resuscitation,PROCEDURE,pulse,Pulse,PROCEDURE,TREATED_BY,"was unremarkable and the Appearance,"
+PMC9969157_01,neonatal resuscitation,Neonatal resuscitation,PROCEDURE,grimace,Grimace,PROCEDURE,TREATED_BY,"was unremarkable and , Pulse,"
+PMC9969157_01,neonatal resuscitation,Neonatal resuscitation,PROCEDURE,activity,Activity,FINDING,SUPPORTS,"was unremarkable and , Grimace,"
+PMC9969157_01,the appearance,the Appearance,FINDING,pulse,Pulse,PROCEDURE,TREATED_BY,","
+PMC9969157_01,the appearance,the Appearance,FINDING,grimace,Grimace,PROCEDURE,TREATED_BY,", Pulse,"
+PMC9969157_01,the appearance,the Appearance,FINDING,respiration,Respiration,PROCEDURE,TREATED_BY,", Pulse, Activity, and"
+PMC9969157_01,pulse,Pulse,PROCEDURE,grimace,Grimace,PROCEDURE,TREATED_BY,","
+PMC9969157_01,pulse,Pulse,PROCEDURE,activity,Activity,FINDING,SUPPORTS,", Grimace,"
+PMC9969157_01,grimace,Grimace,PROCEDURE,activity,Activity,FINDING,SUPPORTS,","
+PMC9969157_01,grimace,Grimace,PROCEDURE,at 1 and 5 min,at 1 and 5 min,VALUE,HAS_VALUE,", Activity, 8 and 9"
+PMC9969157_01,activity,Activity,FINDING,respiration,Respiration,PROCEDURE,TREATED_BY,", and"
+PMC9969157_01,activity,Activity,FINDING,at 1 and 5 min,at 1 and 5 min,VALUE,HAS_VALUE,", and Respiration 8 and 9"
+PMC9969157_01,respiration,Respiration,PROCEDURE,at 1 and 5 min,at 1 and 5 min,VALUE,HAS_VALUE,(APGAR)s were 8 and 9
+PMC9969157_01,the birth weight,The birth weight,SYMPTOM,length 47.5 cm,length 47.5 cm,VALUE,HAS_VALUE,"was 2.46 kg,"
+PMC9969157_01,the birth weight,The birth weight,SYMPTOM,head circumference 32.5 cm,head circumference 32.5 cm,VALUE,HAS_VALUE,"was 2.46 kg cm, and"
+PMC9969157_01,length 47.5 cm,length 47.5 cm,VALUE,head circumference 32.5 cm,head circumference 32.5 cm,VALUE,HAS_VALUE,", and"
+PMC9969157_01,a peripheral intravenous line,A peripheral intravenous line,PROCEDURE,10% dextrose fluids,10% dextrose fluids,VALUE,HAS_VALUE,was placed and
+PMC9969157_01,serum acylcarnitine profile,serum acylcarnitine profile,FINDING,elevation,elevation,PROCEDURE,TREATED_BY,was consistent with LCHADD given
+PMC9969157_01,echocardiogram,Echocardiogram,PROCEDURE,a small patent ductus arteriosus,a small patent ductus arteriosus,DIAGNOSIS,SUPPORTS,shortly after arrival showed
+PMC9969157_01,echocardiogram,Echocardiogram,PROCEDURE,patent foramen,patent foramen,PROCEDURE,TREATED_BY,shortly after arrival ductus arteriosus and
+PMC9969157_01,a small patent ductus arteriosus,a small patent ductus arteriosus,DIAGNOSIS,patent foramen,patent foramen,PROCEDURE,TREATED_BY,and
+PMC9969157_01,(chicago,(Chicago,PROCEDURE,united states,United States,PROCEDURE,TREATED_BY,", IL,"
+PMC9969157_01,(chicago,(Chicago,PROCEDURE,solcarb,SolCarb,PROCEDURE,TREATED_BY,", IL, States),"
+PMC9969157_01,(chicago,(Chicago,PROCEDURE,westbury,Westbury,PROCEDURE,TREATED_BY,", IL, , SolCarb ("
+PMC9969157_01,united states,United States,PROCEDURE,solcarb,SolCarb,PROCEDURE,TREATED_BY,"),"
+PMC9969157_01,united states,United States,PROCEDURE,westbury,Westbury,PROCEDURE,TREATED_BY,"), SolCarb ("
+PMC9969157_01,united states,United States,PROCEDURE,united states,United States,PROCEDURE,TREATED_BY,"), SolCarb , NY,"
+PMC9969157_01,solcarb,SolCarb,PROCEDURE,westbury,Westbury,PROCEDURE,TREATED_BY,(
+PMC9969157_01,solcarb,SolCarb,PROCEDURE,united states,United States,PROCEDURE,TREATED_BY,"(Westbury, NY,"
+PMC9969157_01,solcarb,SolCarb,PROCEDURE,similac liquid protein fortifier,Similac liquid protein fortifier,FINDING,SUPPORTS,"(Westbury, ), and"
+PMC9969157_01,westbury,Westbury,PROCEDURE,united states,United States,PROCEDURE,TREATED_BY,", NY,"
+PMC9969157_01,westbury,Westbury,PROCEDURE,similac liquid protein fortifier,Similac liquid protein fortifier,FINDING,SUPPORTS,", NY, ), and"
+PMC9969157_01,united states,United States,PROCEDURE,similac liquid protein fortifier,Similac liquid protein fortifier,FINDING,SUPPORTS,"), and"
+PMC9969157_01,similac liquid protein fortifier,Similac liquid protein fortifier,FINDING,abbott park,Abbott Park,PROCEDURE,TREATED_BY,(
+PMC9969157_01,similac liquid protein fortifier,Similac liquid protein fortifier,FINDING,united states,United States,PROCEDURE,TREATED_BY,"(Abbott Park, IL,"
+PMC9969157_01,similac liquid protein fortifier,Similac liquid protein fortifier,FINDING,formulas,formulas,PROCEDURE,TREATED_BY,(Abbott Park United States)
+PMC9969157_01,abbott park,Abbott Park,PROCEDURE,united states,United States,PROCEDURE,TREATED_BY,", IL,"
+PMC9969157_01,abbott park,Abbott Park,PROCEDURE,formulas,formulas,PROCEDURE,TREATED_BY,", IL, United States)"
+PMC9969157_01,united states,United States,PROCEDURE,formulas,formulas,PROCEDURE,TREATED_BY,)
+PMC9969157_01,one episode,one episode,VALUE,then hematochezia,then hematochezia,PROCEDURE,TREATED_BY,of emesis and
+PMC9969157_01,an abdominal x-ray,An abdominal x-ray,SYMPTOM,pneumatosis intestinalis,pneumatosis intestinalis,PROCEDURE,TREATED_BY,demonstrated
+PMC9969157_01,an abdominal x-ray,An abdominal x-ray,SYMPTOM,(modified bell stage iia,(modified Bell Stage IIa,PROCEDURE,TREATED_BY,demonstrated pneumatosis intestinalis diagnosed with NEC
+PMC9969157_01,pneumatosis intestinalis,pneumatosis intestinalis,PROCEDURE,(modified bell stage iia,(modified Bell Stage IIa,PROCEDURE,TREATED_BY,and he was diagnosed with NEC

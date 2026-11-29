@@ -1,0 +1,72 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC11420039_01,the patient's condition,the patient's condition,PATIENT,a visit,a visit,PROCEDURE,UNDERWENT_PROCEDURE,"worsened, prompting"
+PMC11420039_01,the patient,the patient,PATIENT,erythematous papules,erythematous papules,PROCEDURE,UNDERWENT_PROCEDURE,exhibited
+PMC11420039_01,the patient,the patient,PATIENT,pustules,pustules,PROCEDURE,UNDERWENT_PROCEDURE,"exhibited erythematous papules,"
+PMC11420039_01,the patient,the patient,PATIENT,( figure,( Figure,PROCEDURE,UNDERWENT_PROCEDURE,"exhibited erythematous papules, pustules"
+PMC11420039_01,erythematous papules,erythematous papules,PROCEDURE,pustules,pustules,PROCEDURE,TREATED_BY,","
+PMC11420039_01,erythematous papules,erythematous papules,PROCEDURE,( figure,( Figure,PROCEDURE,TREATED_BY,", pustules"
+PMC11420039_01,pustules,pustules,PROCEDURE,( figure,( Figure,PROCEDURE,TREATED_BY,
+PMC11420039_01,laboratory investigations,Laboratory investigations,PROCEDURE,any significant abnormalities,any significant abnormalities,FINDING,SUPPORTS,did not reveal
+PMC11420039_01,direct immunofluorescence,direct immunofluorescence,PROCEDURE,(dif,(DIF,PROCEDURE,TREATED_BY,
+PMC11420039_01,(dif,(DIF,PROCEDURE,linear deposits,linear deposits,PROCEDURE,TREATED_BY,") was performed lesions, showing"
+PMC11420039_01,the patient's overall skin condition,The patient's overall skin condition,PATIENT,she,she,PATIENT,HAS_SYMPTOM,"significantly improved, and"
+PMC11420039_01,the patient,the patient,PATIENT,a small number,a small number,DIAGNOSIS,HAS_SYMPTOM,developed
+PMC11420039_01,a small number,a small number,DIAGNOSIS,readmission,readmission,PROCEDURE,TREATED_BY,"of new skin body, prompting"
+PMC11420039_01,the methylprednisolone dosage,The methylprednisolone dosage,FINDING,12 mg,12 mg,VALUE,HAS_VALUE,was adjusted to the morning and
+PMC11420039_01,12 mg,12 mg,VALUE,dupilumab injection,dupilumab injection,PROCEDURE,TREATED_BY,"in the evening, and"
+PMC11420039_01,the patient,the patient,PATIENT,symptoms,symptoms,PROCEDURE,UNDERWENT_PROCEDURE,developed
+PMC11420039_01,the patient's symptoms,The patient's symptoms,PATIENT,transfer,transfer,PROCEDURE,UNDERWENT_PROCEDURE,"worsened gradually, failure, necessitating"
+PMC11420039_01,chest ct,Chest CT,PROCEDURE,patchy changes,patchy changes,PROCEDURE,TREATED_BY,revealed
+PMC11420039_01,chest ct,Chest CT,PROCEDURE,( figure,( Figure,PROCEDURE,TREATED_BY,revealed patchy changes
+PMC11420039_01,chest ct,Chest CT,PROCEDURE,head,head,PROCEDURE,TREATED_BY,"revealed patchy changes ), while"
+PMC11420039_01,patchy changes,patchy changes,PROCEDURE,( figure,( Figure,PROCEDURE,TREATED_BY,
+PMC11420039_01,patchy changes,patchy changes,PROCEDURE,head,head,PROCEDURE,TREATED_BY,"( Figure 4 ), while"
+PMC11420039_01,patchy changes,patchy changes,PROCEDURE,mri,MRI,PROCEDURE,TREATED_BY,( Figure 4 head CT and
+PMC11420039_01,( figure,( Figure,PROCEDURE,head,head,PROCEDURE,TREATED_BY,"4 ), while"
+PMC11420039_01,( figure,( Figure,PROCEDURE,mri,MRI,PROCEDURE,TREATED_BY,"4 ), head CT and"
+PMC11420039_01,( figure,( Figure,PROCEDURE,no significant abnormalities,no significant abnormalities,FINDING,SUPPORTS,"4 ), and MRI showed"
+PMC11420039_01,head,head,PROCEDURE,mri,MRI,PROCEDURE,TREATED_BY,CT and
+PMC11420039_01,head,head,PROCEDURE,no significant abnormalities,no significant abnormalities,FINDING,SUPPORTS,CT and MRI showed
+PMC11420039_01,head,head,PROCEDURE,( figures,( Figures,PROCEDURE,TREATED_BY,CT and MRI no significant abnormalities
+PMC11420039_01,mri,MRI,PROCEDURE,no significant abnormalities,no significant abnormalities,FINDING,SUPPORTS,showed
+PMC11420039_01,mri,MRI,PROCEDURE,( figures,( Figures,PROCEDURE,TREATED_BY,showed no significant abnormalities
+PMC11420039_01,no significant abnormalities,no significant abnormalities,FINDING,( figures,( Figures,PROCEDURE,TREATED_BY,
+PMC11420039_01,high-throughput pathogenic microorganism sequencing,High-throughput pathogenic microorganism sequencing,FINDING,next generation sequencing,Next Generation Sequencing,PROCEDURE,TREATED_BY,in peripheral blood (
+PMC11420039_01,high-throughput pathogenic microorganism sequencing,High-throughput pathogenic microorganism sequencing,FINDING,", ngs",", NGS",PROCEDURE,TREATED_BY,in peripheral blood Next Generation Sequencing
+PMC11420039_01,next generation sequencing,Next Generation Sequencing,PROCEDURE,", ngs",", NGS",PROCEDURE,TREATED_BY,
+PMC11420039_01,next generation sequencing,Next Generation Sequencing,PROCEDURE,the presence,the presence,FINDING,SUPPORTS,", NGS) suggested"
+PMC11420039_01,next generation sequencing,Next Generation Sequencing,PROCEDURE,(vzv,(VZV,PROCEDURE,TREATED_BY,", NGS) human herpesvirus 3"
+PMC11420039_01,", ngs",", NGS",PROCEDURE,the presence,the presence,FINDING,SUPPORTS,) suggested
+PMC11420039_01,", ngs",", NGS",PROCEDURE,(vzv,(VZV,PROCEDURE,TREATED_BY,) suggested the human herpesvirus 3
+PMC11420039_01,the presence,the presence,FINDING,(vzv,(VZV,PROCEDURE,TREATED_BY,of human herpesvirus 3
+PMC11420039_01,the presence,the presence,FINDING,human herpesvirus,human herpesvirus,PROCEDURE,TREATED_BY,"of human herpesvirus VZV),"
+PMC11420039_01,(vzv,(VZV,PROCEDURE,human herpesvirus,human herpesvirus,PROCEDURE,TREATED_BY,"),"
+PMC11420039_01,(vzv,(VZV,PROCEDURE,(cmv,(CMV,PROCEDURE,TREATED_BY,"), human herpesvirus 5"
+PMC11420039_01,(vzv,(VZV,PROCEDURE,human herpesvirus,human herpesvirus,PROCEDURE,TREATED_BY,"), human CMV),"
+PMC11420039_01,human herpesvirus,human herpesvirus,PROCEDURE,(cmv,(CMV,PROCEDURE,TREATED_BY,5
+PMC11420039_01,human herpesvirus,human herpesvirus,PROCEDURE,human herpesvirus,human herpesvirus,PROCEDURE,TREATED_BY,"5 (CMV),"
+PMC11420039_01,human herpesvirus,human herpesvirus,PROCEDURE,(hsv1,(HSV1,PROCEDURE,TREATED_BY,5 (CMV human herpesvirus 1
+PMC11420039_01,(cmv,(CMV,PROCEDURE,human herpesvirus,human herpesvirus,PROCEDURE,TREATED_BY,"),"
+PMC11420039_01,(cmv,(CMV,PROCEDURE,(hsv1,(HSV1,PROCEDURE,TREATED_BY,"), human herpesvirus 1"
+PMC11420039_01,human herpesvirus,human herpesvirus,PROCEDURE,(hsv1,(HSV1,PROCEDURE,TREATED_BY,1
+PMC11420039_01,human herpesvirus,human herpesvirus,PROCEDURE,(ebv,(EBV,PROCEDURE,TREATED_BY,1 (HSV1 human herpesvirus 4
+PMC11420039_01,(ebv,(EBV,PROCEDURE,"100,000 ( table","100,000 ( Table",VALUE,HAS_VALUE,"), with sequence counts exceeding"
+PMC11420039_01,intravenous immunoglobulin,intravenous immunoglobulin,FINDING,immunity,immunity,PROCEDURE,TREATED_BY,was added to boost
+PMC11420039_01,the patient's autoimmune antibody spectrum,the patient's autoimmune antibody spectrum,PATIENT,positive anti-recombinant ro-52 antibodies,positive anti-recombinant RO-52 antibodies,FINDING,HAS_SYMPTOM,indicated
+PMC11420039_01,the patient's autoimmune antibody spectrum,the patient's autoimmune antibody spectrum,PATIENT,anti-nuclear antibodies,anti-nuclear antibodies,FINDING,HAS_SYMPTOM,"indicated positive anti-recombinant RO-52 antibodies,"
+PMC11420039_01,the patient's autoimmune antibody spectrum,the patient's autoimmune antibody spectrum,PATIENT,anti-ssa antibodies,anti-SSA antibodies,FINDING,HAS_SYMPTOM,"indicated positive anti-recombinant antibodies, and"
+PMC11420039_01,positive anti-recombinant ro-52 antibodies,positive anti-recombinant RO-52 antibodies,FINDING,( table,( Table,PROCEDURE,TREATED_BY,", anti-nuclear antibodies and anti-SSA antibodies"
+PMC11420039_01,anti-nuclear antibodies,anti-nuclear antibodies,FINDING,( table,( Table,PROCEDURE,TREATED_BY,", and anti-SSA antibodies"
+PMC11420039_01,anti-ssa antibodies,anti-SSA antibodies,FINDING,( table,( Table,PROCEDURE,TREATED_BY,
+PMC11420039_01,further inquiry,Further inquiry,PROCEDURE,noticeable symptoms,noticeable symptoms,PROCEDURE,TREATED_BY,into the medical history revealed
+PMC11420039_01,the patient,the patient,PATIENT,a decreased level,a decreased level,FINDING,HAS_SYMPTOM,gradually developed
+PMC11420039_01,subsequent lumbar puncture,Subsequent lumbar puncture,PROCEDURE,enterococcus,Enterococcus,PROCEDURE,TREATED_BY,revealed
+PMC11420039_01,subsequent lumbar puncture,Subsequent lumbar puncture,PROCEDURE,human herpesvirus,human herpesvirus,PROCEDURE,TREATED_BY,revealed Enterococcus and
+PMC11420039_01,thymosin alpha-1,thymosin alpha-1,PROCEDURE,t cells,T cells,FINDING,SUPPORTS,was used to boost
+PMC11420039_01,thymosin alpha-1,thymosin alpha-1,PROCEDURE,the overall immune system,the overall immune system,FINDING,SUPPORTS,was used to T cells and
+PMC11420039_01,the patient's condition,the patient's condition,PATIENT,she,she,PATIENT,HAS_SYMPTOM,"improved, and"
+PMC11420039_01,she,she,PATIENT,her consciousness level,her consciousness level,FINDING,HAS_SYMPTOM,"was transferred out ICU, but"
+PMC11420039_01,her consciousness level,her consciousness level,FINDING,eyes,eyes,PROCEDURE,TREATED_BY,"remained incomplete, ability to open"
+PMC11420039_01,eyes,eyes,PROCEDURE,inability,inability,PROCEDURE,TREATED_BY,spontaneously but
+PMC11420039_01,eyes,eyes,PROCEDURE,commands,commands,PROCEDURE,TREATED_BY,spontaneously but inability to follow
+PMC11420039_01,inability,inability,PROCEDURE,commands,commands,PROCEDURE,TREATED_BY,to follow

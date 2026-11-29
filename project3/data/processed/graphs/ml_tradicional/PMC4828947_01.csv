@@ -1,0 +1,17 @@
+case_id,e1_normalizado,e1_text,e1_type,e2_normalizado,e2_text,e2_type,relation_label,intermediate_text
+PMC4828947_01,(eeg,(EEG,PROCEDURE,complex partial seizures,complex partial seizures,PROCEDURE,TREATED_BY,") analysis, found to have"
+PMC4828947_01,the dysphasia,the dysphasia,FINDING,nose,nose,PROCEDURE,TREATED_BY,continued and frequently there was
+PMC4828947_01,the patient,the patient,PATIENT,1-2 seizures,1-2 seizures,PROCEDURE,UNDERWENT_PROCEDURE,had
+PMC4828947_01,neurological examination,Neurological examination,PROCEDURE,no abnormalities,no abnormalities,FINDING,SUPPORTS,demonstrated
+PMC4828947_01,(mri,(MRI,PROCEDURE,a cortical lesion,a cortical lesion,FINDING,SUPPORTS,) scan showed
+PMC4828947_01,interictal eeg,interictal EEG,PROCEDURE,an epileptiform focus,an epileptiform focus,PROCEDURE,TREATED_BY,showed
+PMC4828947_01,interictal eeg,interictal EEG,PROCEDURE,congruent,congruent,PROCEDURE,TREATED_BY,"showed an epileptiform temporal lobe,"
+PMC4828947_01,an epileptiform focus,an epileptiform focus,PROCEDURE,congruent,congruent,PROCEDURE,TREATED_BY,"in the left temporal lobe,"
+PMC4828947_01,the surgical treatment,The surgical treatment,PROCEDURE,(penfield procedure,(Penfield procedure,PROCEDURE,TREATED_BY,consisted of an awake craniotomy
+PMC4828947_01,who grade i. one part,WHO Grade I. One part,VALUE,[figure,[Figure,PROCEDURE,TREATED_BY,of the lesion
+PMC4828947_01,[figure,[Figure,PROCEDURE,"a nodular myxoid, mucinous aspect","a nodular myxoid, mucinous aspect",FINDING,SUPPORTS,3] had
+PMC4828947_01,this part,This part,PROCEDURE,who grade i.,WHO Grade I.,PROCEDURE,TREATED_BY,"of the lesion a DNET,"
+PMC4828947_01,who grade i.,WHO Grade I.,PROCEDURE,[figure,[Figure,PROCEDURE,TREATED_BY,The other part of the lesion
+PMC4828947_01,[figure,[Figure,PROCEDURE,a clear neuronal and glial component,a clear neuronal and glial component,DIAGNOSIS,SUPPORTS,4] had
+PMC4828947_01,glial cells,Glial cells,FINDING,ki-67-staining,Ki-67-staining,PROCEDURE,TREATED_BY,"stained positive with GFAP, and"
+PMC4828947_01,the patient,the patient,PATIENT,mixed speech disturbances,mixed speech disturbances,PROCEDURE,UNDERWENT_PROCEDURE,had
