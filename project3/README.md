@@ -3,7 +3,7 @@
 
 ## Slides
 
-* **Apresentação (PDF):** [Extração de Grafos de Casos Clínicos (Modelos de Linguagem) - NoLarPing.pptx.pdf](<assets/slides/Extração de Grafos de Casos Clínicos (Modelos de Linguagem) - NoLarPing.pdf>)
+* **Apresentação (PDF):** [Extração de Grafos de Casos Clínicos (Modelos de Linguagem) - NoLarPing.pdf](<assets/slides/Extração de Grafos de Casos Clínicos (Modelos de Linguagem) - NoLarPing.pdf>)
 
 ## Demonstração Executável
 
