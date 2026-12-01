@@ -1,86 +1,142 @@
+# P3 - Template da Primeira Entrega
+*2026.2 Processamento de Línguas Naturais*
+
+# Estrutura de sua pasta de projeto
+
+A fim de uniformizar os repositórios de projetos da disciplina, os diretórios de seu repositório deverão ser nomeados conforme segue.
+
+A estrutura aqui apresentada é uma simplificação daquela proposta pelo [Cookiecutter Data Science](https://drivendata.github.io/cookiecutter-data-science/). Também será aceito que o projeto adote a estrutura completa do Cookiecutter Data Science e isso será considerado um diferencial. A estrutura geral é a seguinte e será detalhada a seguir:
+
+~~~
+...
+│
+└── project3
+    |
+    ├── README.md  <- texto da Entrega 3 do projeto
+    │
+    ├── data
+    │   ├── external       <- dados de terceiros em formato usado para entrada na transformação
+    │   ├── interim        <- dados intermediários, e.g., resultado de transformação
+    │   ├── processed      <- dados finais usados para a publicação
+    │   └── raw            <- dados originais sem modificações
+    │
+    ├── pipelines
+    │   ├── notebooks      <- Jupyter notebooks ou equivalentes
+    │   └── workflows      <- workflows Orange ou equivalentes 
+    |
+    ├── src                <- fonte em linguagem de programação ou sistema (e.g., Cytoscape)
+    │   └── README.md      <- instruções básicas de instalação/execução
+    │
+    └── assets             <- mídias usadas no projeto
+        ├── images         <- imagens usadas no texto do README.md
+        └── slides         <- slides em PDF
+~~~
+
+Na raiz da pasta `project3` deve haver um arquivo de nome `README.md` contendo a apresentação do projeto, como detalhado na seção seguinte.
+
+## `data`
+
+Arquivos de dados usados no projeto, quando isso ocorrer.
+
+## `pipelines`
+
+Processos implementados no projeto que tenham sido executados em algum mecanismo de workflow, como o Orange, ou de notebook, como o Jupyter ou R.
+
+## `src`
+
+Coloque aqui os projetos em Cytoscape. Além disso, código implementado em alguma linguagem de programação, se houver, além dos workflows e notebooks.
+
+Projeto na linguagem escolhida caso não seja usado o notebook, incluindo todos os arquivos de dados e bibliotecas necessários para a sua execução. Só coloque código Python ou Java aqui se ele não rodar dentro do notebook.
+
+Acrescente na raiz um arquivo `README.md` com as instruções básicas de instalação e execução.
+
+## `assets`
+
+Qualquer mídia usada no seu projeto: vídeo, imagens, animações, slides etc. Coloque os arquivos aqui (mesmo que você mantenha uma cópia no diretório do código).
+
+-----
+
+## `README.md` da raiz do `project2`
+
+Segue abaixo o modelo de como deve ser apresentado e documentado o projeto. Há partes do modelo a seguir que têm uma marcação específica indicando que **não devem ser literalmente transcritas**:
+
+Trecho entre `<...>` representa algo que deve ser substituído pelo indicado. Nesse caso, você não deve manter os símbolos `<...>`.
+> Parágrafos que aparecem neste modo de citação representa algo que deve ser substituído pelo explicado.
+
+No modelo a seguir são colocados exemplos ilustrativos, que serão substituídos pelos do seu projeto.
+
+> # Modelo para Apresentação da Entrega 1 do Projeto (Arquivo README.md)
+
 # Projeto `<Título em Português>`
 # Project `<Title in English>`
 
-> **Rascunho.** Esqueleto que segue o [template do P3](https://github.com/santanche/nlp2learn/tree/main/projects/2026/template/project3).
-> Seções com `<...>` ou em citação ainda precisam ser preenchidas.
-> Para trabalhar no código, leia [`src/README.md`](src/README.md).
-
 ## Slides
 
-> Link para o PDF da apresentação (em `assets/slides/`).
+> Coloque aqui o link para o PDF da apresentação da parte 3.
 
 ## Demonstração Executável
 
-> Link para notebook (Binder/Colab) e/ou página web com os resultados.
-> Link para a **aplicação** que usa o grafo de conhecimento.
+> Coloque aqui um link para uma demonstração executável do seu código. Pode ser um Jupyter notebook (rodando no Binder ou no Colab) e/ou uma página Web que apresente visualmente seus resultados.
+> Aqui deve constar também um link para a aplicação que usará a árvore de conhecimento.
 
 ## Metodologia
+> Descreva aqui a metodologia que foi usada para a extração do grafo de conhecimento. Você pode apresentar um diagrama, com estágios e descrever cada um deles.
 
-> Diagrama com os estágios do pipeline e descrição de cada um.
+> Nesta seção podem aparecer destaques de código como indicado a seguir. Note que foi usada uma técnica de highlight de código, que envolve colocar o nome da linguagem na abertura de um trecho com `~~~`, tal como `~~~python`.
+>
+> Os destaques de código devem ser trechos pequenos de poucas linhas, que estejam diretamente ligados a alguma explicação. Não utilize trechos extensos de código. Se algum código funcionar online (tal como um Jupyter Notebook), aqui pode haver links. No caso do Jupyter, preferencialmente para o Binder abrindo diretamente o notebook em questão.
 
-Infraestrutura comum: todos os pipelines implementam a mesma interface (`src/kg/pipeline.py`) e produzem
-tabelas de nós e arestas no mesmo esquema (`src/kg/schema.py`). O orquestrador `run.py` executa e avalia
-todos do mesmo jeito (`src/kg/evaluate.py`), contra o gold v2 (`data/gold_v2/`).
+~~~python
+df = pd.read_excel("/content/drive/My Drive/Colab Notebooks/dataset.xlsx");
+sns.set(color_codes=True);
+sns.distplot(df.Hemoglobin);
+plt.show();
+~~~
 
 ### Confronto com Trabalho Anterior
 
-> Comparação P1 × P2 × P3 a partir de `data/processed/evaluation/report.md`.
-
-No P2, o P1 era avaliado de ponta a ponta e os modelos de ML recebiam as entidades do gold. No P3, todos os
-pipelines são avaliados nas mesmas duas situações: só relações (entidades do gold) e ponta a ponta (só o texto).
-Um baseline de regras (`baseline_regras`) roda nos mesmos textos e serve de piso.
+> Apresente dentro desta subseção um texto confrontando esta versão com a anterior. O confronto pode ser qualitativo ou baseado em comparações experimentais.
 
 ## Trabalhos Estudados
 
-> Referências da literatura e como influenciaram o projeto.
+> Se foram feitas pesquisas de outros trabalhos, debata brevemente as referências.
 
-## Fonte de Dados Adicionais
+## Fonte de Dados Adicionais 
 
-**MACCROBAT2018**: Caufield, J. H. (2019). 200 relatos de caso do PubMed Central com entidades anotadas
-por humanos (formato brat). Licença CC BY 4.0. [doi:10.6084/m9.figshare.9764942.v2](https://doi.org/10.6084/m9.figshare.9764942.v2)
-
-Papel no projeto: conjunto de avaliação de entidades com anotação humana (o gold do MultiCaRe foi anotado
-por LLM) e possível base de treino. Carregado por `kg.data.load_maccrobat()`.
-
-> Outras fontes (ontologias etc.), se usadas.
+> Descreva aqui a fonte (ou fontes) de dados adicionais usada, seu link, resumo e papel da fonte na aplicação.
 
 ## Modelo Lógico
 
-> Imagem do modelo lógico em `assets/images/`.
-
-Esquema proposto (`src/kg/schema.py`):
-
-* **Nós:** `PATIENT`, `SYMPTOM`, `DIAGNOSIS`, `FINDING`, `PROCEDURE`, `MEDICATION`, `VALUE` (com `value`, `unit`, `frequency`)
-* **Arestas:** `HAS_SYMPTOM`, `UNDERWENT_PROCEDURE`, `SUPPORTS`, `TREATED_BY`, `HAS_VALUE`
+> Modelo de grafo que a equipe criou. Para o modelo de grafos de propriedades, utilize este
+> [modelo de base](https://docs.google.com/presentation/d/10RN7bDKUka_Ro2_41WyEE76Wxm4AioiJOrsh6BRY3Kk/edit?usp=sharing) para construir o seu.
+> Coloque a imagem do PNG do seu modelo lógico como ilustrado abaixo (a imagem estará na pasta `image`):
+>
+> ![Modelo Lógico de Grafos](images/modelo-logico-grafos.png)
 
 ## Análises que podem ser realizadas
 
-> Discussão das análises possíveis com o grafo.
+> Apresente aqui uma análise  uma discussão de análises que podem ser realizadas com o seu grafo.
 
 ## Ferramentas
 
-> Panorama das ferramentas usadas.
+> Panorama das ferramentas utilizadas incluindo discussão sobre o uso das mesmas.
 
 ## Resultados
 
-> Resultados principais e imagens do grafo.
+> Descrição e discussão dos resultados mais importantes obtidos.
+>
+> Você pode apresentar imagens apresentando o grafo e discutir o que obteve.
 
 ### Aplicação
 
-> Descrição e capturas de tela da aplicação.
+> Como parte dos resultados, descreva a aplicação desenvolvida. Coloque capturas de tela de seu funcionamento.
 
 ## Como Modelos de Linguagem foram Usados
 
-> Tarefas em que os modelos de linguagem foram usados.
-
-Observação de método:
-- O gold de teste do P3 (`data/gold_v2/`, 11 casos) foi **anotado por um LLM (Claude, Anthropic)**
-  seguindo as regras em `data/gold_v2/README.md` e **revisado por <nome>**.
-- As anotações de treino (`data/train/`) vêm do P2 e foram feitas com apoio do Google Gemini 3.1 Pro.
-- O MACCROBAT (anotação humana) entra como referência independente para entidades.
+> Descreva aqui em que tarefas os modelos de linguagem foram usados.
 
 ## Referências Bibliográficas
 
-* Nievas Offidani, M. et al. (2025). An Open-Source Clinical Case Dataset for Medical Image Classification and Multimodal AI Applications. *Data*, 10(8), 123. https://doi.org/10.3390/DATA10080123
-* Caufield, J. H. (2019). MACCROBAT2018. figshare. https://doi.org/10.6084/m9.figshare.9764942.v2
-* Ji, S. et al. (2022). A Survey on Knowledge Graphs: Representation, Acquisition, and Applications. *IEEE TNNLS*, 33(2), 494–514. https://doi.org/10.1109/TNNLS.2021.3070843
+> Lista de artigos, links e referências bibliográficas.
+>
+> Fiquem à vontade para escolher o padrão de referenciamento preferido pelo grupo.
