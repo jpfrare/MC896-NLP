@@ -3,7 +3,7 @@
 
 ## Slides
 
-* **Apresentação (PDF):** [Extração de Grafos de Casos Clínicos (Modelos de Linguagem) - NoLarPing.pptx.pdf](<assets/slides/Extração de Grafos de Casos Clínicos (Modelos de Linguagem) - NoLarPing.pptx.pdf>)
+* **Apresentação (PDF):** [Extração de Grafos de Casos Clínicos (Modelos de Linguagem) - NoLarPing.pptx.pdf](<assets/slides/Extração de Grafos de Casos Clínicos (Modelos de Linguagem) - NoLarPing.pdf>)
 
 ## Demonstração Executável
 
@@ -50,7 +50,7 @@ Para extrair entidades clínicas tipadas, atributos contextuais (`polarity` e `t
 
 * **Formatação e Particionamento:** O corpus **MACCROBAT 2020** (200 relatos clínicos anotados manualmente no padrão BRAT) foi convertido pelo script `process_maccrobat.py` em pares de instrução e resposta JSON (`70%` treino / 140 casos, `15%` validação / 30 casos, `15%` teste / 30 casos), utilizando o prompt:
   `"Extract clinical entities, attributes, relations, and temporal overlap groups from the text as valid JSON.\n\nCASE: <texto_clinico>"`.
-* **Adaptação Eficiente em Parâmetros (LoRA):** Aplicamos LoRA (`r=16`, `lora_alpha=32`, `lora_dropout=0.05`) sobre todas as projeções lineares de atenção e MLP (`q_proj`, `k_proj`, `v_proj`, `o_proj`, `gate_proj`, `up_proj`, `down_proj`) em precisão nativa `bfloat16` sobre GPU **NVIDIA H100 (80 GB HBM3)** no cluster SLURM (`ict-h100`).
+* **Adaptação Eficiente em Parâmetros (LoRA):** Aplicamos LoRA (`r=16`, `lora_alpha=32`, `lora_dropout=0.05`) sobre todas as projeções lineares de atenção e MLP (`q_proj`, `k_proj`, `v_proj`, `o_proj`, `gate_proj`, `up_proj`, `down_proj`) em precisão nativa `bfloat16` sobre GPU **NVIDIA H100 (80 GB HBM3)** em um cluster SLURM.
 * **Preservação do Encerramento Estrutural (`EOS`):** Configuramos `tokenizer.unk_token` como `pad_token` para não mascarar o token `</s>` na função de perda, permitindo que o modelo aprendesse exatamente o ponto de fechamento do JSON dentro da janela completa de `8192` tokens.
 
 ~~~python
@@ -121,14 +121,6 @@ Para avaliar o impacto prático da nova arquitetura na aplicação clínica, con
 
 Além de mais que dobrar o número absoluto de casos jogáveis (de 15 para 32), o pipeline do Projeto 3 elimina falsas pistas diagnósticas ao preservar a marcação de negação (`polarity="NEG"` em expressões como *"sem febre"* ou *"infarto descartado"*), impedindo que sintomas ou diagnósticos excluídos sejam tratados como presentes pelo simulador.
 
-## Trabalhos Estudados
-
-* **Labrak et al. (2024) — *BioMistral: A Collection of Open-Source Pretrained Large Language Models for Medical Domains*:** Fundamentação do modelo base (`BioMistral-7B`), pré-treinado continuamente sobre o *PubMed Central Open Access Subset* a partir do Mistral-7B-v0.1.
-* **Jiang et al. (2023) — *Mistral 7B*:** Base arquitetural para compreensão de contextos longos clínicos com baixo consumo de memória via *Grouped-Query Attention* (GQA) e *Sliding Window Attention* (SWA).
-* **Hu et al. (2022) — *LoRA: Low-Rank Adaptation of Large Language Models*:** Técnica de adaptação eficiente utilizada para especializar o BioMistral-7B na geração de grafos JSON sem perda do conhecimento biomédico pré-treinado.
-* **Caufield et al. (2019) — *MACCROBAT: Manual Annotation of Clinical Case Reports*:** Esquema fino de anotação biomédica (entidades, modificadores, polaridade, tendência temporal e grupos de sobreposição) utilizado como supervisão e referência estrutural.
-* **Nievas Offidani et al. (2025) — *MultiCaRe Dataset*:** Corpus multimodal de relatos de casos clínicos do PubMed Central sobre o qual realizamos a inferência em larga escala e a extração de metadados bibliográficos e termos MeSH.
-
 ## Fonte de Dados Adicionais
 
 Como complemento ao conjunto de dados **MultiCaRe**, integramos duas fontes estruturais fundamentais:
@@ -160,19 +152,23 @@ Para suportar múltiplos extratores (regras, ML clássico, JSONs curados e saíd
 
 A figura abaixo ilustra o impacto estrutural do modelo lógico antes e depois da consolidação neuro-simbólica no caso `PMC5137649_01` (reduzindo de 107 nós e 64 arestas para 38 nós clínicos autocontidos e 44 arestas direcionadas, com `0` nós residuais de `CONTEXT` ou `VALUE`):
 
-![Comparação Antes e Depois da Consolidação Neuro-Simbólica — PMC5137649_01](assets/images/before_after_PMC5137649_01.png)
+<img src="assets/images/before_after_PMC5137649_01.png" width="75%">
+
+### Diagrama Ilustrativo Simples
+
+<img src="assets/images/logic_model.png" width="50%">
 
 ## Análises que podem ser realizadas
 
-* **Desambiguação Clínica por Polaridade e Evolução Temporal:** Diferenciação rigorosa entre achados presentes (`polarity="POS"`) e sintomas/diagnósticos explicitamente descartados (`polarity="NEG"`), além do rastreamento de progressão clínica (`trend="INCREASE"` ou `"DECREASE"`), viabilizando estudos precisos de diagnóstico diferencial sem falsos positivos.
+* **Desambiguação Clínica por Polaridade e Evolução Temporal:** Diferenciação rigorosa entre achados presentes (`polarity="POS"`) e sintomas/diagnósticos explicitamente descartados (`polarity="NEG"`), além do rastreamento de progressão clínica (`trend="INCREASE"` ou `"DECREASE"`), viabilizando estudos precisos de diagnóstico diferencial.
 * **Auditoria de Compactação Semântica sem Perda de Informação:** Mensuração da taxa de compressão topológica (`consolidate.py`), verificando como modificadores numéricos, dosagens e durações temporais são dobrados nos atributos internos (`display_text()`) sem perda de precisão clínica.
 * **Análise de Jogabilidade e Trajetória Diagnóstica (`is_playable` e `findings_coverage`):** Avaliação automática da completude da cadeia clínica (`PATIENT` $\rightarrow$ `SYMPTOM` $\rightarrow$ `PROCEDURE` $\rightarrow$ `FINDING` $\rightarrow$ `DIAGNOSIS` $\rightarrow$ `TREATMENT`) e medição do desempenho de estudantes de medicina durante simulações (taxa de descoberta de achados-chave, exames desnecessários solicitados e acurácia diagnóstica/terapêutica).
 * **Correlação Bibliográfica e Epidemiológica (PubMed / MeSH):** Cruzamento das entidades e relações extraídas com descritores MeSH, faixa etária e sexo dos pacientes do MultiCaRe para identificar padrões clínicos recorrentes na literatura médica.
 
 ## Ferramentas
 
-* **PyTorch (`bfloat16`), Hugging Face `transformers`, `peft` (LoRA), `trl` (`SFTTrainer`) & `datasets`:** Infraestrutura central de treinamento supervisionado, manipulação de templates de chat e inferência em lote do **BioMistral-7B**.
-* **Cluster SLURM (`ict-h100`) / Singularity / NVIDIA H100 (80 GB HBM3):** Ambiente de computação de alto desempenho utilizado para o *fine-tuning* com janela de `8192` tokens e inferência em lote no MultiCaRe.
+* **PyTorch, Hugging Face `transformers`, `peft` (LoRA), `trl` (`SFTTrainer`) & `datasets`:** Infraestrutura central de treinamento supervisionado, manipulação de templates de chat e inferência em lote do **BioMistral-7B**.
+* **Cluster SLURM (NVIDIA H100 80 GB HBM3):** Ambiente de computação de alto desempenho utilizado para o *fine-tuning*.
 * **Expressões Regulares (`re`) & `json_repair`:** Saneamento sintático determinístico das saídas JSON do LLM (`sanitize_json_syntax`) e implementação das regras léxicas de consolidação (`_FINDING_PATTERNS`, `_OUTCOME_NOISE`).
 * **Biblioteca Padrão Python (`dataclasses`, `ast`, `hashlib`, `urllib.request`):** Engenharia de software leve e sem dependências pesadas para o motor de simulação (`simulator.py`), consolidação de grafos (`consolidate.py`) e cliente REST multi-provedor (`llm_agent.py`).
 * **Streamlit (`app.py`) & HTML5 / CSS3 / SVG / JavaScript (`viz.py`):** Interface web interativa com renderização vetorial progressiva em 5 camadas semânticas, suporte a *drag*, *pan*, *zoom* e inspeção de metadados em tempo real.
@@ -184,17 +180,17 @@ A figura abaixo ilustra o impacto estrutural do modelo lógico antes e depois da
 
 Durante o *fine-tuning* ao longo de 5 épocas, a perda de treinamento (`Train Loss`) caiu continuamente de **0,256** para **0,033**, enquanto a perda de validação (`Val Loss`) atingiu seu mínimo na **Época 2 (0,271)** antes de subir progressivamente até **0,338** na Época 5 (indicando início de *overfitting* devido ao tamanho reduzido de 140 exemplos de treino). Assim, selecionamos o adaptador da **Época 2** para avaliação e inferência:
 
-![Curva de Perda de Treino e Validação — BioMistral-7B LoRA](assets/images/loss_curve.png)
+<img src="assets/images/loss_curve.png" width="50%">
 
 Na avaliação estrita sobre os **30 documentos do split de teste do MACCROBAT** (exigindo correspondência exata de texto normalizado e categoria semântica entre mais de 30 classes finas, independentemente dos IDs internos `N1..Nk`):
 
 * **Conformidade Sintática (JSON Válido):** **100,0% (30 / 30 documentos)** sem falhas de sintaxe.
 
-| Nível de Avaliação (Strict Exact Match) | Precisão (P) | Revocação (R) | F1-Score | Verdadeiros Positivos (TP) | Falsos Positivos (FP) | Falsos Negativos (FN) |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **Entidades (`text` + `type`)** | 55,71% | 59,65% | **57,61%** | 2.133 | 1.696 | 1.443 |
-| **Entidades + Atributos (`polarity` + `trend`)** | 54,64% | 58,50% | **56,50%** | 2.092 | 1.737 | 1.484 |
-| **Relações Inter-Entidades (`source`, `type`, `target`)** | 25,02% | 26,47% | **25,72%** | 600 | 1.798 | 1.667 |
+| Nível de Avaliação (Strict Exact Match) | Precisão (P) | Revocação (R) | F1-Score |
+| :--- | :---: | :---: | :---: |
+| **Entidades (`text` + `type`)** | 55,71% | 59,65% | **57,61%** |
+| **Entidades + Atributos (`polarity` + `trend`)** | 54,64% | 58,50% | **56,50%** |
+| **Relações Inter-Entidades (`source`, `type`, `target`)** | 25,02% | 26,47% | **25,72%** |
 
 ### 2. Inferência em Larga Escala e Compactação Neuro-Simbólica no MultiCaRe
 
